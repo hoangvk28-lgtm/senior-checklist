@@ -24,3 +24,8 @@ Scope: docs/rounds/round-01-agent4.txt (25 slugs). Duplicate check against docs/
 | best-grab-bars-for-fiberglass-showers | done | 6 products |
 | best-heating-pads | done | 6 products |
 | best-heating-pads-for-neck-pain | done | 6 products |
+| best-compression-socks-for-women | done | 6 products |
+| best-compression-socks-for-men | done | 6 products |
+| best-compression-socks-for-travel | done | 6 products |
+| best-foot-massagers-for-diabetics | done | 6 products |
+| best-foot-massagers-for-tired-feet | done | 6 products |
