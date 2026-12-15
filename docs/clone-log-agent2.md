@@ -15,3 +15,5 @@
 | best-heavy-duty-lift-chairs | done | 5 products; FUNECORP dropped (no stated capacity), CUZSIT dropped (350 lb, not heavy duty), floor lifts off-topic |
 | best-bidet-toilet-seats | done | 6 products |
 | best-otc-hearing-aids-for-seniors | done | 6 products |
+| best-heating-pads-for-back-pain | done | 6 products; VAAGHANM dropped (thin data) |
+| best-foot-massagers-for-neuropathy | done | 6 products |
