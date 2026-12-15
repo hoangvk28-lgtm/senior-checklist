@@ -18,3 +18,9 @@ Scope: docs/rounds/round-01-agent4.txt (25 slugs). Duplicate check against docs/
 | best-zero-gravity-chairs-for-patios | done | 6 products (dropped duplicate gray Best Choice listing) |
 | best-hand-massagers-for-arthritis | done | 6 products |
 | best-heavy-duty-mobility-scooters | done | 6 products (dropped duplicate Ecomobi and LAGTOM listings) |
+| best-shower-chairs-for-bathtubs | done | 6 products |
+| best-shower-chairs-for-bariatric | done | 6 products |
+| best-grab-bars-for-bathtubs | done | 6 products |
+| best-grab-bars-for-fiberglass-showers | done | 6 products |
+| best-heating-pads | done | 6 products |
+| best-heating-pads-for-neck-pain | done | 6 products |
