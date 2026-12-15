@@ -906,7 +906,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-mattresses-for-arthritis",
@@ -915,7 +915,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-seat-cushions-for-wheelchairs",
@@ -924,7 +924,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-seat-cushions-for-sciatica",
@@ -933,7 +933,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-power-wheelchairs-for-seniors",
@@ -942,7 +942,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-power-wheelchairs-for-travel",
@@ -951,7 +951,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bedside-commodes",
@@ -960,7 +960,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-magnifying-glasses-for-coins",
@@ -969,7 +969,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-recliners-under-200",
@@ -978,7 +978,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-folding-walkers-for-seniors",
@@ -987,7 +987,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-electric-mobility-scooters-for-seniors",
@@ -996,7 +996,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-all-terrain-mobility-scooters-for-seniors",
@@ -1005,7 +1005,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-easy-on-compression-socks-for-seniors",
@@ -1014,7 +1014,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-wheelchairs-with-cushions",
@@ -1023,7 +1023,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lift-recliners-for-elderly",
@@ -1032,7 +1032,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-cooling-weighted-blankets",
@@ -1041,7 +1041,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-handheld-back-massagers",
@@ -1050,7 +1050,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-full-body-massage-chairs",
@@ -1059,7 +1059,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-magnetic-closures-adaptive-clothing",
@@ -1068,7 +1068,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-wheelchair-ramps-for-thresholds",
@@ -1077,7 +1077,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-patient-lifts",
@@ -1086,7 +1086,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-patient-lifts-for-home-care",
@@ -1095,7 +1095,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-walk-in-tubs-for-seniors",
@@ -1104,7 +1104,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-medical-alert-systems-with-no-monthly-fee",
@@ -1113,7 +1113,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-hemi-walkers",
@@ -1122,7 +1122,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lightweight-rollators",
@@ -1131,7 +1131,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bariatric-rollators",
@@ -1140,7 +1140,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-narrow-rollators",
@@ -1149,7 +1149,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-all-terrain-rollators",
@@ -1158,7 +1158,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-rollators-with-seats",
@@ -1167,7 +1167,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-3-position-lift-chairs",
@@ -1176,7 +1176,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-swivel-shower-chairs",
@@ -1185,7 +1185,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-shower-chairs-with-wheels",
@@ -1194,7 +1194,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-no-drill-grab-bars",
@@ -1203,7 +1203,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-with-handles-raised-toilet-seats",
@@ -1212,7 +1212,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-non-electric-bidet-toilet-seats",
@@ -1221,7 +1221,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-warm-water-bidet-toilet-seats",
@@ -1230,7 +1230,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-upper-arm-blood-pressure-monitors",
@@ -1239,7 +1239,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bluetooth-blood-pressure-monitors",
@@ -1248,7 +1248,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-infrared-heating-pads",
@@ -1257,7 +1257,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-air-compression-foot-massagers",
@@ -1266,7 +1266,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-memory-foam-mattresses",
@@ -1275,7 +1275,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lift-recliners-for-tall-seniors",
@@ -1284,7 +1284,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-heavy-duty-lift-recliners",
@@ -1293,7 +1293,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-handheld-shower-heads-for-seniors",
@@ -1302,7 +1302,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-electric-blankets-for-arthritis",
@@ -1311,7 +1311,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-weighted-blankets-for-couples",
@@ -1320,7 +1320,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-back-braces-for-lower-back-pain",
@@ -1329,7 +1329,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-back-massagers-for-shiatsu",
@@ -1338,7 +1338,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-massage-chairs",
@@ -1347,6 +1347,6 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  }
 ]
