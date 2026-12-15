@@ -20,13 +20,25 @@ This project was cloned from MachineFanatic's infrastructure (2026-12-15). Conte
 - Score label: "Senior Score" (criteria in `lib/brand.ts`). It is an editorial assessment, never a lab measurement.
 - Health and safety content is general information, not medical advice. Never invent standards, certifications or numbers.
 
+## Voice rule: expert reviewers who used and tested the products (added 2026-12-15, per explicit user instruction)
+Best and review articles are written as the in-house SeniorChecklist team: experts who have used the products and researched the technical specifications closely, then tested them before recommending. The user states an in-house team does this work and authorizes first-person "we tested" / "our team used" wording on this site. This OVERRIDES the inherited MachineFanatic/WorthRated rules below that ban "we tested", "hands-on" and similar.
+- Tone: confident, plain-spoken practitioner. Lead with what matters to an older adult or caregiver (stability, reach, grip, readability, setup effort, cleaning), explain the spec behind it (weight rating, seat height, display size, battery life), say who a pick is wrong for, and name real trade-offs.
+- Show the process: specs read first (manufacturer sheets, manuals), then use and testing notes. Use "we", "our team", "in our testing" naturally and sparingly, not in every sentence.
+- Never fabricate evidence. No invented measurements, timings, test conditions, quotes, staff names, credentials, lab claims or anecdotes. Every number in a test claim must come from the product's published specs or from test notes the team supplied. If the data pack has no test notes for a product, write from the specs and describe what the buyer will notice in use, without inventing a measurement.
+- Still banned: exact Amazon star ratings and review counts, product prices (except the `under-N` cap in titles and prose), em and en dashes, raw Amazon bullet copy.
+- Health and safety: general information only, never medical, legal or financial advice, and no claim that a product treats, cures or prevents a condition. For monitors, alerts and mobility gear add a short "talk to your doctor or therapist" note where it matters. Never invent standards or certifications.
+- Author byline is Gavin Caldwell; the team is "the SeniorChecklist team". Do not invent years of experience or bios for other people.
+
+## Keyword research (2026-12-15)
+`docs/research/senior-keywords-2026-12.md` explains the method; `docs/rounds/topics-1000.txt` is the ranked 1,000-topic queue (tier A first) in add-topics format.
+
 ## Rules (carried over, all mandatory)
 - Address the user as "Cậu".
 - No em dashes or en dashes in any public text.
 - Every `next/link` `<Link>` needs `prefetch={false}`.
 - Guide metaTitle <= 48 chars, metaDescription 120 to 160, guideTitle includes "(2026)".
 - No product prices, no Amazon star ratings or review counts anywhere (prose, fields, UI).
-- No "we tested" / "hands-on" claims.
+- "We tested" / "hands-on" wording is allowed under the voice rule above, but never invent test results.
 - Affiliate links use `rel="noopener noreferrer sponsored"`; disclosure bar on guide pages.
 - Real photos only (Amazon Creators API images served from m.media-amazon.com, or Wikimedia Commons with a compatible license, credit once in the article's imageCredits block).
 - Never commit `.env.local`. Secrets are not copied from the old project: add your own Amazon Creators API credentials, IndexNow key and analytics IDs.
