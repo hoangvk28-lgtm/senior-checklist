@@ -13,7 +13,7 @@ if (args[0] === "--diff") {
 const urls = [...new Set(args.map((a) => (a.startsWith("http") ? a : a.startsWith("/") ? `https://${HOST}${a}` : `https://${HOST}/guide/${a}`)))];
 if (!urls.length) { console.log("No URLs to submit."); process.exit(0); }
 for (let i = 0; i < urls.length; i += 10000) {
-  const r = await fetch("https://www.bing.com/indexnow", { method: "POST", headers: { "Content-Type": "application/json; charset=utf-8" },
+  const r = await fetch("https://api.indexnow.org/indexnow", { method: "POST", headers: { "Content-Type": "application/json; charset=utf-8" },
     body: JSON.stringify({ host: HOST, key: KEY, keyLocation: `https://${HOST}/${KEY}.txt`, urlList: urls.slice(i, i + 10000) }) });
   console.log(`Bing IndexNow: HTTP ${r.status} for ${urls.slice(i, i + 10000).length} URLs`, r.status >= 300 ? await r.text() : "");
 }
