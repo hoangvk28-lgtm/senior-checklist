@@ -17,3 +17,5 @@
 | best-otc-hearing-aids-for-seniors | done | 6 products |
 | best-heating-pads-for-back-pain | done | 6 products; VAAGHANM dropped (thin data) |
 | best-foot-massagers-for-neuropathy | done | 6 products |
+| best-foot-massagers-for-plantar-fasciitis | done | 6 products; Vive massage balls and BESKAR roller dropped (accessory-grade) |
+| best-foot-massagers-for-arthritis | done | 5 products; second PACOVY listing dropped as near-duplicate |
