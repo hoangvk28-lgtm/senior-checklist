@@ -22,3 +22,8 @@
 | best-recliners-for-seniors | done | 5 products; skipped BIGGARSIT |
 | best-compression-socks-for-seniors | done | 6 products; dropped CIRZUEX (non-compression wide socks) |
 | best-jar-openers-for-seniors | done | 5 products; dropped near-duplicate adjustable steel openers |
+| best-pillows-for-cooling | done | 5 products; dropped SUPA MODERN (near-identical to QUTOOL) |
+| best-reacher-grabbers-for-seniors | done | 6 products; dropped FGRHY telescopic and duplicate RMS/FitPlus listings |
+| best-memory-foam-pillows | done | 6 products; lineup kept distinct from cooling pillows guide |
+| best-weighted-blankets-for-anxiety | done | 6 products; senior safety notes, no anxiety treatment claims |
+| best-leg-massagers-for-circulation | done | 6 products; doctor-first safety notes, no circulation claims |
