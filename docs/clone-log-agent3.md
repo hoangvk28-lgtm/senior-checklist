@@ -14,3 +14,10 @@ Scope: 25 slugs in docs/rounds/round-01-agent3.txt. Branch claude/round01-agent3
 | best-walkers-for-elderly | skip | see top (duplicate) |
 | best-folding-walkers | done | 6 products |
 | best-bariatric-walkers | done | 6 products |
+| best-raised-toilet-seats-for-elderly | skip | see top (duplicate) |
+| best-infinite-position-lift-chairs | done | 5 products (duplicate color and size listings dropped) |
+| best-electric-bidet-toilet-seats | done | 6 products (non-electric seats dropped) |
+| best-wrist-blood-pressure-monitors | done | 6 products (upper arm model dropped) |
+| best-compression-socks-for-elderly | skip | see top (duplicate) |
+| best-shiatsu-foot-massagers | done | 6 products |
+| best-orthopedic-pillows | done | 6 products (duplicate color listings dropped) |
