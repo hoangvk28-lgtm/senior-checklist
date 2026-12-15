@@ -21,40 +21,41 @@ export interface Author {
 // are true. Fabricated credentials are an E-E-A-T and FTC risk.
 export const authors: Author[] = [
   {
-    slug: "seniorchecklist-editorial-team",
-    name: "SeniorChecklist Editorial Team",
-    role: "Editorial Team",
-    isPerson: false,
-    bio: "The SeniorChecklist Editorial Team researches products for older adults and the families who help them, turning specifications, manuals and verified buyer feedback into clear, practical buying guides.",
+    slug: "gavin-caldwell",
+    name: "Gavin Caldwell",
+    role: "Editor",
+    avatarUrl: "/authors/gavin-caldwell.webp",
+    isPerson: true,
+    bio: "Gavin Caldwell edits SeniorChecklist's guides and checklists for older adults and the families who help them, covering senior living choices, care costs and everyday safety products.",
     longBio: [
-      "The SeniorChecklist Editorial Team writes the site's buying guides and checklists for adults 60 and over who want to stay independent at home, and for the adult children and caregivers who research products on their behalf.",
-      "Each guide starts from one question: will this product be easy and safe to use every day? We read the parts of a listing most buyers skip, such as weight capacity, control size, setup steps and care instructions, and explain the trade-offs in plain language.",
-      "We focus on ownership as much as the first day: how a product is cleaned, stored and serviced, what the warranty covers and what a caregiver needs to know. When a listing is unclear or a key figure is missing, our guides say so instead of guessing.",
+      "Gavin Caldwell is the editor behind SeniorChecklist's guides and checklists for adults 60 and over and for the adult children and caregivers who research on their behalf.",
+      "Every guide he edits starts from a practical question: what does a family need to know before choosing a place to live, a type of care or a product for daily life? He reads the parts of a listing and a brochure most people skip, such as what is included in a fee, what a weight rating really covers and what a facility will not do, and explains the trade-offs in plain language.",
+      "SeniorChecklist guides are general information, not medical, legal or financial advice. When a figure may have changed or varies by state or provider, the guide says so and points readers to the source to confirm.",
     ],
     expertise: [
-      "Mobility and fall-prevention aids",
-      "Bathroom safety products",
-      "Home health monitoring devices",
-      "Easy-to-use kitchen products",
-      "Comfort and daily living helpers",
+      "Senior living and assisted living choices",
+      "Questions to ask on a facility tour",
+      "Care costs and how families pay for care",
+      "Home safety and mobility products",
+      "Daily living and caregiver checklists",
     ],
     focus: [
-      { label: "Role", value: "Editorial Team" },
-      { label: "Covers", value: "Mobility, bathroom safety, health monitoring, kitchen and daily living" },
-      { label: "Method", value: "Spec sheets, manuals, verified buyer feedback patterns" },
-      { label: "Standard", value: "Ease of use and safety over marketing claims" },
+      { label: "Role", value: "Editor" },
+      { label: "Covers", value: "Senior living, care planning, home safety and daily living products" },
+      { label: "Method", value: "Public sources, manuals, spec sheets, verified buyer feedback patterns" },
+      { label: "Standard", value: "Plain language, no sponsored rankings, not medical advice" },
     ],
     social: [],
     editorial: {
       process:
-        "Each guide compares current products side by side on their published specifications, design and documentation, then maps each product to the buyers and situations it suits. Claims that a listing cannot support are flagged in the copy rather than repeated.",
+        "Each guide is built from public sources, manufacturer documentation and published specifications, then checked for anything that may have changed. Claims that a source cannot support are flagged in the copy rather than repeated.",
       independence:
         "Rankings are never sold. SeniorChecklist earns affiliate commissions through Amazon links, and commission rates play no part in which product is recommended or how it is ranked. Our content is general information and is not medical advice.",
     },
   },
 ];
 
-export const DEFAULT_AUTHOR_SLUG = "seniorchecklist-editorial-team";
+export const DEFAULT_AUTHOR_SLUG = "gavin-caldwell";
 
 export function getAuthorBySlug(slug: string): Author | undefined {
   return authors.find((a) => a.slug === slug);

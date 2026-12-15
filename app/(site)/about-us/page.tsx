@@ -64,7 +64,7 @@ export default function AboutPage() {
         <section className="mb-14 rounded-card border border-border bg-surface p-6">
           <h2 className="text-2xl mb-3">What we do not claim</h2>
           <p className="text-ink-secondary leading-relaxed">
-            Our guides are written and edited by the <Link prefetch={false} href="/author/seniorchecklist-editorial-team" className="font-semibold text-cta">SeniorChecklist Editorial Team</Link>. We evaluate products from manufacturer specifications, technical documentation, owner feedback patterns and comparison against competing models. We do not claim to have hands-on tested every product we write about, and our Senior Score is an editorial assessment, not a lab measurement.
+            Our guides are written and edited by <Link prefetch={false} href="/author/gavin-caldwell" className="font-semibold text-cta">Gavin Caldwell</Link>. We evaluate products from manufacturer specifications, technical documentation, owner feedback patterns and comparison against competing models. We do not claim to have hands-on tested every product we write about, and our Senior Score is an editorial assessment, not a lab measurement.
           </p>
         </section>
         <section>

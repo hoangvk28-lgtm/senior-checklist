@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/seo";
+import { legacySlugs } from "@/data/legacy-registry";
+import { legacyTags } from "@/data/legacy-tags";
 import { products as staticProducts } from "@/data/products";
 import { guides as staticGuides } from "@/data/guides";
 import { categories } from "@/data/categories";
@@ -83,7 +85,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${SITE_URL}/categories`,               lastModified: now, changeFrequency: "weekly",  priority: 0.7 },
     { url: `${SITE_URL}/deals`,                    lastModified: now, changeFrequency: "daily",   priority: 0.7 },
     { url: `${SITE_URL}/how-we-review`,            lastModified: now, changeFrequency: "monthly", priority: 0.6 },
-    { url: `${SITE_URL}/author/seniorchecklist-editorial-team`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${SITE_URL}/author/gavin-caldwell`, lastModified: now, changeFrequency: "monthly", priority: 0.5 },
+    ...legacySlugs.map((s) => ({ url: `${SITE_URL}/${s}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.7 })),
+    ...Object.keys(legacyTags).map((s) => ({ url: `${SITE_URL}/tag/${s}`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.5 })),
     { url: `${SITE_URL}/about-us`,                 lastModified: now, changeFrequency: "monthly", priority: 0.5 },
     { url: `${SITE_URL}/contact`,                  lastModified: now, changeFrequency: "yearly",  priority: 0.4 },
     { url: `${SITE_URL}/affiliate-disclosure`,     lastModified: now, changeFrequency: "yearly",  priority: 0.3 },

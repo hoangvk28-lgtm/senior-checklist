@@ -31,7 +31,7 @@ async function main() {
     subKeywords: ${JSON.stringify(subKeywords)},
     heroImage: ${JSON.stringify(mod.heroImage)},
     lastUpdated: ${JSON.stringify(mod.lastUpdated)},
-    author: "SeniorChecklist Editorial Team",
+    author: "Gavin Caldwell",
     readTime: ${JSON.stringify(mod.readTime)},
     recommendedProductIds: [],
     sections: [],

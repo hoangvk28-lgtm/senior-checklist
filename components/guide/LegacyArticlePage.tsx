@@ -24,7 +24,7 @@ export interface LegacyArticleModule {
   metaTitle: string;
   metaDescription: string;
   kicker: string;
-  heroImage: { src: string; alt: string };
+  heroImage?: { src: string; alt: string };
   lastUpdated: string;
   readTime: string;
   quickAnswer?: string;
@@ -68,10 +68,10 @@ export function LegacyArticlePage({ article }: { article: LegacyArticleModule })
       "@type": "Article",
       headline: article.title,
       description: article.metaDescription,
-      image: `${SITE_URL}${article.heroImage.src}`,
+      ...(article.heroImage ? { image: `${SITE_URL}${article.heroImage.src}` } : {}),
       datePublished: article.lastUpdated,
       dateModified: article.lastUpdated,
-      author: { "@type": "Person", name: author.name, jobTitle: author.role, url: `${SITE_URL}/author/${author.slug}` },
+      author: { "@type": "Organization", name: author.name, url: `${SITE_URL}/author/${author.slug}` },
       publisher: { "@type": "Organization", name: "SeniorChecklist", url: SITE_URL },
       mainEntityOfPage: { "@type": "WebPage", "@id": url },
     },
@@ -95,24 +95,28 @@ export function LegacyArticlePage({ article }: { article: LegacyArticleModule })
             <Link prefetch={false} href="/" className="!text-white/70 hover:!text-white">Home</Link><span>/</span>
             <span className="text-white/80">{article.title}</span>
           </nav>
-          <div className="grid lg:grid-cols-[1fr_420px] gap-10 items-center">
+          <div className={article.heroImage ? "grid lg:grid-cols-[1fr_420px] gap-10 items-center" : ""}>
             <div>
               <p className="mf-spec uppercase text-cta mb-3">{article.kicker} · {article.readTime} read · Updated {article.lastUpdated}</p>
               <h1 className="text-white text-3xl sm:text-5xl leading-[1.08] tracking-tight mb-4">{article.title}</h1>
               <p className="text-lg text-white/70 max-w-2xl">{article.metaDescription}</p>
               <Link prefetch={false} href={`/author/${author.slug}`} className="group inline-flex items-center gap-3 mt-6">
-                <span className="relative w-11 h-11 rounded-full overflow-hidden ring-2 ring-cta shrink-0">
-                  <Image src={author.avatarUrl!} alt={author.name} fill sizes="44px" className="object-cover" />
-                </span>
+                {author.avatarUrl && (
+                  <span className="relative w-11 h-11 rounded-full overflow-hidden ring-2 ring-cta shrink-0">
+                    <Image src={author.avatarUrl} alt={author.name} fill sizes="44px" className="object-cover" />
+                  </span>
+                )}
                 <span className="leading-tight">
                   <span className="block text-sm font-semibold !text-white group-hover:!text-cta">By {author.name}</span>
                   <span className="block mf-spec text-white/55">{author.role}</span>
                 </span>
               </Link>
             </div>
-            <div className="relative rounded-card overflow-hidden aspect-[4/3] bg-white">
-              <Image src={article.heroImage.src} alt={article.heroImage.alt} fill sizes="(max-width: 1024px) 100vw, 420px" className="object-cover" priority />
-            </div>
+            {article.heroImage && (
+              <div className="relative rounded-card overflow-hidden aspect-[4/3] bg-white">
+                <Image src={article.heroImage.src} alt={article.heroImage.alt} fill sizes="(max-width: 1024px) 100vw, 420px" className="object-cover" priority />
+              </div>
+            )}
           </div>
         </Container>
       </section>
@@ -138,9 +142,11 @@ export function LegacyArticlePage({ article }: { article: LegacyArticleModule })
             </article>
 
             <section className="my-14 rounded-card border border-border bg-surface p-6 flex flex-col sm:flex-row gap-5">
-              <Link prefetch={false} href={`/author/${author.slug}`} className="relative w-24 h-24 rounded-full overflow-hidden ring-4 ring-cta/30 shrink-0">
-                <Image src={author.avatarUrl!} alt={`${author.name}, ${author.role}`} fill sizes="96px" className="object-cover" />
-              </Link>
+              {author.avatarUrl && (
+                <Link prefetch={false} href={`/author/${author.slug}`} className="relative w-24 h-24 rounded-full overflow-hidden ring-4 ring-cta/30 shrink-0">
+                  <Image src={author.avatarUrl} alt={`${author.name}, ${author.role}`} fill sizes="96px" className="object-cover" />
+                </Link>
+              )}
               <div>
                 <p className="mf-spec uppercase text-cta mb-1">About the author</p>
                 <Link prefetch={false} href={`/author/${author.slug}`} className="font-display text-xl font-semibold !text-ink hover:!text-cta">{author.name}</Link>

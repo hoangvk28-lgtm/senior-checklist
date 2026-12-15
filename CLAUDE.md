@@ -16,7 +16,7 @@ This project was cloned from MachineFanatic's infrastructure (2026-12-15). Conte
 - Name SeniorChecklist (one word, capital S and C). Tagline: "Practical checklists and buying guides for safer, easier living."
 - Palette: navy #17324D, teal #2F7D78, cream #F7F3EA, accent #E6A04B (tokens in `app/globals.css`).
 - Categories (slugs): mobility-safety, bathroom-safety, health-monitoring, easy-kitchen, comfort-daily-living (`data/categories.ts`, `data/nav.ts`, `lib/brand.ts`).
-- Author: SeniorChecklist Editorial Team (Organization, no invented person). Do not invent credentials.
+- Author: Gavin Caldwell (Editor, photo in public/authors/gavin-caldwell.webp, source data/ảnh tác giả). Do not invent credentials or years of experience.
 - Score label: "Senior Score" (criteria in `lib/brand.ts`). It is an editorial assessment, never a lab measurement.
 - Health and safety content is general information, not medical advice. Never invent standards, certifications or numbers.
 
