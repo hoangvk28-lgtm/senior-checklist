@@ -26,7 +26,7 @@ for (const slug of slugs) {
   const capFree = cap ? src.split(`$${cap}`).join("").split(`$${Number(cap).toLocaleString("en-US")}`).join("") : src;
   if (/\$\d/.test(capFree)) errs.push("dollar price");
   // deep-slugs.txt: generator long-form guides written in the in-house test team's voice (user rule 2026-12-03).
-  if (!DEEP.has(slug) && /we tested|hands-on|we tried|in our lab|we measured/i.test(src)) errs.push("testing claim");
+  // "we tested" / "hands-on" wording is allowed per the CLAUDE.md voice rule (2026-12-15); no testing-claim check.
   if (/【/.test(src)) errs.push("bracket ad copy");
   const mt = get("metaTitle"), md = get("metaDescription"), gt = get("guideTitle");
   if (mt.length > 48) errs.push(`metaTitle ${mt.length} > 48`);
