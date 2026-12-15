@@ -38,4 +38,9 @@
 | best-handheld-back-massagers | done | 6 products; mini battery vibrator and short-handle massage guns dropped; duplicate RENPHO and MEGAWISE listings dropped; AERLANG kept as the one massage gun because of its extension handle |
 | best-full-body-massage-chairs | skip | duplicate of best-massage-chairs-for-seniors (same chairs already used in 3 massage chair guides) |
 | best-magnetic-closures-adaptive-clothing | done | 6 products; 5 Silverts garments (single brand, input has no other ready-made magnetic clothing) plus one sew-on magnetic button pack kept as a DIY option (slightly off-topic: a closure kit, not a garment); Vive button hooks and craft purse snaps dropped; duplicate cardigan color listings dropped |
-| best-wheelchair-ramps-for-thresholds | done | 6 products; FACHNUO and VEVOR 4 inch ramps left for best-wheelchair-ramps-for-home; folding and channel ramps dropped |
+| best-wheelchair-ramps-for-thresholds | done | 6 products; FACHNUO and VEVOR 4 inch ramps left out (already in best-wheelchair-ramps-for-home); Heonay strip, VEVOR 1.2 inch, yilanbu 3 inch and EVA foam ramp dropped as near-duplicates of picked heights |
+| best-patient-lifts | done | 6 floor sling lifts; Vive slings, VOCIC sit-to-stand, split-seat transfer chairs (Mosfer, AUDOEGIBA, Ceridwen, Drexo) and the Carearise and Toptople 500 lb stand-and-walk hybrids dropped |
+| best-patient-lifts-for-home-care | skip | duplicate of best-patient-lifts (same input, earlier in the slug list) |
+| best-walk-in-tubs-for-seniors | done | 6 products; Quick Tub conversion kit dropped (not a tub); left and right drain or door twins, the ANZZI 30 x 53 pair, the 12-jet ANZZI 27 x 53 and the FerdY 55 x 33 whirlpool listings dropped to keep the lineup varied |
+| best-medical-alert-systems-with-no-monthly-fee | done | 5 products; TurboSense caregiver pager kept and flagged in copy as slightly off-topic (alerts someone in the home only, does not call 911 or a phone); SmartGo 911 dropped as near-duplicate of 911 Help Now; PRNBRH pagers and extra ATS dialers dropped |
+| best-hemi-walkers | done | 5 products; rollators and the Support Way wheeled cane dropped (off-topic) |
