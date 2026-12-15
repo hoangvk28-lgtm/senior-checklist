@@ -26,3 +26,9 @@ Scope: 25 slugs in docs/rounds/round-01-agent3.txt. Branch claude/round01-agent3
 | best-recumbent-bikes-for-seniors | done | 6 products |
 | best-walking-pads-for-seniors | done | 6 products (duplicate Redliro listings dropped) |
 | best-shower-benches-for-seniors | done | 5 products (focused on transfer benches; shower chairs dropped to avoid overlap with shower-chairs guides) |
+| best-pulse-oximeters-for-home | done | 6 products (duplicate color listings and CONTEC dropped) |
+| best-electric-blankets-for-seniors | done | 6 products |
+| best-weighted-blankets | done | 6 products (duplicate color listings dropped) |
+| best-leg-massagers-for-seniors | done | 6 products (foot-only shiatsu unit dropped) |
+| best-massage-chairs-for-seniors | done | 6 products (3 full-body chairs + 3 massage lift recliners; massage pads dropped) |
+| best-massage-chairs-for-back-pain | skip | only 1 actual massage chair in input (HOMREST office chair); rest are shiatsu/vibration chair pads and pillows, which match best-back-massagers intent; search.mjs unavailable (no .env.local) |
