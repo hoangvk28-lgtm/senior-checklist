@@ -1,0 +1,29 @@
+# Clone log: round 01, agent 2
+
+| slug | status | note |
+|---|---|---|
+| best-mobility-scooters-for-seniors | skip | duplicate of best-mobility-scooters |
+| best-lift-chairs-for-seniors | skip | duplicate of best-lift-chairs-for-elderly |
+| best-shower-chairs | skip | duplicate of best-shower-chairs-for-seniors |
+| best-recliners | skip | duplicate of best-recliners-for-seniors |
+| best-back-massagers | done | 6 products |
+| best-massage-chairs-for-zero-gravity | done | 6 products |
+| best-heavy-duty-rollators | done | 6 products |
+| best-mobility-scooters | done | 6 products |
+| best-mobility-scooters-for-travel | done | 6 products |
+| best-lift-chairs-for-tall-seniors | skip | only 1 candidate (MCombo 7283 Large, 5'7" to 6'2") states a tall-user fit; others are floor lifts (VOCIC, MediHoist, off-topic) or chairs with no height data; search.mjs unavailable (no .env.local). Big-and-tall chairs are covered in best-heavy-duty-lift-chairs |
+| best-heavy-duty-lift-chairs | done | 5 products; FUNECORP dropped (no stated capacity), CUZSIT dropped (350 lb, not heavy duty), floor lifts off-topic |
+| best-bidet-toilet-seats | done | 6 products |
+| best-otc-hearing-aids-for-seniors | done | 6 products |
+| best-heating-pads-for-back-pain | done | 6 products; VAAGHANM dropped (thin data) |
+| best-foot-massagers-for-neuropathy | done | 6 products |
+| best-foot-massagers-for-plantar-fasciitis | done | 6 products; Vive massage balls and BESKAR roller dropped (accessory-grade) |
+| best-foot-massagers-for-arthritis | done | 5 products; second PACOVY listing dropped as near-duplicate |
+| best-mattresses-for-seniors | done | 5 products; toppers, pads, rails, protectors and bed frames dropped as off-topic |
+| best-seat-cushions-for-office-chairs | done | 6 products; Cushion Lab name starts with 'Pressure Relief' because the audit reads the first word as the brand |
+| best-recliners-for-small-spaces | done | 6 products; repeat Korser and OLIXIS listings dropped, KISLOT left for wall-hugger guide |
+| best-recliners-for-arthritis | skip | only 2 on-topic recliners (EONIX, RockRain lift recliners); the rest are seat-lift cushions, stand aids, a massage mat and a car leg extender |
+| best-recliners-for-wall-hugger | done | 6 products; KISLOT color variants and 2PCS set dropped as duplicates, second MisUMis and DG PEAFOWL loveseats dropped |
+| best-large-button-phones-for-seniors | done | 6 products; second AT&T CL2940 listing dropped as duplicate |
+| best-walking-shoes-for-seniors | done | 6 products; duplicate Summits colorway and near-identical Scurtain and LeIsfIt barefoot shoes dropped |
+| best-electric-bikes-for-seniors | done | 6 products; duplicate ESKUTE T300 listings and rebadged Ligood T300 dropped |
