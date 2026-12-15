@@ -40,3 +40,8 @@
 | best-power-wheelchairs-for-travel | done | 6 products; Trailike and Paiseec Q5 taken from the best-power-wheelchairs-for-seniors input (same round 02 Amazon data); heavy lead-acid and 66 lb chairs dropped |
 | best-bedside-commodes | done | 6 products; Platinum Health raised toilet seat dropped (off-topic); near-identical HOMLAND padded aluminum commode dropped |
 | best-magnifying-glasses-for-coins | done | 6 products; mixes stand microscopes, a pocket microscope, a lighted hand lens and a loupe; duplicate JARLINK 2-pack and kids' pocket magnifiers dropped |
+| best-recliners-under-200 | done | 6 products; automotive and patio recliners, actuators, replacement bases and a sofa bed dropped; Homall, Yaheetech and Korser picks already used in other recliner guides left out |
+| best-folding-walkers-for-seniors | skip | duplicate of best-folding-walkers (round 01) |
+| best-electric-mobility-scooters-for-seniors | skip | duplicate of best-mobility-scooters |
+| best-all-terrain-mobility-scooters-for-seniors | skip | duplicate of best-mobility-scooters-for-outdoor-use |
+| best-easy-on-compression-socks-for-seniors | done | 5 products; sock aids dropped (accessories, two RMS aids say not for compression socks); cerpite and Doctor's Select left out (already in best-compression-socks-for-seniors); Iambamboo dropped (no easy-on design); Copper Fit states no mmHg level, noted in copy |
