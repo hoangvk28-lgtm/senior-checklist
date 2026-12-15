@@ -26,3 +26,4 @@
 | best-recliners-for-wall-hugger | done | 6 products; KISLOT color variants and 2PCS set dropped as duplicates, second MisUMis and DG PEAFOWL loveseats dropped |
 | best-large-button-phones-for-seniors | done | 6 products; second AT&T CL2940 listing dropped as duplicate |
 | best-walking-shoes-for-seniors | done | 6 products; duplicate Summits colorway and near-identical Scurtain and LeIsfIt barefoot shoes dropped |
+| best-electric-bikes-for-seniors | done | 6 products; duplicate ESKUTE T300 listings and rebadged Ligood T300 dropped |
