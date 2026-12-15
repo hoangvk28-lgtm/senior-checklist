@@ -19,3 +19,6 @@
 | best-foot-massagers-for-neuropathy | done | 6 products |
 | best-foot-massagers-for-plantar-fasciitis | done | 6 products; Vive massage balls and BESKAR roller dropped (accessory-grade) |
 | best-foot-massagers-for-arthritis | done | 5 products; second PACOVY listing dropped as near-duplicate |
+| best-mattresses-for-seniors | done | 5 products; toppers, pads, rails, protectors and bed frames dropped as off-topic |
+| best-seat-cushions-for-office-chairs | done | 6 products; Cushion Lab name starts with 'Pressure Relief' because the audit reads the first word as the brand |
+| best-recliners-for-small-spaces | done | 6 products; repeat Korser and OLIXIS listings dropped, KISLOT left for wall-hugger guide |
