@@ -35,7 +35,7 @@ Scope: 25 slugs in docs/rounds/round-01-agent3.txt. Branch claude/round01-agent3
 
 ## Round 02
 
-Scope: docs/rounds/round-02-agent3.txt (11 slugs), written by agent B on branch claude/round02-agentB. Duplicate check against docs/rounds/round-02-slugs.txt and guides already in data/guides/.
+Scope: docs/rounds/round-02-agent3.txt (13 slugs), written by agent B on branch claude/round02-agentB. Duplicate check against docs/rounds/round-02-slugs.txt and guides already in data/guides/.
 
 | slug | status | note |
 |---|---|---|
@@ -50,3 +50,5 @@ Scope: docs/rounds/round-02-agent3.txt (11 slugs), written by agent B on branch 
 | best-no-drill-grab-bars | done | 6 products (4 suction bars, 1 clamp-on tub rail, 1 floor-to-ceiling tension pole; all suction bars framed as balance aids only per the makers' own warnings; duplicate color and pack listings dropped) |
 | best-with-handles-raised-toilet-seats | skip | duplicate of best-raised-toilet-seats (round 01 guide's lineup is already 5 of 6 seats with arms or handles, same candidates) |
 | best-non-electric-bidet-toilet-seats | done | 6 products (bidet attachments LUXE NEO 120 and CLEAR REAR dropped as not seats; duplicate round and size variants dropped) |
+| best-warm-water-bidet-toilet-seats | skip | duplicate of best-electric-bidet-toilet-seats (warm water seats are the heated electric seats that guide covers; same XCQQ S9BL and KEETO B01V candidates, plus Brondell Swash already in best-bidet-toilet-seats) |
+| best-upper-arm-blood-pressure-monitors | skip | duplicate of best-blood-pressure-monitors (round 01 guide is all upper arm models with the same iHealth Track and OMRON Bronze, Iron and Platinum candidates) |
