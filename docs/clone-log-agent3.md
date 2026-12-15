@@ -21,3 +21,8 @@ Scope: 25 slugs in docs/rounds/round-01-agent3.txt. Branch claude/round01-agent3
 | best-compression-socks-for-elderly | skip | see top (duplicate) |
 | best-shiatsu-foot-massagers | done | 6 products |
 | best-orthopedic-pillows | done | 6 products (duplicate color listings dropped) |
+| best-power-recliners | done | 6 products (power adapters, nursery and loveseat listings dropped) |
+| best-rocker-recliners | done | 6 products |
+| best-recumbent-bikes-for-seniors | done | 6 products |
+| best-walking-pads-for-seniors | done | 6 products (duplicate Redliro listings dropped) |
+| best-shower-benches-for-seniors | done | 5 products (focused on transfer benches; shower chairs dropped to avoid overlap with shower-chairs guides) |
