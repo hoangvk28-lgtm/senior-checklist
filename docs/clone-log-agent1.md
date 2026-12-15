@@ -12,3 +12,8 @@
 | best-transport-wheelchairs-for-seniors | done | 6 products |
 | best-shower-chairs-for-seniors | done | 6 products |
 | best-grab-bars-for-seniors | done | 6 products; dropped lianjindun toilet rail (off-topic) and Ravinte (no load rating, 1 in bar) |
+| best-tablets-for-seniors | done | 5 products; dropped no-name tablets with thin specs |
+| best-lift-chairs-for-elderly | done | 6 products; dropped floor-lift devices (VOCIC, MediHoist), off-topic |
+| best-bed-rails-for-seniors | done | 6 products |
+| best-mobility-scooters-for-outdoor-use | done | 5 products; duplicate listings of Ecomobi MS03 dropped |
+| best-raised-toilet-seats | done | 6 products |
