@@ -11,3 +11,7 @@
 | best-heavy-duty-rollators | done | 6 products |
 | best-mobility-scooters | done | 6 products |
 | best-mobility-scooters-for-travel | done | 6 products |
+| best-lift-chairs-for-tall-seniors | skip | only 1 candidate (MCombo 7283 Large, 5'7" to 6'2") states a tall-user fit; others are floor lifts (VOCIC, MediHoist, off-topic) or chairs with no height data; search.mjs unavailable (no .env.local). Big-and-tall chairs are covered in best-heavy-duty-lift-chairs |
+| best-heavy-duty-lift-chairs | done | 5 products; FUNECORP dropped (no stated capacity), CUZSIT dropped (350 lb, not heavy duty), floor lifts off-topic |
+| best-bidet-toilet-seats | done | 6 products |
+| best-otc-hearing-aids-for-seniors | done | 6 products |
