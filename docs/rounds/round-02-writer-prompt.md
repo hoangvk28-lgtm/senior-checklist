@@ -34,7 +34,7 @@ Duplicates across agents: compare each slug with the WHOLE docs/rounds/round-02-
 6. Do NOT run register-dynamic-guide.mjs, register-new-guides.mjs or mark.mjs (the merge session does that, avoiding conflicts in shared files).
 
 ## Commit
-Every 5 guides: git add only your scripts/clone/work/<slug>.spec.json, data/guides/<slug>.ts and docs/clone-log-agentN.md; commit and git push -u origin claude/round02-agentN. Never commit .env.local or shared files (registries, source-index.json).
+Push ONCE at the end, not every 5 guides. Every commit message must start with "[skip ci]" (stops Cloudflare preview builds). At the end: git add only your scripts/clone/work/<slug>.spec.json, data/guides/<slug>.ts and docs/clone-log-agentN.md; commit, then a single git push -u origin claude/round02-agentN. Never commit .env.local or shared files (registries, source-index.json).
 
 ## Finish
 Report a table: slug | products | metaTitle length | metaDescription length | status (done / skip + reason).

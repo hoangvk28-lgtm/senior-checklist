@@ -52,3 +52,7 @@ The writer briefs in `docs/BEST-GUIDE-*.md` and the `scripts/clone/*` round tool
 - Generate an IndexNow key, add `public/<key>.txt`, set `INDEXNOW_KEY` and the key in `scripts/indexnow.mjs`.
 - Add contact mailbox (`hello@seniorchecklist.com` is a placeholder), GA and Clarity IDs.
 - Confirm the Associates account approves `seniorchecklist-20` for seniorchecklist.com.
+
+## Deploy rule (2026-12-15, per user)
+- Production deploys only from `main`, pushed ONCE when a whole round is finished and verified. Never push `main` piecemeal.
+- No Cloudflare preview builds: every commit pushed to any non-main branch must start its message with `[skip ci]`, and push branches as rarely as possible (once at the end of a task).
