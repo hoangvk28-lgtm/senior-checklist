@@ -27,3 +27,16 @@
 | best-memory-foam-pillows | done | 6 products; lineup kept distinct from cooling pillows guide |
 | best-weighted-blankets-for-anxiety | done | 6 products; senior safety notes, no anxiety treatment claims |
 | best-leg-massagers-for-circulation | done | 6 products; doctor-first safety notes, no circulation claims |
+
+## Round 02
+
+| slug | status | note |
+|---|---|---|
+| best-jar-openers | skip | duplicate of best-jar-openers-for-seniors (round 01) |
+| best-mattresses-for-arthritis | done | 6 products; dog beds, heated pads, air pad and hospital foam mattress dropped; lineup kept separate from best-mattresses-for-seniors |
+| best-seat-cushions-for-wheelchairs | done | 6 products; office-style cushions without wheelchair sizing dropped |
+| best-seat-cushions-for-sciatica | done | 6 products; office-chairs guide picks (Everlasting Comfort, ComfiLife, Cushion Lab, Lexeme, TushGuard) left out to keep lineups distinct |
+| best-power-wheelchairs-for-seniors | done | 6 products; second Goldseason listing (same chair) dropped; travel-first carbon chairs left for the travel guide |
+| best-power-wheelchairs-for-travel | done | 6 products; Trailike and Paiseec Q5 taken from the best-power-wheelchairs-for-seniors input (same round 02 Amazon data); heavy lead-acid and 66 lb chairs dropped |
+| best-bedside-commodes | done | 6 products; Platinum Health raised toilet seat dropped (off-topic); near-identical HOMLAND padded aluminum commode dropped |
+| best-magnifying-glasses-for-coins | done | 6 products; mixes stand microscopes, a pocket microscope, a lighted hand lens and a loupe; duplicate JARLINK 2-pack and kids' pocket magnifiers dropped |
