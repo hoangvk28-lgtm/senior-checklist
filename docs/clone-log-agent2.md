@@ -22,3 +22,7 @@
 | best-mattresses-for-seniors | done | 5 products; toppers, pads, rails, protectors and bed frames dropped as off-topic |
 | best-seat-cushions-for-office-chairs | done | 6 products; Cushion Lab name starts with 'Pressure Relief' because the audit reads the first word as the brand |
 | best-recliners-for-small-spaces | done | 6 products; repeat Korser and OLIXIS listings dropped, KISLOT left for wall-hugger guide |
+| best-recliners-for-arthritis | skip | only 2 on-topic recliners (EONIX, RockRain lift recliners); the rest are seat-lift cushions, stand aids, a massage mat and a car leg extender |
+| best-recliners-for-wall-hugger | done | 6 products; KISLOT color variants and 2PCS set dropped as duplicates, second MisUMis and DG PEAFOWL loveseats dropped |
+| best-large-button-phones-for-seniors | done | 6 products; second AT&T CL2940 listing dropped as duplicate |
+| best-walking-shoes-for-seniors | done | 6 products; duplicate Summits colorway and near-identical Scurtain and LeIsfIt barefoot shoes dropped |
