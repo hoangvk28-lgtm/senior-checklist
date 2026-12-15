@@ -17,3 +17,8 @@
 | best-bed-rails-for-seniors | done | 6 products |
 | best-mobility-scooters-for-outdoor-use | done | 5 products; duplicate listings of Ecomobi MS03 dropped |
 | best-raised-toilet-seats | done | 6 products |
+| best-blood-pressure-monitors | done | 6 products |
+| best-toilet-safety-rails | done | 5 products; dropped PELEGON (vague specs) |
+| best-recliners-for-seniors | done | 5 products; skipped BIGGARSIT |
+| best-compression-socks-for-seniors | done | 6 products; dropped CIRZUEX (non-compression wide socks) |
+| best-jar-openers-for-seniors | done | 5 products; dropped near-duplicate adjustable steel openers |
