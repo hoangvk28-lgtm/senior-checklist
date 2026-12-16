@@ -58,7 +58,7 @@ const websiteSchema = {
 };
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
-const CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID;
+const CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID || "zu1h21t4te";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

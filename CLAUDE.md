@@ -50,7 +50,7 @@ The writer briefs in `docs/BEST-GUIDE-*.md` and the `scripts/clone/*` round tool
 ## TODO before launch
 - Create the Cloudflare Pages project and domain, redirect non-www to www.
 - Generate an IndexNow key, add `public/<key>.txt`, set `INDEXNOW_KEY` and the key in `scripts/indexnow.mjs`.
-- Add contact mailbox (`hello@seniorchecklist.com` is a placeholder), GA and Clarity IDs.
+- Add contact mailbox (`hello@seniorchecklist.com` is a placeholder) and the GA ID. Clarity ID `zu1h21t4te` is the default in `app/layout.tsx` (override with `NEXT_PUBLIC_CLARITY_ID`).
 - Confirm the Associates account approves `seniorchecklist-20` for seniorchecklist.com.
 
 ## Deploy rule (2026-12-15, per user)
