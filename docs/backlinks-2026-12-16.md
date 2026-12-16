@@ -2,7 +2,7 @@
 
 Contextual links placed in the existing "Further Reading" block of related guides on our other sites. One link per source guide, varied anchors, only where the topic really matches. No footer or sitewide links (to avoid a link-scheme footprint).
 
-Each repo has a branch `claude/seniorchecklist-backlinks` (commits start with `[skip ci]`). Merge to `main` once per site to publish. Skipped on purpose: the-office-journal (best guides redirect to DeskFinds), rvgearlab (camping, weak fit), bestplywoodsupply (no guides).
+Each repo has a branch `claude/seniorchecklist-backlinks` (commits start with `[skip ci]`). Merge to `main` once per site to publish. Best guides on theofficejournal.com redirect to DeskFinds, so links there sit on its non-best articles.
 
 | Site | Source guide | Links to |
 |---|---|---|
@@ -50,3 +50,22 @@ Each repo has a branch `claude/seniorchecklist-backlinks` (commits start with `[
 | deskfinds.com | best-walking-pads | best-walking-pads-for-seniors (anchor: walking pads for seniors) |
 
 Total: 42 links on 9 sites.
+
+## Added in second pass (6 more sites, 12 links)
+
+| Site | Source guide | Links to |
+|---|---|---|
+| theofficejournal.com | compression-socks-standing-desk-explained | best-compression-socks-for-seniors |
+| theofficejournal.com | desk-heated-blanket-vs-space-heater | best-electric-blankets-for-seniors |
+| thepcjournal.com | best-walking-pads | best-walking-pads-for-seniors |
+| thepcjournal.com | compression-socks-standing-desk-explained | best-compression-socks-for-seniors |
+| rvgearlab.com | best-rv-recliner | best-recliners-for-seniors |
+| rvgearlab.com | best-camping-mattress-for-back-pain | best-mattresses-for-seniors |
+| rvgearlab.com | best-walking-shoes-for-women-under-100 | best-walking-shoes-for-seniors |
+| dannycamping.com | best-walking-shoes-for-women-under-100 | best-walking-shoes-for-seniors |
+| gardening-is-ezee | best-abco-tech-garden-kneelers | best-hand-massagers-for-arthritis |
+| gardening-is-ezee | best-360-degree-swivel-garden-seats | best-heating-pads-for-back-pain |
+| adulttricyclespro.com | how-to-shop-for-your-first-adult-three-wheel-bike | best-electric-bikes-for-seniors (inline) |
+| adulttricyclespro.com | electric-tricycle-for-adults | best-electric-bikes-for-seniors (sources list) |
+
+Total: 54 links on 15 sites. Not linked (no real topical fit): hard-castles-rv, stanby-watts, kosmex-123 and bestplywoodsupply (plywood). Stale copies of sites already covered, skipped: smartspace-picks (DeskFinds), BestFindsReviews (WorthRated), workcocoon (the-office-journal template).
