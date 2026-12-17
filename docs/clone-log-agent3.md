@@ -126,3 +126,9 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-mattresses-for-back-pain | done | 6 hybrids (EGOHOME queen left out: same design as the king already in two mattress guides) |
 | best-mattresses-for-hip-pain | done | 6 products: 4 hybrids (REGOSS and Brezora from side-sleepers input) plus 2 toppers as a budget alternative |
 | best-mattresses-for-side-sleepers | done | 6 mattresses (REGOSS and Brezora used in hip-pain guide left out to avoid repeats) |
+| best-pillows-for-side-sleepers | done | 6 products incl. Contour Legacy knee pillow (Cozyplayer, CosBed and Mellow already in best-orthopedic-pillows left out) |
+| best-seat-cushions-for-long-sitting | done | 5 gel cushions (Cushion Lab, TushGuard foam, OMCOZY, CushZone and SitCushion already in office-chair or sciatica guides left out) |
+| best-cordless-vacuums-for-seniors | done | 6 cordless models (corded Bissell 2033M and Dyson V10 left out) |
+| best-canes-for-seniors-under-50 | done | 6 canes, upper band of budget (HurryCane and KingPavonini dual-handle from canes-for-elderly input; no overlap with canes-under-35 or under-25) |
+| best-canes-under-35 | done | 6 canes pooled from round-03 cane inputs (own input mostly wooden or novelty canes); no overlap with under-50 or under-25 |
+| best-canes-under-25 | done | 6 canes pooled from round-03 cane inputs (own input was off-topic: candy canes, books, props); no overlap with under-35 or under-50 |
