@@ -161,3 +161,6 @@
 | best-weighted-eye-masks | done | 6 masks; categorySlug set to comfort-daily-living (input said health-monitoring); nodpod survey stats not repeated |
 | best-ottomans-for-recliners | skip | pool is 12 recliner-plus-ottoman chair sets, no standalone ottomans; overlaps existing recliner guides |
 | best-bath-long-handled-sponges-for-seniors | done | 5 sponges + 1 brush (Backski, flagged as a brush alternative) |
+| best-hand-grip-strengtheners-for-seniors | done | 6 tools, 3 from FitBeast (different types); Logest 50 to 350 lb metal grips excluded |
+| best-pillows-for-seniors | done | 6 pillows by need (adjustable, layered, contour, classic, bed wedge, reading pillow); ASINs used in other pillow guides avoided |
+| best-seat-cushions-for-seniors | done | 5 cushions, booster angle (3 recliner boosters, 2 from HAVARGO); AUVON reused from seat-cushions-for-wheelchairs; C Cushion Lab is a sister listing of an office-chair pick |
