@@ -169,3 +169,7 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-valentines-day-gifts-for-grandma | done | 6 products; necklaces with roses, ice cream spoon and cutting board left out |
 | best-thanksgiving-gifts-for-grandma | done | 6 products; necklace set, 40 oz tumbler and Christmas wind chimes left out |
 | best-get-well-gifts-for-grandma | done | 6 products; stone bracelet (healing claims) and items already used in the seniors guide left out |
+| best-sympathy-gifts-for-grandma | skip | duplicate of best-sympathy-gifts-for-seniors / best-gifts-for-widows; own input is loss-of-grandma memorials for grandchildren (off-audience) |
+| best-housewarming-gifts-for-grandma | done | 6 products; necklace, healing-stone bracelet, candle set and Mimi towels left out |
+| best-easter-gifts-for-grandma | done | 6 products; cross bracelet (stone energy claims), gift sets with candles, 40 oz tumbler left out |
+| best-anniversary-gifts-for-grandma | done | 5 products; joke candle about grandpa, rose necklaces, cross necklace, keychain and boards already used elsewhere left out |
