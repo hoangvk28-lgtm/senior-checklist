@@ -262,3 +262,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-smart-watches | done, 6 products | 2 searches; no overlap with existing best-smart-watches-for-seniors |
 | best-smart-watches-for-low-vision | done, 5 products | 2 searches; includes talking and large-print watches |
 | best-smart-watches-for-large-screens | skipped | duplicate of best-smart-watches-for-low-vision (0 searches) |
+| best-smart-watches-for-fall-detection | done, 6 products | 2 searches; Seculife borrowed from dementia input; CoCo is a color variant of the model in existing smart-watches-for-seniors |
