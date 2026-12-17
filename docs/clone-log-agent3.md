@@ -173,3 +173,7 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-housewarming-gifts-for-grandma | done | 6 products; necklace, healing-stone bracelet, candle set and Mimi towels left out |
 | best-easter-gifts-for-grandma | done | 6 products; cross bracelet (stone energy claims), gift sets with candles, 40 oz tumbler left out |
 | best-anniversary-gifts-for-grandma | done | 5 products; joke candle about grandpa, rose necklaces, cross necklace, keychain and boards already used elsewhere left out |
+| best-bed-rails-for-seniors-under-100 | done | 6 products; includes one fold-down guard rail with care-team caveat |
+| best-toilet-safety-rails-for-seniors-under-50 | done | 5 products; Medical king frame left out (same design as Lianjindun) |
+| best-pulse-oximeters-for-seniors-under-25 | done | 5 products; Zacurate 500 Series left out (same as 500DL) |
+| best-weighted-blankets-for-seniors-under-50 | done | 5 products; Topcee 15 lb left out (same design as L'AGRATY), 20 lb blankets left out as too heavy, heated throw and fleece throw off-topic |
