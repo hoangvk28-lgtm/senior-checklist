@@ -207,3 +207,5 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-mattress-toppers-for-seniors-under-50 | done, 6 products | Vive hospital overlay, Milcabe, NightHug, Biteany and DOWNCOOL over the cap; GRUSIGN and BEDLORE similar to the bamboo pad |
 | best-raised-garden-beds-for-elderly | skip | duplicate of best-raised-garden-beds-for-seniors |
 | best-raised-garden-beds-for-seniors-under-50 | done, 6 products | VIREO, Progard and Keter taken from the seniors and elderly inputs; Garden Elements brown is a duplicate listing; Backyard Expressions, Pure Garden, LEETOLLA and GYMHILL over the cap |
+| best-pickleball-paddles-for-elderly | skip | duplicate of best-pickleball-paddles-for-seniors |
+| best-pickleball-paddles-for-seniors-under-25 | skip | only 3 distinct paddles under the cap across all inputs (BAGAIL, AOPOUL, SVICX); search.mjs needs .env.local, which is absent |
