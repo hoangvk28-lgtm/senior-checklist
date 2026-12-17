@@ -73,3 +73,33 @@ Notes:
 - best-toaster-ovens-for-elderly: Oster French door oven B0GS32DGGQ left out because search results pointed to a reported Oster French door countertop oven recall over burn hazard.
 - best-fall-detection-devices-for-seniors: 911 Help Now pendant left out because its listing describes no automatic fall detection; MGMini fall detection is an optional add-on and the guide says so; Nesthao bed alarm included as an early warning pick and labelled as not a fall detector.
 - best-garden-kneelers-for-elderly: TITIUNCLE listing gives conflicting capacities, guide calls the figure unclear.
+
+## Batch 3 (2026-12-17): last 13 slugs of round-05-agent4.txt
+
+Web search: 39 calls, exactly 3 per slug. All 13 written, none skipped. Products come only from each slug's own input file.
+
+| slug | products | mt | md | status |
+|---|---|---|---|---|
+| best-electric-jar-openers-for-weak-hands | 6 | 42 | 158 | done |
+| best-electric-jar-openers-for-stuck-lids | 6 | 42 | 152 | done |
+| best-long-handled-shoe-horns-for-limited-mobility | 6 | 38 | 152 | done |
+| best-house-shoes-for-seniors | 6 | 42 | 150 | done |
+| best-cooling-pillows-for-hot-sleepers | 6 | 42 | 160 | done |
+| best-cooling-pillows-for-menopause | 6 | 36 | 153 | done |
+| best-garden-kneelers-for-gardening | 6 | 39 | 154 | done |
+| best-knee-scooters-for-broken-ankles | 6 | 39 | 158 | done |
+| best-smart-watches-for-large-screens | 6 | 39 | 149 | done |
+| best-smart-watches-for-dementia | 6 | 47 | 148 | done |
+| best-shower-chairs-for-elderly | 6 | 48 | 150 | done |
+| best-raised-toilet-seats-for-seniors | 6 | 45 | 154 | done |
+| best-recliners-for-elderly | 6 | 45 | 158 | done |
+
+Notes:
+- best-electric-jar-openers-for-weak-hands: KITCHENMUH B07P1SKJV4 is flagged inSiblingGuide and appears once at rank 5, not #1.
+- best-electric-jar-openers-for-stuck-lids: Robotwist Deluxe cream B0D1GYLG7Z is the same model as a sibling's color variant; the text says so.
+- best-cooling-pillows-for-menopause: gel pad B0GGYPSJN5 is named "Room-Temperature Cooling Gel Pad..." so the intro brand check passes; the listing gives no brand.
+- best-smart-watches-for-large-screens: Apple Watch Ultra listing is renewed; the guide says so.
+- best-smart-watches-for-dementia: AtsCares needs a paid service plan and Fajocru B0HSXT6CQK renews its data SIM yearly; both are stated without amounts. Seculife B0FJYKPS5X also appears in best-smart-watches-for-gps-tracking (not #1, not flagged in this input). The no-app pedometer watch is labelled as having no GPS or SOS.
+- best-shower-chairs-for-elderly: CraMAGI B0H7B81GYG lists no seat height in inches; the guide says so. soundfuse height range in its listing looks like overall height, so only "6 levels, 1 in steps" is used.
+- best-raised-toilet-seats-for-seniors: Lunderg cushion B0CH3R7QW6 (blue) is the same model as B0CH3SQ6RQ (white) in best-raised-toilet-seats-for-elderly; the text says so. Lineup shares no ASIN with best-raised-toilet-seats.
+- best-recliners-for-elderly: BRTHORY B0HRF64KDL (black) is the same model as B0HS3HBVKN (brown) at rank 2 of best-lift-recliners-for-seniors; the text says so. BOSMILLER B0HSTQ2XXN and IDEALHOUSE B0G4QMHN1Z list no weight capacity; the guide says to ask the seller. Lineup shares no ASIN with best-recliners-for-seniors.
