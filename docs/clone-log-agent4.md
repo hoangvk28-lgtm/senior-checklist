@@ -205,3 +205,5 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-slip-on-shoes-for-seniors-under-50 | done, 6 products | Scurtain already in the walking-shoes under-50 guide; JOLLYPETAL listings duplicate each other and are thin; TIANYUQI similar to YHOON |
 | best-mattress-toppers-for-elderly | skip | duplicate of best-mattress-toppers-for-seniors |
 | best-mattress-toppers-for-seniors-under-50 | done, 6 products | Vive hospital overlay, Milcabe, NightHug, Biteany and DOWNCOOL over the cap; GRUSIGN and BEDLORE similar to the bamboo pad |
+| best-raised-garden-beds-for-elderly | skip | duplicate of best-raised-garden-beds-for-seniors |
+| best-raised-garden-beds-for-seniors-under-50 | done, 6 products | VIREO, Progard and Keter taken from the seniors and elderly inputs; Garden Elements brown is a duplicate listing; Backyard Expressions, Pure Garden, LEETOLLA and GYMHILL over the cap |
