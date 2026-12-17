@@ -227,3 +227,5 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-massage-cushions-for-seniors | done, 6 products | senior angle distinct from best-massage-cushions; CILI, COMFIER and comrelax 8-motor already in that guide; Snailax shiatsu similar to Mynt; second KNONNETD listing similar |
 | best-electric-jar-openers-for-arthritis | done, 5 products | avoided picks in best-electric-jar-openers; Robotwist skipped (in 2 guides); Humutan B0HJ5DYM4J duplicate listing dropped |
 | best-electric-jar-openers-for-weak-hands | skip | duplicate of best-electric-jar-openers-for-arthritis (same products and intent, listings target both) |
+| best-electric-jar-openers-for-one-handed-use | done, 5 products | Besmon, Robotwist, sinmajor taken from sibling inputs; 4 of 5 also in best-electric-jar-openers, angle is one-hand operation |
+| best-electric-jar-openers-for-stuck-lids | skip | duplicate of best-electric-jar-openers (every electric opener targets stuck lids) |
