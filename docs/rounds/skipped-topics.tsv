@@ -1,158 +1,158 @@
 slug	kind	note	status
 best-shower-chairs-for-elderly	duplicate	duplicate of best-shower-chairs-for-seniors	requeued round-05
 best-raised-toilet-seats-for-seniors	duplicate	duplicate of best-raised-toilet-seats	requeued round-05
-best-blood-pressure-monitors-for-home	duplicate	duplicate of best-blood-pressure-monitors	requeued round-05
+best-blood-pressure-monitors-for-home	duplicate	duplicate of best-blood-pressure-monitors	written round-05
 best-recliners-for-elderly	duplicate	duplicate of best-recliners-for-seniors	requeued round-05
 best-transport-wheelchairs	duplicate	duplicate of best-transport-wheelchairs-for-seniors	pending
 best-mobility-scooters-for-seniors	duplicate	duplicate of best-mobility-scooters	pending
 best-lift-chairs-for-seniors	duplicate	duplicate of best-lift-chairs-for-elderly	pending
-best-lift-chairs-for-tall-seniors	thin	only 1 candidate (MCombo 7283 Large, 5'7" to 6'2") states a tall-user fit; others are floor lifts (VOCIC, MediHoist, off-topic) or chairs with no height data; search.mjs unavailable (no .env.local). Big-and-tall chairs are covered in best-heavy-duty-lift-chairs	requeued round-05
+best-lift-chairs-for-tall-seniors	thin	only 1 candidate (MCombo 7283 Large, 5'7" to 6'2") states a tall-user fit; others are floor lifts (VOCIC, MediHoist, off-topic) or chairs with no height data; search.mjs unavailable (no .env.local). Big-and-tall chairs are covered in best-heavy-duty-lift-chairs	written round-05
 best-shower-chairs	duplicate	duplicate of best-shower-chairs-for-seniors	pending
 best-recliners	duplicate	duplicate of best-recliners-for-seniors	pending
-best-recliners-for-arthritis	thin	only 2 on-topic recliners (EONIX, RockRain lift recliners); the rest are seat-lift cushions, stand aids, a massage mat and a car leg extender	requeued round-05
-best-stair-lifts-for-seniors	thin	only 2 real stair lifts in input (AmeriGlide Rave 2, Universal Lifts); rest are stair canes, step stools, stair-climbing wheelchairs; search.mjs unavailable (no .env.local)	requeued round-05
-best-walkers-for-elderly	duplicate	see top (duplicate)	requeued round-05
-best-raised-toilet-seats-for-elderly	duplicate	see top (duplicate)	requeued round-05
-best-compression-socks-for-elderly	duplicate	see top (duplicate)	requeued round-05
-best-massage-chairs-for-back-pain	thin	only 1 actual massage chair in input (HOMREST office chair); rest are shiatsu/vibration chair pads and pillows, which match best-back-massagers intent; search.mjs unavailable (no .env.local)	requeued round-05
-best-rollators	duplicate	duplicate of best-rollators-for-seniors (same search intent, rollators are bought for older users)	requeued round-05
+best-recliners-for-arthritis	thin	only 2 on-topic recliners (EONIX, RockRain lift recliners); the rest are seat-lift cushions, stand aids, a massage mat and a car leg extender	written round-05
+best-stair-lifts-for-seniors	thin	only 2 real stair lifts in input (AmeriGlide Rave 2, Universal Lifts); rest are stair canes, step stools, stair-climbing wheelchairs; search.mjs unavailable (no .env.local)	written round-05
+best-walkers-for-elderly	duplicate	see top (duplicate)	written round-05
+best-raised-toilet-seats-for-elderly	duplicate	see top (duplicate)	written round-05
+best-compression-socks-for-elderly	duplicate	see top (duplicate)	written round-05
+best-massage-chairs-for-back-pain	thin	only 1 actual massage chair in input (HOMREST office chair); rest are shiatsu/vibration chair pads and pillows, which match best-back-massagers intent; search.mjs unavailable (no .env.local)	written round-05
+best-rollators	duplicate	duplicate of best-rollators-for-seniors (same search intent, rollators are bought for older users)	written round-05
 best-lift-chairs	duplicate	duplicate of best-lift-chairs-for-elderly	pending
-best-lift-chairs-for-bariatric	duplicate	duplicate of best-heavy-duty-lift-chairs (bariatric = heavy-duty weight rating)	requeued round-05
+best-lift-chairs-for-bariatric	duplicate	duplicate of best-heavy-duty-lift-chairs (bariatric = heavy-duty weight rating)	written round-05
 best-grab-bars	duplicate	duplicate of best-grab-bars-for-seniors	pending
-best-grab-bars-for-showers	duplicate	duplicate of best-grab-bars-for-seniors (same wall-mount shower bars, 10 of 14 candidates shared)	requeued round-05
-best-bidet-toilet-seats-for-elongated-toilets	duplicate	duplicate of best-bidet-toilet-seats (most bidet seats ship in elongated size, 8 of 12 candidates shared)	requeued round-05
+best-grab-bars-for-showers	duplicate	duplicate of best-grab-bars-for-seniors (same wall-mount shower bars, 10 of 14 candidates shared)	written round-05
+best-bidet-toilet-seats-for-elongated-toilets	duplicate	duplicate of best-bidet-toilet-seats (most bidet seats ship in elongated size, 8 of 12 candidates shared)	written round-05
 best-otc-hearing-aids	duplicate	duplicate of best-otc-hearing-aids-for-seniors	pending
 best-compression-socks	duplicate	duplicate of best-compression-socks-for-seniors	pending
-best-foot-massagers	duplicate	duplicate of best-shiatsu-foot-massagers (head term, shiatsu is the dominant type, 8 of 13 candidates shared)	requeued round-05
-best-jar-openers	duplicate	duplicate of best-jar-openers-for-seniors (round 01)	requeued round-05
-best-folding-walkers-for-seniors	duplicate	duplicate of best-folding-walkers (round 01)	requeued round-05
-best-electric-mobility-scooters-for-seniors	duplicate	duplicate of best-mobility-scooters	requeued round-05
-best-all-terrain-mobility-scooters-for-seniors	duplicate	duplicate of best-mobility-scooters-for-outdoor-use	requeued round-05
-best-wheelchairs-with-cushions	thin	fewer than 4 on-topic products: the input holds only seat cushions, no wheelchairs (cushions are covered by best-seat-cushions-for-wheelchairs)	requeued round-05
-best-lift-recliners-for-elderly	duplicate	duplicate of best-lift-chairs-for-elderly	requeued round-05
-best-full-body-massage-chairs	duplicate	duplicate of best-massage-chairs-for-seniors (same chairs already used in 3 massage chair guides)	requeued round-05
-best-patient-lifts-for-home-care	duplicate	duplicate of best-patient-lifts (same input, earlier in the slug list)	requeued round-05
-best-bariatric-rollators	duplicate	duplicate of best-heavy-duty-rollators (round 01 guide already covers 450 to 550 lb bariatric rollators with the same candidates)	requeued round-05
-best-rollators-with-seats	duplicate	duplicate of best-rollators-for-seniors (every rollator has a seat; same candidates and intent)	requeued round-05
-best-with-handles-raised-toilet-seats	duplicate	duplicate of best-raised-toilet-seats (round 01 guide's lineup is already 5 of 6 seats with arms or handles, same candidates)	requeued round-05
-best-warm-water-bidet-toilet-seats	duplicate	duplicate of best-electric-bidet-toilet-seats (warm water seats are the heated electric seats that guide covers; same XCQQ S9BL and KEETO B01V candidates, plus Brondell Swash already in best-bidet-toilet-seats)	requeued round-05
-best-upper-arm-blood-pressure-monitors	duplicate	duplicate of best-blood-pressure-monitors (round 01 guide is all upper arm models with the same iHealth Track and OMRON Bronze, Iron and Platinum candidates)	requeued round-05
-best-heavy-duty-lift-recliners	duplicate	duplicate of best-heavy-duty-lift-chairs (same intent; shares REHOUSING 500 lb and CANMOV 46 in and 27 in candidates)	requeued round-05
-best-back-massagers-for-shiatsu	duplicate	duplicate of best-back-massagers (round 01 guide is nearly all shiatsu units and shares Zyllion ZMA-13, Nekteck, Snailax and Boriwat candidates)	requeued round-05
-best-massage-chairs	duplicate	duplicate of best-full-body-massage-chairs (earlier in round-02-slugs.txt) and best-massage-chairs-for-seniors (shares FURNIMAT and JIATULUNVO candidates)	requeued round-05
-best-hospital-beds-for-home-care	duplicate	duplicate of best-hospital-beds-for-seniors (round 01/02)	requeued round-05
-best-zero-gravity-chairs	duplicate	duplicate of best-zero-gravity-chairs-for-patios (same outdoor lounger intent)	requeued round-05
-best-zero-gravity-chairs-for-outdoor-use	duplicate	duplicate of best-zero-gravity-chairs-for-patios	requeued round-05
-best-massage-chairs-under-300	thin	no full-body massage chair in the candidates is priced under the $300 cap; the in-cap items are gaming and office chairs, a theater recliner, a folding tattoo chair and seat pads (off topic), so fewer than 4 fit	requeued round-05
-best-massage-chairs-under-500	thin	only 2 full-body massage chairs (HomJoones, AYJOIR) are under the $500 cap; the other in-cap items are massage office chairs and a seat pad (off topic), so fewer than 4 fit	requeued round-05
-best-power-lift-recliners-for-seniors	duplicate	duplicate of best-lift-chairs-for-elderly	requeued round-05
-best-assist-bed-rails-for-seniors	duplicate	duplicate of best-bed-rails-for-seniors	requeued round-05
+best-foot-massagers	duplicate	duplicate of best-shiatsu-foot-massagers (head term, shiatsu is the dominant type, 8 of 13 candidates shared)	written round-05
+best-jar-openers	duplicate	duplicate of best-jar-openers-for-seniors (round 01)	written round-05
+best-folding-walkers-for-seniors	duplicate	duplicate of best-folding-walkers (round 01)	written round-05
+best-electric-mobility-scooters-for-seniors	duplicate	duplicate of best-mobility-scooters	written round-05
+best-all-terrain-mobility-scooters-for-seniors	duplicate	duplicate of best-mobility-scooters-for-outdoor-use	written round-05
+best-wheelchairs-with-cushions	thin	fewer than 4 on-topic products: the input holds only seat cushions, no wheelchairs (cushions are covered by best-seat-cushions-for-wheelchairs)	written round-05
+best-lift-recliners-for-elderly	duplicate	duplicate of best-lift-chairs-for-elderly	written round-05
+best-full-body-massage-chairs	duplicate	duplicate of best-massage-chairs-for-seniors (same chairs already used in 3 massage chair guides)	written round-05
+best-patient-lifts-for-home-care	duplicate	duplicate of best-patient-lifts (same input, earlier in the slug list)	written round-05
+best-bariatric-rollators	duplicate	duplicate of best-heavy-duty-rollators (round 01 guide already covers 450 to 550 lb bariatric rollators with the same candidates)	written round-05
+best-rollators-with-seats	duplicate	duplicate of best-rollators-for-seniors (every rollator has a seat; same candidates and intent)	written round-05
+best-with-handles-raised-toilet-seats	duplicate	duplicate of best-raised-toilet-seats (round 01 guide's lineup is already 5 of 6 seats with arms or handles, same candidates)	written round-05
+best-warm-water-bidet-toilet-seats	duplicate	duplicate of best-electric-bidet-toilet-seats (warm water seats are the heated electric seats that guide covers; same XCQQ S9BL and KEETO B01V candidates, plus Brondell Swash already in best-bidet-toilet-seats)	written round-05
+best-upper-arm-blood-pressure-monitors	duplicate	duplicate of best-blood-pressure-monitors (round 01 guide is all upper arm models with the same iHealth Track and OMRON Bronze, Iron and Platinum candidates)	written round-05
+best-heavy-duty-lift-recliners	duplicate	duplicate of best-heavy-duty-lift-chairs (same intent; shares REHOUSING 500 lb and CANMOV 46 in and 27 in candidates)	written round-05
+best-back-massagers-for-shiatsu	duplicate	duplicate of best-back-massagers (round 01 guide is nearly all shiatsu units and shares Zyllion ZMA-13, Nekteck, Snailax and Boriwat candidates)	written round-05
+best-massage-chairs	duplicate	duplicate of best-full-body-massage-chairs (earlier in round-02-slugs.txt) and best-massage-chairs-for-seniors (shares FURNIMAT and JIATULUNVO candidates)	written round-05
+best-hospital-beds-for-home-care	duplicate	duplicate of best-hospital-beds-for-seniors (round 01/02)	written round-05
+best-zero-gravity-chairs	duplicate	duplicate of best-zero-gravity-chairs-for-patios (same outdoor lounger intent)	written round-05
+best-zero-gravity-chairs-for-outdoor-use	duplicate	duplicate of best-zero-gravity-chairs-for-patios	written round-05
+best-massage-chairs-under-300	thin	no full-body massage chair in the candidates is priced under the $300 cap; the in-cap items are gaming and office chairs, a theater recliner, a folding tattoo chair and seat pads (off topic), so fewer than 4 fit	written round-05
+best-massage-chairs-under-500	thin	only 2 full-body massage chairs (HomJoones, AYJOIR) are under the $500 cap; the other in-cap items are massage office chairs and a seat pad (off topic), so fewer than 4 fit	written round-05
+best-power-lift-recliners-for-seniors	duplicate	duplicate of best-lift-chairs-for-elderly	written round-05
+best-assist-bed-rails-for-seniors	duplicate	duplicate of best-bed-rails-for-seniors	written round-05
 best-power-wheelchairs	duplicate	duplicate of best-power-wheelchairs-for-seniors	pending
-best-lightweight-transport-wheelchairs	duplicate	duplicate of best-transport-wheelchairs-for-seniors	requeued round-05
-best-power-lift-recliners	duplicate	duplicate of best-lift-chairs-for-elderly	requeued round-05
-best-assist-bed-rails	duplicate	duplicate of best-bed-rails-for-seniors	requeued round-05
-best-oversized-zero-gravity-chairs	duplicate	duplicate of best-heavy-duty-zero-gravity-chairs	requeued round-05
-best-wheelchair-ramps	duplicate	duplicate of best-wheelchair-ramps-for-home	requeued round-05
-best-stair-lifts	thin	only 3 real stair lifts in the pool (AmeriGlide Rave 2, Universal Stair Lift, Harmar 350-OD); the rest are stair-climbing dollies, ladder levelers, stair canes, an evacuation chair and a power adapter	requeued round-05
-best-treadmills-for-seniors	duplicate	duplicate of the existing guide best-walking-pads-for-seniors (titled Walking Pads and Treadmills for Seniors), which already uses four of these long-handrail treadmills; the remaining pool is mostly Redliro colour/version listings	requeued round-05
+best-lightweight-transport-wheelchairs	duplicate	duplicate of best-transport-wheelchairs-for-seniors	written round-05
+best-power-lift-recliners	duplicate	duplicate of best-lift-chairs-for-elderly	written round-05
+best-assist-bed-rails	duplicate	duplicate of best-bed-rails-for-seniors	written round-05
+best-oversized-zero-gravity-chairs	duplicate	duplicate of best-heavy-duty-zero-gravity-chairs	written round-05
+best-wheelchair-ramps	duplicate	duplicate of best-wheelchair-ramps-for-home	written round-05
+best-stair-lifts	thin	only 3 real stair lifts in the pool (AmeriGlide Rave 2, Universal Stair Lift, Harmar 350-OD); the rest are stair-climbing dollies, ladder levelers, stair canes, an evacuation chair and a power adapter	written round-05
+best-treadmills-for-seniors	duplicate	duplicate of the existing guide best-walking-pads-for-seniors (titled Walking Pads and Treadmills for Seniors), which already uses four of these long-handrail treadmills; the remaining pool is mostly Redliro colour/version listings	written round-05
 best-transfer-benches	duplicate	duplicate of best-transfer-benches-for-elderly	pending
 best-walk-in-tubs	duplicate	duplicate of best-walk-in-tubs-for-seniors	pending
-best-step-through-electric-bikes-for-seniors	thin	only 3 distinct unused 2-wheel models (URLIFE, Funhang cruiser, ZoulaGlide); overlaps best-electric-bikes-for-seniors (bikes and trikes)	requeued round-05
-best-sock-aids-for-arthritis	duplicate	duplicate of best-sock-aids-for-seniors	requeued round-05
-best-folding-wheelchair-ramps	duplicate	duplicate of best-portable-wheelchair-ramps	requeued round-05
-best-electric-patient-lifts	duplicate	duplicate of best-patient-lifts (lineup already mostly electric)	requeued round-05
-best-coccyx-cushions-for-tailbone-pain	duplicate	duplicate of best-coccyx-cushions	requeued round-05
-best-with-handles-garden-kneelers	duplicate	duplicate of best-garden-kneelers-for-seniors	requeued round-05
-best-steerable-knee-scooters	duplicate	duplicate of best-knee-scooters	requeued round-05
-best-all-terrain-knee-scooters	thin	overlaps best-knee-scooters (Vive and both BlessReach all-terrain models already there); pool left only KneeRover, SUCCU and BlessReach color variants	requeued round-05
-best-transfer-boards-for-wheelchair-users	duplicate	duplicate of best-transfer-boards-for-seniors	requeued round-05
-best-bed-alarms-for-fall-prevention	duplicate	duplicate of best-bed-alarms-for-seniors	requeued round-05
-best-heated-seat-cushions-for-cars	thin	pool has 6 non-heated cushions and heated pads whose data never states a 12V car plug; only 1 (USB, car charger) confirmed for car use	requeued round-05
-best-heated-massage-cushions	duplicate	duplicate of best-massage-cushions	requeued round-05
-best-button-hooks-for-arthritis	duplicate	duplicate of best-button-hooks-for-seniors	requeued round-05
-best-ottomans-for-recliners	thin	pool is 12 recliner-plus-ottoman chair sets, no standalone ottomans; overlaps existing recliner guides	requeued round-05
+best-step-through-electric-bikes-for-seniors	thin	only 3 distinct unused 2-wheel models (URLIFE, Funhang cruiser, ZoulaGlide); overlaps best-electric-bikes-for-seniors (bikes and trikes)	written round-05
+best-sock-aids-for-arthritis	duplicate	duplicate of best-sock-aids-for-seniors	written round-05
+best-folding-wheelchair-ramps	duplicate	duplicate of best-portable-wheelchair-ramps	written round-05
+best-electric-patient-lifts	duplicate	duplicate of best-patient-lifts (lineup already mostly electric)	written round-05
+best-coccyx-cushions-for-tailbone-pain	duplicate	duplicate of best-coccyx-cushions	written round-05
+best-with-handles-garden-kneelers	duplicate	duplicate of best-garden-kneelers-for-seniors	written round-05
+best-steerable-knee-scooters	duplicate	duplicate of best-knee-scooters	written round-05
+best-all-terrain-knee-scooters	thin	overlaps best-knee-scooters (Vive and both BlessReach all-terrain models already there); pool left only KneeRover, SUCCU and BlessReach color variants	written round-05
+best-transfer-boards-for-wheelchair-users	duplicate	duplicate of best-transfer-boards-for-seniors	written round-05
+best-bed-alarms-for-fall-prevention	duplicate	duplicate of best-bed-alarms-for-seniors	written round-05
+best-heated-seat-cushions-for-cars	thin	pool has 6 non-heated cushions and heated pads whose data never states a 12V car plug; only 1 (USB, car charger) confirmed for car use	written round-05
+best-heated-massage-cushions	duplicate	duplicate of best-massage-cushions	written round-05
+best-button-hooks-for-arthritis	duplicate	duplicate of best-button-hooks-for-seniors	written round-05
+best-ottomans-for-recliners	thin	pool is 12 recliner-plus-ottoman chair sets, no standalone ottomans; overlaps existing recliner guides	written round-05
 best-bidet-toilet-seats-for-seniors	duplicate	duplicate of best-bidet-toilet-seats	pending
 best-blood-pressure-monitors-for-seniors	duplicate	duplicate of best-blood-pressure-monitors	pending
 best-heating-pads-for-seniors	duplicate	duplicate of best-heating-pads	pending
-best-gifts-for-mom	duplicate	duplicate of best-gifts-for-elderly-women (existing guide, same audience)	requeued round-05
-best-gifts-for-dad	duplicate	duplicate of best-gifts-for-elderly-dad (same audience on this site)	requeued round-05
-best-gifts-for-elderly-mom	duplicate	duplicate of best-gifts-for-elderly-women	requeued round-05
-best-gifts-for-elderly-men	duplicate	duplicate of best-gifts-for-elderly-dad	requeued round-05
-best-gifts-for-80-year-old-woman	duplicate	duplicate of best-gifts-for-elderly-women	requeued round-05
-best-gifts-for-80-year-old-man	duplicate	duplicate of best-gifts-for-elderly-dad	requeued round-05
-best-gifts-for-90-year-old-woman	duplicate	duplicate of best-gifts-for-elderly-women	requeued round-05
-best-gifts-for-90-year-old-man	duplicate	duplicate of best-gifts-for-elderly-dad	requeued round-05
-best-gifts-for-70-year-old-woman	duplicate	duplicate of best-gifts-for-elderly-women	requeued round-05
-best-gifts-for-70-year-old-man	duplicate	duplicate of best-gifts-for-elderly-dad	requeued round-05
-best-gifts-for-great-grandma	duplicate	duplicate of best-gifts-for-grandma	requeued round-05
-best-gifts-for-great-grandpa	duplicate	duplicate of best-gifts-for-grandpa	requeued round-05
-best-gifts-for-seniors-with-alzheimers	duplicate	duplicate of best-gifts-for-seniors-with-dementia	requeued round-05
-best-gifts-for-new-retirees	duplicate	duplicate of best-gifts-for-retirees	requeued round-05
-best-gifts-for-grandparents-living-far-away	duplicate	duplicate of best-gifts-for-long-distance-grandparents	requeued round-05
-best-gifts-for-seniors-who-cant-leave-the-house	thin	input has only 2 candidates, neither on-topic (fewer than 4)	requeued round-05
-best-gifts-for-seniors-in-memory-care	duplicate	duplicate of best-gifts-for-seniors-with-dementia	requeued round-05
-best-gifts-for-seniors-who-are-hard-to-shop-for	duplicate	duplicate of best-gifts-for-seniors-who-have-everything	requeued round-05
-best-gifts-for-seniors-who-are-tech-averse	thin	input has 0 candidates	requeued round-05
-best-pillows-for-seniors-under-25	thin	input has only 2 candidates (fewer than 4)	requeued round-05
-best-grab-bars-for-elderly	duplicate	duplicate of best-grab-bars-for-seniors (round 01)	requeued round-05
+best-gifts-for-mom	duplicate	duplicate of best-gifts-for-elderly-women (existing guide, same audience)	written round-05
+best-gifts-for-dad	duplicate	duplicate of best-gifts-for-elderly-dad (same audience on this site)	written round-05
+best-gifts-for-elderly-mom	duplicate	duplicate of best-gifts-for-elderly-women	written round-05
+best-gifts-for-elderly-men	duplicate	duplicate of best-gifts-for-elderly-dad	written round-05
+best-gifts-for-80-year-old-woman	duplicate	duplicate of best-gifts-for-elderly-women	written round-05
+best-gifts-for-80-year-old-man	duplicate	duplicate of best-gifts-for-elderly-dad	written round-05
+best-gifts-for-90-year-old-woman	duplicate	duplicate of best-gifts-for-elderly-women	written round-05
+best-gifts-for-90-year-old-man	duplicate	duplicate of best-gifts-for-elderly-dad	written round-05
+best-gifts-for-70-year-old-woman	duplicate	duplicate of best-gifts-for-elderly-women	written round-05
+best-gifts-for-70-year-old-man	duplicate	duplicate of best-gifts-for-elderly-dad	written round-05
+best-gifts-for-great-grandma	duplicate	duplicate of best-gifts-for-grandma	written round-05
+best-gifts-for-great-grandpa	duplicate	duplicate of best-gifts-for-grandpa	written round-05
+best-gifts-for-seniors-with-alzheimers	duplicate	duplicate of best-gifts-for-seniors-with-dementia	written round-05
+best-gifts-for-new-retirees	duplicate	duplicate of best-gifts-for-retirees	written round-05
+best-gifts-for-grandparents-living-far-away	duplicate	duplicate of best-gifts-for-long-distance-grandparents	written round-05
+best-gifts-for-seniors-who-cant-leave-the-house	thin	input has only 2 candidates, neither on-topic (fewer than 4)	written round-05
+best-gifts-for-seniors-in-memory-care	duplicate	duplicate of best-gifts-for-seniors-with-dementia	written round-05
+best-gifts-for-seniors-who-are-hard-to-shop-for	duplicate	duplicate of best-gifts-for-seniors-who-have-everything	written round-05
+best-gifts-for-seniors-who-are-tech-averse	thin	input has 0 candidates	written round-05
+best-pillows-for-seniors-under-25	thin	input has only 2 candidates (fewer than 4)	written round-05
+best-grab-bars-for-elderly	duplicate	duplicate of best-grab-bars-for-seniors (round 01)	written round-05
 best-bidet-toilet-seats-for-elderly	duplicate	duplicate of best-bidet-toilet-seats-for-seniors	pending
 best-blood-pressure-monitors-for-elderly	duplicate	duplicate of best-blood-pressure-monitors-for-seniors	pending
-best-otc-hearing-aids-for-elderly	duplicate	duplicate of best-otc-hearing-aids-for-seniors (round 01)	requeued round-05
-best-tablets-for-elderly	duplicate	duplicate of best-tablets-for-seniors (round 01)	requeued round-05
+best-otc-hearing-aids-for-elderly	duplicate	duplicate of best-otc-hearing-aids-for-seniors (round 01)	written round-05
+best-tablets-for-elderly	duplicate	duplicate of best-tablets-for-seniors (round 01)	written round-05
 best-heating-pads-for-elderly	duplicate	duplicate of best-heating-pads-for-seniors	pending
-best-jar-openers-for-elderly	duplicate	duplicate of best-jar-openers-for-seniors (round 01)	requeued round-05
-best-mattresses-for-elderly	duplicate	duplicate of best-mattresses-for-seniors (round 01)	requeued round-05
+best-jar-openers-for-elderly	duplicate	duplicate of best-jar-openers-for-seniors (round 01)	written round-05
+best-mattresses-for-elderly	duplicate	duplicate of best-mattresses-for-seniors (round 01)	written round-05
 best-pillows-for-elderly	duplicate	duplicate of best-pillows-for-seniors	pending
 best-seat-cushions-for-elderly	duplicate	duplicate of best-seat-cushions-for-seniors	pending
-best-lift-recliners-for-seniors	duplicate	duplicate of best-power-lift-recliners-for-seniors (and best-lift-chairs-for-elderly)	requeued round-05
-best-toilet-safety-rails-for-seniors	duplicate	duplicate of best-toilet-safety-rails (round 01)	requeued round-05
-best-pulse-oximeters-for-seniors	duplicate	duplicate of best-pulse-oximeters-for-home (round 01)	requeued round-05
-best-weighted-blankets-for-seniors	duplicate	duplicate of best-weighted-blankets (round 01)	requeued round-05
-best-back-massagers-for-seniors	duplicate	duplicate of best-back-massagers (round 01)	requeued round-05
-best-lightweight-vacuums-for-seniors	duplicate	duplicate of best-lightweight-vacuums (earlier in round 03 list)	requeued round-05
-best-walkers-under-50	thin	input has no walker under the cap (only one rollator over $50, bags and seat covers); fewer than 4 on-topic	requeued round-05
-best-walkers-under-75	thin	input is mostly off-topic (books, TV stand, hoodies); only 1 walker under the cap	requeued round-05
-best-rollators-under-50	thin	input is rollator bags and seat covers only; no rollator under the cap	requeued round-05
-best-rollators-under-75	thin	input has only 2 candidates (fewer than 4)	requeued round-05
-best-shower-chairs-under-25	thin	only 2 candidates under the cap (two near identical folding stools); fewer than 4	requeued round-05
-best-grab-bars-under-25	thin	only 1 candidate under the cap; fewer than 4	requeued round-05
-best-grab-bars-under-35	thin	only 2 candidates under the cap; fewer than 4	requeued round-05
-best-raised-toilet-seats-under-25	thin	no candidate under the cap	requeued round-05
-best-tablets-under-75	thin	input has no tablet under the cap (only mounts, cables and pill tablets)	requeued round-05
-best-compression-socks-under-15	thin	only 3 candidates under the cap; fewer than 4	requeued round-05
-best-foot-massagers-under-25	thin	only 2 candidates under the cap (a roller and an EMS pad); fewer than 4	requeued round-05
-best-foot-massagers-under-35	thin	only 2 foot massagers under the cap; fewer than 4	requeued round-05
-best-mattresses-for-seniors-under-200	thin	input has 1 mattress under the cap; rest are beds over the cap or accessories	requeued round-05
-best-pillows-under-15	thin	input is off topic (pool pillows, pillowcases, bolsters); no bed pillow under the cap	requeued round-05
+best-lift-recliners-for-seniors	duplicate	duplicate of best-power-lift-recliners-for-seniors (and best-lift-chairs-for-elderly)	written round-05
+best-toilet-safety-rails-for-seniors	duplicate	duplicate of best-toilet-safety-rails (round 01)	written round-05
+best-pulse-oximeters-for-seniors	duplicate	duplicate of best-pulse-oximeters-for-home (round 01)	written round-05
+best-weighted-blankets-for-seniors	duplicate	duplicate of best-weighted-blankets (round 01)	written round-05
+best-back-massagers-for-seniors	duplicate	duplicate of best-back-massagers (round 01)	written round-05
+best-lightweight-vacuums-for-seniors	duplicate	duplicate of best-lightweight-vacuums (earlier in round 03 list)	written round-05
+best-walkers-under-50	thin	input has no walker under the cap (only one rollator over $50, bags and seat covers); fewer than 4 on-topic	written round-05
+best-walkers-under-75	thin	input is mostly off-topic (books, TV stand, hoodies); only 1 walker under the cap	written round-05
+best-rollators-under-50	thin	input is rollator bags and seat covers only; no rollator under the cap	written round-05
+best-rollators-under-75	thin	input has only 2 candidates (fewer than 4)	written round-05
+best-shower-chairs-under-25	thin	only 2 candidates under the cap (two near identical folding stools); fewer than 4	written round-05
+best-grab-bars-under-25	thin	only 1 candidate under the cap; fewer than 4	written round-05
+best-grab-bars-under-35	thin	only 2 candidates under the cap; fewer than 4	written round-05
+best-raised-toilet-seats-under-25	thin	no candidate under the cap	written round-05
+best-tablets-under-75	thin	input has no tablet under the cap (only mounts, cables and pill tablets)	written round-05
+best-compression-socks-under-15	thin	only 3 candidates under the cap; fewer than 4	written round-05
+best-foot-massagers-under-25	thin	only 2 candidates under the cap (a roller and an EMS pad); fewer than 4	written round-05
+best-foot-massagers-under-35	thin	only 2 foot massagers under the cap; fewer than 4	written round-05
+best-mattresses-for-seniors-under-200	thin	input has 1 mattress under the cap; rest are beds over the cap or accessories	written round-05
+best-pillows-under-15	thin	input is off topic (pool pillows, pillowcases, bolsters); no bed pillow under the cap	written round-05
 best-recliners-for-seniors-under-200	duplicate	duplicate of best-recliners-under-200 (round 01)	pending
-best-walkers	duplicate	duplicate of best-walkers-for-seniors (round 01)	requeued round-05
-best-raised-toilet-seats-for-bariatric	duplicate	duplicate of best-heavy-duty-raised-toilet-seats	requeued round-05
-best-raised-toilet-seats-for-after-knee-surgery	duplicate	duplicate of best-raised-toilet-seats-for-after-hip-replacement (same post surgery raised seat need and candidates)	requeued round-05
-best-pill-organizers-for-seniors	duplicate	duplicate of best-pill-organizers (earlier in round 03 list)	requeued round-05
-best-tablets	duplicate	duplicate of best-tablets-for-seniors (existing guide)	requeued round-05
-best-tablets-for-low-vision	thin	input has no tablets (low vision paper, eye vitamins, screen magnifiers)	requeued round-05
-best-tablets-for-dementia	thin	only 3 tablets in input; rest are prescription drug listings, a dog supplement and a sorting toy	requeued round-05
-best-tablets-for-simple-use	thin	only 1 tablet (GrandPad, already in best-tablets-for-seniors); rest are cleaning tablets	requeued round-05
-best-tablets-for-first-time-users	thin	no adult tablets in input (manuals, kids learning toys)	requeued round-05
-best-jar-openers-for-weak-hands	duplicate	duplicate of best-jar-openers-for-arthritis (same intent and candidates)	requeued round-05
-best-jar-openers-for-stuck-lids	duplicate	duplicate of best-jar-openers-for-seniors (general jar opener intent, same Otstar, OXO and Oleex candidates)	requeued round-05
-best-jar-openers-for-parkinsons	duplicate	duplicate of best-jar-openers-for-one-handed-use (tremor needs are met by the same one-handed and electric openers; input holds only the arthritis list)	requeued round-05
-best-mattresses	duplicate	duplicate of best-mattresses-for-seniors (existing guide)	requeued round-05
-best-pillows	duplicate	duplicate of best-pillows-for-seniors (earlier in round 03 list)	requeued round-05
-best-pillows-for-neck-pain	duplicate	duplicate of best-orthopedic-pillows (existing cervical pillow guide with the same Royal Therapy, Mellow and CosBed candidates)	requeued round-05
-best-seat-cushions	duplicate	duplicate of best-seat-cushions-for-seniors (earlier in round 03 list)	requeued round-05
-best-seat-cushions-for-tailbone-pain	duplicate	duplicate of best-coccyx-cushions-for-tailbone-pain (earlier in round 03 list)	requeued round-05
+best-walkers	duplicate	duplicate of best-walkers-for-seniors (round 01)	written round-05
+best-raised-toilet-seats-for-bariatric	duplicate	duplicate of best-heavy-duty-raised-toilet-seats	written round-05
+best-raised-toilet-seats-for-after-knee-surgery	duplicate	duplicate of best-raised-toilet-seats-for-after-hip-replacement (same post surgery raised seat need and candidates)	written round-05
+best-pill-organizers-for-seniors	duplicate	duplicate of best-pill-organizers (earlier in round 03 list)	written round-05
+best-tablets	duplicate	duplicate of best-tablets-for-seniors (existing guide)	written round-05
+best-tablets-for-low-vision	thin	input has no tablets (low vision paper, eye vitamins, screen magnifiers)	written round-05
+best-tablets-for-dementia	thin	only 3 tablets in input; rest are prescription drug listings, a dog supplement and a sorting toy	written round-05
+best-tablets-for-simple-use	thin	only 1 tablet (GrandPad, already in best-tablets-for-seniors); rest are cleaning tablets	written round-05
+best-tablets-for-first-time-users	thin	no adult tablets in input (manuals, kids learning toys)	written round-05
+best-jar-openers-for-weak-hands	duplicate	duplicate of best-jar-openers-for-arthritis (same intent and candidates)	written round-05
+best-jar-openers-for-stuck-lids	duplicate	duplicate of best-jar-openers-for-seniors (general jar opener intent, same Otstar, OXO and Oleex candidates)	written round-05
+best-jar-openers-for-parkinsons	duplicate	duplicate of best-jar-openers-for-one-handed-use (tremor needs are met by the same one-handed and electric openers; input holds only the arthritis list)	written round-05
+best-mattresses	duplicate	duplicate of best-mattresses-for-seniors (existing guide)	written round-05
+best-pillows	duplicate	duplicate of best-pillows-for-seniors (earlier in round 03 list)	written round-05
+best-pillows-for-neck-pain	duplicate	duplicate of best-orthopedic-pillows (existing cervical pillow guide with the same Royal Therapy, Mellow and CosBed candidates)	written round-05
+best-seat-cushions	duplicate	duplicate of best-seat-cushions-for-seniors (earlier in round 03 list)	written round-05
+best-seat-cushions-for-tailbone-pain	duplicate	duplicate of best-coccyx-cushions-for-tailbone-pain (earlier in round 03 list)	written round-05
 best-canes-for-elderly	duplicate	duplicate of best-canes-for-seniors	pending
 best-medical-alert-systems-for-elderly	duplicate	duplicate of best-medical-alert-systems-for-seniors	pending
-best-reacher-grabbers-for-elderly	duplicate	duplicate of best-reacher-grabbers-for-seniors (existing guide)	requeued round-05
-best-bedside-commodes-for-seniors	duplicate	duplicate of best-bedside-commodes (existing guide)	requeued round-05
-best-tens-units-for-seniors	duplicate	duplicate of best-tens-units (earlier in round 03 list)	requeued round-05
-best-neck-massagers-for-seniors	duplicate	duplicate of best-neck-massagers (earlier in round 03 list)	requeued round-05
-best-mobility-scooters-under-300	thin	only 1 scooter in the input lists at or below the cap	requeued round-05
-best-mobility-scooters-under-500	thin	no scooter in the input lists at or below the cap	requeued round-05
-best-mothers-day-gifts-for-seniors	duplicate	duplicate of best-gifts-for-elderly-mom	requeued round-05
-best-fathers-day-gifts-for-seniors	duplicate	duplicate of best-gifts-for-elderly-dad	requeued round-05
-best-retirement-gifts-for-seniors	duplicate	duplicate of best-gifts-for-retirees	requeued round-05
+best-reacher-grabbers-for-elderly	duplicate	duplicate of best-reacher-grabbers-for-seniors (existing guide)	written round-05
+best-bedside-commodes-for-seniors	duplicate	duplicate of best-bedside-commodes (existing guide)	written round-05
+best-tens-units-for-seniors	duplicate	duplicate of best-tens-units (earlier in round 03 list)	written round-05
+best-neck-massagers-for-seniors	duplicate	duplicate of best-neck-massagers (earlier in round 03 list)	written round-05
+best-mobility-scooters-under-300	thin	only 1 scooter in the input lists at or below the cap	written round-05
+best-mobility-scooters-under-500	thin	no scooter in the input lists at or below the cap	written round-05
+best-mothers-day-gifts-for-seniors	duplicate	duplicate of best-gifts-for-elderly-mom	written round-05
+best-fathers-day-gifts-for-seniors	duplicate	duplicate of best-gifts-for-elderly-dad	written round-05
+best-retirement-gifts-for-seniors	duplicate	duplicate of best-gifts-for-retirees	written round-05
 best-christmas-gifts-for-elderly	duplicate	duplicate of best-christmas-gifts-for-seniors	pending
 best-birthday-gifts-for-elderly	duplicate	duplicate of best-birthday-gifts-for-seniors	pending
 best-mothers-day-gifts-for-elderly	duplicate	duplicate of best-mothers-day-gifts-for-seniors	pending
@@ -168,43 +168,43 @@ best-anniversary-gifts-for-elderly	duplicate	duplicate of best-anniversary-gifts
 best-grandparents-day-gifts-for-elderly	duplicate	duplicate of best-grandparents-day-gifts-for-seniors	pending
 best-hanukkah-gifts-for-elderly	duplicate	duplicate of best-hanukkah-gifts-for-seniors	pending
 best-new-years-gifts-for-elderly	duplicate	duplicate of best-new-years-gifts-for-seniors	pending
-best-birthday-gifts-for-grandma	duplicate	duplicate of best-gifts-for-grandma	requeued round-05
-best-mothers-day-gifts-for-grandma	duplicate	duplicate of best-gifts-for-grandma	requeued round-05
-best-fathers-day-gifts-for-grandma	thin	off-topic keyword (Father's Day gifts are not bought for grandmothers)	requeued round-05
-best-sympathy-gifts-for-grandma	duplicate	duplicate of best-sympathy-gifts-for-seniors / best-gifts-for-widows; own input is loss-of-grandma memorials for grandchildren (off-audience)	requeued round-05
-best-retirement-gifts-for-grandma	duplicate	duplicate of best-gifts-for-retirees	requeued round-05
-best-grandparents-day-gifts-for-grandma	duplicate	duplicate of best-gifts-for-grandma	requeued round-05
-best-shower-benches-for-seniors-under-50	thin	in-budget items are shower chairs plus one bamboo stool; that lineup is best-shower-chairs-for-seniors-under-50 (earlier in round 03 list); every transfer bench is over the cap	requeued round-05
+best-birthday-gifts-for-grandma	duplicate	duplicate of best-gifts-for-grandma	written round-05
+best-mothers-day-gifts-for-grandma	duplicate	duplicate of best-gifts-for-grandma	written round-05
+best-fathers-day-gifts-for-grandma	thin	off-topic keyword (Father's Day gifts are not bought for grandmothers)	written round-05
+best-sympathy-gifts-for-grandma	duplicate	duplicate of best-sympathy-gifts-for-seniors / best-gifts-for-widows; own input is loss-of-grandma memorials for grandchildren (off-audience)	written round-05
+best-retirement-gifts-for-grandma	duplicate	duplicate of best-gifts-for-retirees	written round-05
+best-grandparents-day-gifts-for-grandma	duplicate	duplicate of best-gifts-for-grandma	written round-05
+best-shower-benches-for-seniors-under-50	thin	in-budget items are shower chairs plus one bamboo stool; that lineup is best-shower-chairs-for-seniors-under-50 (earlier in round 03 list); every transfer bench is over the cap	written round-05
 best-wheelchairs-for-elderly	duplicate	duplicate of best-wheelchairs-for-seniors	pending
-best-transport-wheelchairs-for-elderly	duplicate	duplicate of best-transport-wheelchairs-for-seniors (existing guide)	requeued round-05
-best-bed-rails-for-elderly	duplicate	duplicate of best-bed-rails-for-seniors (existing guide)	requeued round-05
-best-shower-benches-for-elderly	duplicate	duplicate of best-shower-benches-for-seniors (existing guide)	requeued round-05
+best-transport-wheelchairs-for-elderly	duplicate	duplicate of best-transport-wheelchairs-for-seniors (existing guide)	written round-05
+best-bed-rails-for-elderly	duplicate	duplicate of best-bed-rails-for-seniors (existing guide)	written round-05
+best-shower-benches-for-elderly	duplicate	duplicate of best-shower-benches-for-seniors (existing guide)	written round-05
 best-toilet-safety-rails-for-elderly	duplicate	duplicate of best-toilet-safety-rails-for-seniors	pending
 best-pulse-oximeters-for-elderly	duplicate	duplicate of best-pulse-oximeters-for-seniors	pending
 best-weighted-blankets-for-elderly	duplicate	duplicate of best-weighted-blankets-for-seniors	pending
-best-leg-massagers-for-elderly	duplicate	duplicate of best-leg-massagers-for-seniors (existing guide)	requeued round-05
+best-leg-massagers-for-elderly	duplicate	duplicate of best-leg-massagers-for-seniors (existing guide)	written round-05
 best-back-massagers-for-elderly	duplicate	duplicate of best-back-massagers-for-seniors	pending
 best-adaptive-clothing-for-elderly	duplicate	duplicate of best-adaptive-clothing-for-seniors	pending
-best-hospital-beds-for-elderly	duplicate	duplicate of best-hospital-beds-for-seniors (existing guide)	requeued round-05
+best-hospital-beds-for-elderly	duplicate	duplicate of best-hospital-beds-for-seniors (existing guide)	written round-05
 best-lumbar-supports-for-elderly	duplicate	duplicate of best-lumbar-supports-for-seniors	pending
 best-lightweight-vacuums-for-elderly	duplicate	duplicate of best-lightweight-vacuums-for-seniors	pending
-best-patient-lifts-for-seniors	duplicate	duplicate of best-patient-lifts (existing guide)	requeued round-05
+best-patient-lifts-for-seniors	duplicate	duplicate of best-patient-lifts (existing guide)	written round-05
 best-transfer-benches-for-seniors	duplicate	duplicate of best-transfer-benches-for-elderly	pending
-best-bath-mats-for-seniors	duplicate	duplicate of best-non-slip-bath-mats	requeued round-05
-best-wheelchair-cushions-for-seniors	duplicate	duplicate of best-seat-cushions-for-wheelchairs (existing guide)	requeued round-05
+best-bath-mats-for-seniors	duplicate	duplicate of best-non-slip-bath-mats	written round-05
+best-wheelchair-cushions-for-seniors	duplicate	duplicate of best-seat-cushions-for-wheelchairs (existing guide)	written round-05
 best-medical-alert-systems-under-75	duplicate	duplicate of best-medical-alert-systems-for-seniors-under-100 (identical in-budget pool)	pending
 best-reacher-grabbers-under-15	duplicate	duplicate of best-reacher-grabbers-for-seniors-under-25 (same budget intent, caps within 2x)	pending
 best-reacher-grabbers-under-20	duplicate	duplicate of best-reacher-grabbers-for-seniors-under-25	pending
 best-canes	duplicate	duplicate of best-canes-for-seniors	pending
 best-medical-alert-systems	duplicate	duplicate of best-medical-alert-systems-for-seniors	pending
-best-medical-alert-systems-for-living-alone	duplicate	duplicate of best-medical-alert-systems-for-seniors (same intent; candidates are the same pendants and pagers)	requeued round-05
-best-medical-alert-systems-for-home	duplicate	duplicate of best-medical-alert-systems-for-seniors (input is mostly caregiver pagers, the rest repeat the seniors pool)	requeued round-05
-best-reacher-grabbers	duplicate	duplicate of best-reacher-grabbers-for-seniors (round 01)	requeued round-05
-best-reacher-grabbers-for-kitchens	duplicate	duplicate of best-reacher-grabbers-for-high-shelves (kitchen reaching is the upper-cabinet task; same candidate pool)	requeued round-05
+best-medical-alert-systems-for-living-alone	duplicate	duplicate of best-medical-alert-systems-for-seniors (same intent; candidates are the same pendants and pagers)	written round-05
+best-medical-alert-systems-for-home	duplicate	duplicate of best-medical-alert-systems-for-seniors (input is mostly caregiver pagers, the rest repeat the seniors pool)	written round-05
+best-reacher-grabbers	duplicate	duplicate of best-reacher-grabbers-for-seniors (round 01)	written round-05
+best-reacher-grabbers-for-kitchens	duplicate	duplicate of best-reacher-grabbers-for-high-shelves (kitchen reaching is the upper-cabinet task; same candidate pool)	written round-05
 best-pill-organizers-for-elderly	duplicate	duplicate of best-pill-organizers-for-seniors	pending
 best-air-fryers-for-elderly	duplicate	duplicate of best-air-fryers-for-seniors	pending
 best-cordless-vacuums-for-elderly	duplicate	duplicate of best-cordless-vacuums-for-seniors	pending
-best-wheelchairs-for-seniors-under-200	thin	no self-propelled wheelchair under the cap (VOCIC 23 lb is over); every under-cap candidate is a transport chair, covered by best-transport-wheelchairs-for-seniors-under-200	requeued round-05
+best-wheelchairs-for-seniors-under-200	thin	no self-propelled wheelchair under the cap (VOCIC 23 lb is over); every under-cap candidate is a transport chair, covered by best-transport-wheelchairs-for-seniors-under-200	written round-05
 best-lift-recliners-for-seniors-under-750	duplicate	duplicate of best-lift-chairs-for-seniors-under-750 (lift recliner and lift chair are the same product)	pending
 best-bed-rails-under-50	duplicate	duplicate of best-bed-rails-for-seniors-under-100	pending
 best-bed-rails-under-75	duplicate	duplicate of best-bed-rails-for-seniors-under-100	pending
@@ -229,27 +229,27 @@ best-zero-gravity-chairs-under-75	duplicate	duplicate of best-zero-gravity-chair
 best-lightweight-vacuums-under-50	duplicate	duplicate of best-lightweight-vacuums-for-seniors-under-100	pending
 best-lightweight-vacuums-under-75	duplicate	duplicate of best-lightweight-vacuums-for-seniors-under-100	pending
 best-wheelchairs	duplicate	duplicate of best-wheelchairs-for-seniors	pending
-best-transport-wheelchairs-for-travel	duplicate	duplicate of best-lightweight-transport-wheelchairs (travel chairs are the light folding transport chairs; same candidate pool)	requeued round-05
-best-bed-rails	duplicate	duplicate of best-bed-rails-for-seniors (round 01)	requeued round-05
-best-bed-rails-for-adults	duplicate	duplicate of best-bed-rails-for-seniors (round 01)	requeued round-05
-best-shower-benches	duplicate	duplicate of best-shower-benches-for-seniors (existing)	requeued round-05
-best-shower-benches-for-bariatric	duplicate	duplicate of best-heavy-duty-shower-benches (bariatric and heavy duty target the same high-capacity benches)	requeued round-05
-best-toilet-safety-rails-for-bariatric	duplicate	duplicate of best-heavy-duty-toilet-safety-rails	requeued round-05
+best-transport-wheelchairs-for-travel	duplicate	duplicate of best-lightweight-transport-wheelchairs (travel chairs are the light folding transport chairs; same candidate pool)	written round-05
+best-bed-rails	duplicate	duplicate of best-bed-rails-for-seniors (round 01)	written round-05
+best-bed-rails-for-adults	duplicate	duplicate of best-bed-rails-for-seniors (round 01)	written round-05
+best-shower-benches	duplicate	duplicate of best-shower-benches-for-seniors (existing)	written round-05
+best-shower-benches-for-bariatric	duplicate	duplicate of best-heavy-duty-shower-benches (bariatric and heavy duty target the same high-capacity benches)	written round-05
+best-toilet-safety-rails-for-bariatric	duplicate	duplicate of best-heavy-duty-toilet-safety-rails	written round-05
 best-pulse-oximeters	duplicate	duplicate of best-pulse-oximeters-for-seniors	pending
-best-pulse-oximeters-for-low-vision	thin	thin: 3 candidates, one is a log book and one a sports-only oximeter; fewer than 4 on-topic	requeued round-05
-best-automatic-pill-dispensers-for-seniors	duplicate	duplicate of best-with-alarm-automatic-pill-dispensers (automatic dispensers are alarm dispensers; same intent)	requeued round-05
+best-pulse-oximeters-for-low-vision	thin	thin: 3 candidates, one is a log book and one a sports-only oximeter; fewer than 4 on-topic	written round-05
+best-automatic-pill-dispensers-for-seniors	duplicate	duplicate of best-with-alarm-automatic-pill-dispensers (automatic dispensers are alarm dispensers; same intent)	written round-05
 best-senior-cell-phones-for-seniors	duplicate	duplicate of best-senior-cell-phones	pending
 best-dementia-clocks-for-seniors	duplicate	duplicate of best-dementia-clocks	pending
-best-back-braces-for-seniors	duplicate	duplicate of best-back-braces-for-lower-back-pain (round 02; same FEATOL, Sparthos, FREETOO and MUELLER pool)	requeued round-05
-best-leg-massagers	duplicate	duplicate of best-leg-massagers-for-seniors (round 01)	requeued round-05
-best-leg-massagers-for-swollen-legs	duplicate	duplicate of best-leg-massagers-for-circulation (round 01; same air compression massagers and intent)	requeued round-05
-best-back-massagers-for-chairs	duplicate	duplicate of best-massage-cushions (a chair back massager is a massage seat cushion)	requeued round-05
+best-back-braces-for-seniors	duplicate	duplicate of best-back-braces-for-lower-back-pain (round 02; same FEATOL, Sparthos, FREETOO and MUELLER pool)	written round-05
+best-leg-massagers	duplicate	duplicate of best-leg-massagers-for-seniors (round 01)	written round-05
+best-leg-massagers-for-swollen-legs	duplicate	duplicate of best-leg-massagers-for-circulation (round 01; same air compression massagers and intent)	written round-05
+best-back-massagers-for-chairs	duplicate	duplicate of best-massage-cushions (a chair back massager is a massage seat cushion)	written round-05
 best-adaptive-clothing	duplicate	duplicate of best-adaptive-clothing-for-seniors	pending
 best-hospital-beds	duplicate	duplicate of best-hospital-beds-for-seniors (round 02)	requeued round-05
 best-hospital-beds-for-home	duplicate	duplicate of best-hospital-beds-for-home-care	requeued round-05
 best-heavy-duty-hospital-beds	duplicate	duplicate of best-hospital-beds-for-bariatric	requeued round-05
 best-hospital-beds-for-caregivers	duplicate	duplicate of best-hospital-beds-for-home-care	requeued round-05
-best-hospital-beds-for-small-rooms	thin	only 4 hospital beds in the input and none has a compact or small-room design; the rest are overbed tables, caddies and mattresses	requeued round-05
+best-hospital-beds-for-small-rooms	thin	only 4 hospital beds in the input and none has a compact or small-room design; the rest are overbed tables, caddies and mattresses	written round-05
 best-lumbar-supports	duplicate	duplicate of best-lumbar-supports-for-seniors	pending
 best-lumbar-supports-for-back-pain	duplicate	duplicate of best-lumbar-supports-for-seniors (input is back braces and pillows, same intent)	requeued round-05
 best-bedside-commodes-for-elderly	duplicate	duplicate of best-bedside-commodes-for-seniors	pending
@@ -272,33 +272,33 @@ best-air-fryers-under-25	duplicate	duplicate of best-air-fryers-for-seniors-unde
 best-air-fryers-under-35	duplicate	duplicate of best-air-fryers-for-seniors-under-50	pending
 best-cordless-vacuums-under-50	duplicate	duplicate of best-cordless-vacuums-for-seniors-under-100	pending
 best-cordless-vacuums-under-75	duplicate	duplicate of best-cordless-vacuums-for-seniors-under-100	pending
-best-pill-organizers-for-large-print	duplicate	duplicate of best-pill-organizers-for-low-vision (large print is the low-vision feature)	requeued round-05
-best-pill-organizers-for-weekly-use	duplicate	duplicate of best-pill-organizers (a weekly 7-day box is the standard pill organizer)	requeued round-05
+best-pill-organizers-for-large-print	duplicate	duplicate of best-pill-organizers-for-low-vision (large print is the low-vision feature)	written round-05
+best-pill-organizers-for-weekly-use	duplicate	duplicate of best-pill-organizers (a weekly 7-day box is the standard pill organizer)	written round-05
 best-air-fryers	duplicate	duplicate of best-air-fryers-for-seniors	pending
 best-air-fryers-for-one-person	duplicate	duplicate of best-air-fryers-for-small-kitchens (same small-basket fryers)	requeued round-05
 best-air-fryers-for-easy-use	duplicate	duplicate of best-air-fryers-for-seniors (same easy-controls intent)	requeued round-05
 best-cordless-vacuums	duplicate	duplicate of best-cordless-vacuums-for-seniors	pending
 best-cordless-vacuums-for-limited-mobility	duplicate	duplicate of best-cordless-vacuums-for-seniors (light, self-standing, no-bend intent); pool is the same generic sticks	requeued round-05
 best-cordless-vacuums-for-hardwood-floors	duplicate	duplicate of best-lightweight-vacuums-for-hardwood-floors (which already covers cordless sticks KARDV, Meskos, Shark VACMOP); pool is mostly the same generic sticks	requeued round-05
-best-wheelchairs-under-100	thin	input has no wheelchairs (floor mats, pads, parts, cushions); fewer than 4 on-topic	requeued round-05
-best-wheelchairs-under-150	thin	input has no wheelchair under the cap (transport chairs over the cap, cushions, slings, chargers)	requeued round-05
-best-transport-wheelchairs-under-100	thin	only 2 candidates under the cap; fewer than 4	requeued round-05
+best-wheelchairs-under-100	thin	input has no wheelchairs (floor mats, pads, parts, cushions); fewer than 4 on-topic	written round-05
+best-wheelchairs-under-150	thin	input has no wheelchair under the cap (transport chairs over the cap, cushions, slings, chargers)	written round-05
+best-transport-wheelchairs-under-100	thin	only 2 candidates under the cap; fewer than 4	written round-05
 best-lift-recliners-under-300	duplicate	duplicate of best-lift-chairs-under-300	pending
 best-lift-recliners-under-500	duplicate	duplicate of best-lift-chairs-under-500	pending
-best-stair-lifts-for-elderly	thin	only 3 real stair lifts in the input (AmeriGlide Rave 2, Universal, Harmar 350-OD); rest are stair canes, stair-climbing wheelchairs, slings, a therapy staircase; search.mjs unavailable (no .env.local)	requeued round-05
+best-stair-lifts-for-elderly	thin	only 3 real stair lifts in the input (AmeriGlide Rave 2, Universal, Harmar 350-OD); rest are stair canes, stair-climbing wheelchairs, slings, a therapy staircase; search.mjs unavailable (no .env.local)	written round-05
 best-walk-in-tubs-for-elderly	duplicate	duplicate of best-walk-in-tubs-for-seniors	pending
 best-bath-mats-for-elderly	duplicate	duplicate of best-non-slip-bath-mats	requeued round-05
 best-wheelchair-cushions-for-elderly	duplicate	duplicate of best-seat-cushions-for-wheelchairs	requeued round-05
-best-robot-vacuums-for-seniors-under-100	thin	only 3 robot vacuums under the cap (MAMNV, ILIFE V5s, Yigars); fewer than 4	requeued round-05
+best-robot-vacuums-for-seniors-under-100	thin	only 3 robot vacuums under the cap (MAMNV, ILIFE V5s, Yigars); fewer than 4	written round-05
 best-can-openers-for-elderly	duplicate	duplicate of best-can-openers-for-seniors	pending
 best-robot-vacuums-for-elderly	duplicate	duplicate of best-robot-vacuums-for-seniors	pending
-best-bedside-commodes-under-50	thin	only 2 commodes under $50 (rest are mats and liners)	requeued round-05
-best-bedside-commodes-under-75	thin	only 3 commodes under $75	requeued round-05
-best-large-button-phones-under-25	thin	only 1 phone under the cap; fewer than 4	requeued round-05
-best-magnifying-glasses-under-15	thin	only 3 magnifiers under the cap (two pocket folders and a loupe); fewer than 4	requeued round-05
-best-tens-units-under-25	thin	only 2 TENS units under the cap (one already in best-tens-units) plus replacement pads; fewer than 4	requeued round-05
-best-neck-massagers-under-25	thin	only 2 candidates under the cap; fewer than 4	requeued round-05
-best-adaptive-utensils-under-15	thin	only 3 items under the cap (two foam grip sets, one weighted fork); fewer than 4	requeued round-05
+best-bedside-commodes-under-50	thin	only 2 commodes under $50 (rest are mats and liners)	written round-05
+best-bedside-commodes-under-75	thin	only 3 commodes under $75	written round-05
+best-large-button-phones-under-25	thin	only 1 phone under the cap; fewer than 4	written round-05
+best-magnifying-glasses-under-15	thin	only 3 magnifiers under the cap (two pocket folders and a loupe); fewer than 4	written round-05
+best-tens-units-under-25	thin	only 2 TENS units under the cap (one already in best-tens-units) plus replacement pads; fewer than 4	written round-05
+best-neck-massagers-under-25	thin	only 2 candidates under the cap; fewer than 4	written round-05
+best-adaptive-utensils-under-15	thin	only 3 items under the cap (two foam grip sets, one weighted fork); fewer than 4	written round-05
 best-adaptive-utensils-under-20	thin	same 3 items under the cap as under-15; fewer than 4	requeued round-05
 best-heavy-duty-bedside-commodes	duplicate	duplicate of best-bedside-commodes-for-bariatric	requeued round-05
 best-large-button-phones	duplicate	duplicate of best-large-button-phones-for-seniors	pending
@@ -318,93 +318,93 @@ best-senior-cell-phones-for-seniors-under-100	duplicate	duplicate of best-senior
 best-dementia-clocks-for-seniors-under-25	thin	no candidate priced under the cap	requeued round-05
 best-air-purifiers-for-seniors-under-100	thin	second rerun: fewer than 4 on-topic purifiers with clear specs that are not already in a guide. The only in-cap units with stated CADR or coverage backing (Levoit Core 300 B07VVK39F7, Levoit Core Mini B09GTRVJQM, DREO 539 B0H691WC3S) are already in best-air-purifiers-for-seniors, so the intent overlaps that guide; the rest of the in-cap pool (Honeyuan, VOOPNU, FULMINARE, MOOKA, AROEVE, FreAire) lists no CADR and claims 1076 to 1095 sq ft coverage at budget sizes, and these brands were left out of the seniors guide for the same reason; no searches run	requeued round-05
 best-recumbent-bikes-for-elderly	duplicate	duplicate of best-recumbent-bikes-for-seniors	pending
-best-walking-pads-for-elderly	duplicate	duplicate of best-walking-pads-for-seniors (existing guide)	requeued round-05
-best-handheld-shower-heads-for-elderly	duplicate	duplicate of best-handheld-shower-heads-for-seniors (existing guide)	requeued round-05
-best-thermometers-for-elderly	duplicate	duplicate of best-thermometers-for-seniors (existing guide)	requeued round-05
-best-automatic-pill-dispensers-for-elderly	duplicate	duplicate of best-with-alarm-automatic-pill-dispensers (existing guide; automatic dispensers are alarm dispensers)	requeued round-05
-best-senior-cell-phones-for-elderly	duplicate	duplicate of best-senior-cell-phones (existing guide)	requeued round-05
-best-dementia-clocks-for-elderly	duplicate	duplicate of best-dementia-clocks (existing guide)	requeued round-05
-best-electric-blankets-for-elderly	duplicate	duplicate of best-electric-blankets-for-seniors (existing guide)	requeued round-05
-best-air-purifiers-for-elderly	duplicate	duplicate of best-air-purifiers-for-seniors (existing guide)	requeued round-05
+best-walking-pads-for-elderly	duplicate	duplicate of best-walking-pads-for-seniors (existing guide)	written round-05
+best-handheld-shower-heads-for-elderly	duplicate	duplicate of best-handheld-shower-heads-for-seniors (existing guide)	written round-05
+best-thermometers-for-elderly	duplicate	duplicate of best-thermometers-for-seniors (existing guide)	written round-05
+best-automatic-pill-dispensers-for-elderly	duplicate	duplicate of best-with-alarm-automatic-pill-dispensers (existing guide; automatic dispensers are alarm dispensers)	written round-05
+best-senior-cell-phones-for-elderly	duplicate	duplicate of best-senior-cell-phones (existing guide)	written round-05
+best-dementia-clocks-for-elderly	duplicate	duplicate of best-dementia-clocks (existing guide)	written round-05
+best-electric-blankets-for-elderly	duplicate	duplicate of best-electric-blankets-for-seniors (existing guide)	written round-05
+best-air-purifiers-for-elderly	duplicate	duplicate of best-air-purifiers-for-seniors (existing guide)	written round-05
 best-transfer-benches-under-50	thin	no transfer bench under the cap in the input (lowest is a Medline bench above it; rest are sauna mats, tapestries, casters)	requeued round-05
 best-transfer-benches-under-75	thin	only 1 transfer bench under the cap (Medline); fewer than 4	requeued round-05
 best-wheelchair-cushions-under-25	thin	only 3 cushions under the cap (Drive Medical, SweetSlubr, Helishy); fewer than 4	requeued round-05
-best-stair-lifts-for-curved-stairs	thin	only 2 real stair lifts (AmeriGlide Rave 2, Universal), both for straight stairs; rest are covers, chargers, canes, treads	requeued round-05
-best-stair-lifts-for-narrow-stairs	thin	only 2 real stair lifts; rest are stair canes, dollies, lift steps, a ladder and a stair chair	requeued round-05
-best-stair-lifts-for-outdoor-use	thin	only 2 stair lifts (Harmar 350-OD, Universal); rest are treads, ladders, RV steps, covers	requeued round-05
-best-heavy-duty-stair-lifts	thin	only 2 stair lifts; rest are motorized moving dollies (off topic)	requeued round-05
-best-stair-lifts-for-home	duplicate	duplicate of best-stair-lifts-for-elderly (earlier in round 04); input also has only 3 stair lifts	requeued round-05
-best-transfer-benches-for-bathtubs	duplicate	duplicate of best-transfer-benches-for-elderly (existing guide; a transfer bench is a tub bench by definition)	requeued round-05
+best-stair-lifts-for-curved-stairs	thin	only 2 real stair lifts (AmeriGlide Rave 2, Universal), both for straight stairs; rest are covers, chargers, canes, treads	written round-05
+best-stair-lifts-for-narrow-stairs	thin	only 2 real stair lifts; rest are stair canes, dollies, lift steps, a ladder and a stair chair	written round-05
+best-stair-lifts-for-outdoor-use	thin	only 2 stair lifts (Harmar 350-OD, Universal); rest are treads, ladders, RV steps, covers	written round-05
+best-heavy-duty-stair-lifts	thin	only 2 stair lifts; rest are motorized moving dollies (off topic)	written round-05
+best-stair-lifts-for-home	duplicate	duplicate of best-stair-lifts-for-elderly (earlier in round 04); input also has only 3 stair lifts	written round-05
+best-transfer-benches-for-bathtubs	duplicate	duplicate of best-transfer-benches-for-elderly (existing guide; a transfer bench is a tub bench by definition)	written round-05
 best-walk-in-tubs-for-small-bathrooms	thin	only 2 walk-in tubs in the input; rest are tub inserts, rugs, splash guards, a portable tub	requeued round-05
-best-heavy-duty-walk-in-tubs	duplicate	no tub in the input states a weight capacity, so a heavy-duty ranking cannot be backed by data; lineup would repeat best-walk-in-tubs-for-seniors	requeued round-05
-best-walk-in-tubs-for-home	duplicate	duplicate of best-walk-in-tubs-for-elderly (earlier in round 04) and best-walk-in-tubs-for-seniors	requeued round-05
-best-bath-mats	duplicate	duplicate of best-bath-mats-for-elderly (earlier in round 04) and best-non-slip-bath-mats	requeued round-05
-best-diabetic-shoes-for-seniors	duplicate	duplicate of best-orthopedic-diabetic-shoes (existing guide)	requeued round-05
-best-wheelchair-cushions-for-long-sitting	duplicate	duplicate of best-seat-cushions-for-long-sitting and best-wheelchair-cushions-for-pressure-sores (existing guides)	requeued round-05
-best-coccyx-cushions-for-seniors	duplicate	duplicate of best-coccyx-cushions (existing guide)	requeued round-05
-best-sewing-machines-for-seniors	duplicate	duplicate of best-sewing-machines-for-elderly (existing guide)	requeued round-05
-best-arthritis-gloves-for-seniors	duplicate	duplicate of best-compression-gloves-for-seniors (earlier in round 04; arthritis gloves are compression gloves)	requeued round-05
+best-heavy-duty-walk-in-tubs	duplicate	no tub in the input states a weight capacity, so a heavy-duty ranking cannot be backed by data; lineup would repeat best-walk-in-tubs-for-seniors	written round-05
+best-walk-in-tubs-for-home	duplicate	duplicate of best-walk-in-tubs-for-elderly (earlier in round 04) and best-walk-in-tubs-for-seniors	written round-05
+best-bath-mats	duplicate	duplicate of best-bath-mats-for-elderly (earlier in round 04) and best-non-slip-bath-mats	written round-05
+best-diabetic-shoes-for-seniors	duplicate	duplicate of best-orthopedic-diabetic-shoes (existing guide)	written round-05
+best-wheelchair-cushions-for-long-sitting	duplicate	duplicate of best-seat-cushions-for-long-sitting and best-wheelchair-cushions-for-pressure-sores (existing guides)	written round-05
+best-coccyx-cushions-for-seniors	duplicate	duplicate of best-coccyx-cushions (existing guide)	written round-05
+best-sewing-machines-for-seniors	duplicate	duplicate of best-sewing-machines-for-elderly (existing guide)	written round-05
+best-arthritis-gloves-for-seniors	duplicate	duplicate of best-compression-gloves-for-seniors (earlier in round 04; arthritis gloves are compression gloves)	written round-05
 best-can-openers-under-15	thin	only 3 can openers under the cap (Muwanna, SHAWSON, KitchenAid); fewer than 4	requeued round-05
 best-robot-vacuums-under-50	thin	only 3 toy-grade no-name robots under the cap; fewer than 4	requeued round-05
 best-robot-vacuums-under-75	thin	no robot vacuum under the cap in the input	requeued round-05
-best-can-openers	duplicate	duplicate of best-can-openers-for-elderly (earlier in round 04) and best-can-openers-for-seniors	requeued round-05
-best-can-openers-for-weak-hands	duplicate	duplicate of best-can-openers-for-arthritis (same need: low grip and twist strength)	requeued round-05
+best-can-openers	duplicate	duplicate of best-can-openers-for-elderly (earlier in round 04) and best-can-openers-for-seniors	written round-05
+best-can-openers-for-weak-hands	duplicate	duplicate of best-can-openers-for-arthritis (same need: low grip and twist strength)	written round-05
 best-can-openers-for-left-handed-users	thin	only 2 distinct left-handed openers (KYDLLF/Eleckey are one generic design, plus Lefty's); rest are right-handed manuals	requeued round-05
-best-robot-vacuums	duplicate	duplicate of best-robot-vacuums-for-elderly (earlier in round 04) and best-robot-vacuums-for-seniors	requeued round-05
-best-robot-vacuums-for-limited-mobility	duplicate	duplicate of best-robot-vacuums-for-arthritis (same intent: hands-off cleaning, self-emptying, no bending)	requeued round-05
+best-robot-vacuums	duplicate	duplicate of best-robot-vacuums-for-elderly (earlier in round 04) and best-robot-vacuums-for-seniors	written round-05
+best-robot-vacuums-for-limited-mobility	duplicate	duplicate of best-robot-vacuums-for-arthritis (same intent: hands-off cleaning, self-emptying, no bending)	written round-05
 best-power-wheelchairs-under-300	thin	only 2 power chairs under the cap (Serianie, RollNova); fewer than 4	requeued round-05
 best-hand-massagers-for-seniors-under-50	thin	only 3 distinct massagers under the cap (MZCNU, VqVozSua, ALLJOY); fewer than 4	requeued round-05
 best-cooling-pillows-for-seniors-under-25	thin	only 1 pillow under the cap (QUTOOL standard)	requeued round-05
 best-garden-kneelers-for-seniors-under-25	thin	only 1 kneeler under the cap (Roixeeds)	requeued round-05
 best-knee-scooters-for-seniors-under-100	thin	only 3 knee scooters under the cap (Houltune, 2 BlessReach); rest over the cap or accessories	requeued round-05
-best-electric-jar-openers-for-elderly	duplicate	duplicate of best-electric-jar-openers (existing guide)	requeued round-05
-best-sock-aids-for-elderly	duplicate	duplicate of best-sock-aids-for-seniors (existing guide)	requeued round-05
-best-long-handled-shoe-horns-for-elderly	duplicate	duplicate of best-long-handled-shoe-horns-for-seniors (existing guide)	requeued round-05
-best-cooling-pillows-for-elderly	duplicate	duplicate of best-pillows-for-cooling (existing guide)	requeued round-05
-best-garden-kneelers-for-elderly	duplicate	duplicate of best-garden-kneelers-for-seniors (existing guide)	requeued round-05
-best-knee-scooters-for-elderly	duplicate	duplicate of best-knee-scooters (existing guide)	requeued round-05
+best-electric-jar-openers-for-elderly	duplicate	duplicate of best-electric-jar-openers (existing guide)	written round-05
+best-sock-aids-for-elderly	duplicate	duplicate of best-sock-aids-for-seniors (existing guide)	written round-05
+best-long-handled-shoe-horns-for-elderly	duplicate	duplicate of best-long-handled-shoe-horns-for-seniors (existing guide)	written round-05
+best-cooling-pillows-for-elderly	duplicate	duplicate of best-pillows-for-cooling (existing guide)	written round-05
+best-garden-kneelers-for-elderly	duplicate	duplicate of best-garden-kneelers-for-seniors (existing guide)	written round-05
+best-knee-scooters-for-elderly	duplicate	duplicate of best-knee-scooters (existing guide)	written round-05
 best-microwaves-for-seniors-under-50	thin	input has no microwave under the cap (two books and one over-the-range unit)	requeued round-05
-best-smart-watches-for-elderly	duplicate	duplicate of best-smart-watches-for-seniors (existing guide)	requeued round-05
-best-electric-kettles-for-elderly	duplicate	duplicate of best-electric-kettles-for-seniors (existing guide)	requeued round-05
-best-microwaves-for-elderly	duplicate	duplicate of best-microwaves-for-seniors (existing guide)	requeued round-05
-best-toaster-ovens-for-elderly	duplicate	duplicate of best-toaster-ovens-for-seniors (existing guide)	requeued round-05
-best-non-slip-slippers-for-elderly	duplicate	duplicate of best-non-slip-slippers-for-seniors (earlier in round 04)	requeued round-05
-best-adjustable-beds-for-elderly	duplicate	duplicate of best-adjustable-beds-for-seniors (earlier in round 04)	requeued round-05
+best-smart-watches-for-elderly	duplicate	duplicate of best-smart-watches-for-seniors (existing guide)	written round-05
+best-electric-kettles-for-elderly	duplicate	duplicate of best-electric-kettles-for-seniors (existing guide)	written round-05
+best-microwaves-for-elderly	duplicate	duplicate of best-microwaves-for-seniors (existing guide)	written round-05
+best-toaster-ovens-for-elderly	duplicate	duplicate of best-toaster-ovens-for-seniors (existing guide)	written round-05
+best-non-slip-slippers-for-elderly	duplicate	duplicate of best-non-slip-slippers-for-seniors (earlier in round 04)	written round-05
+best-adjustable-beds-for-elderly	duplicate	duplicate of best-adjustable-beds-for-seniors (earlier in round 04)	written round-05
 best-senior-cell-phones-under-50	thin	fewer than 4 real senior phones under $50 across inputs	requeued round-05
-best-dementia-clocks-under-15	thin	no dementia clock under $15 in any input (cheapest $25.49)	requeued round-05
-best-dementia-clocks-under-20	thin	no dementia clock under $20 in any input (cheapest $25.49)	requeued round-05
-best-electric-blankets-under-25	thin	only 2 heated blankets under $25 across inputs	requeued round-05
-best-recumbent-bikes	duplicate	duplicate of best-recumbent-bikes-for-seniors (existing guide)	requeued round-05
-best-recumbent-bikes-for-apartments	duplicate	duplicate of best-recumbent-bikes-for-small-spaces	requeued round-05
-best-walking-pads	duplicate	duplicate of best-walking-pads-for-seniors (existing guide)	requeued round-05
-best-walking-pads-for-apartments	duplicate	duplicate of best-walking-pads-for-small-spaces	requeued round-05
-best-walking-pads-for-home	duplicate	duplicate of best-walking-pads-for-seniors (existing guide)	requeued round-05
-best-walking-pads-for-low-impact	duplicate	duplicate of best-walking-pads-for-seniors (every walking pad is low impact; pool also mixes vibration plates and seated ellipticals)	requeued round-05
-best-fall-detection-devices-for-seniors	duplicate	duplicate of best-with-fall-detection-medical-alert-systems-for-seniors (existing guide, same products: ADT, LogicMark, SecuLife, CoCo)	requeued round-05
-best-handheld-shower-heads	duplicate	duplicate of best-handheld-shower-heads-for-seniors (existing guide)	requeued round-05
-best-handheld-shower-heads-for-arthritis	duplicate	duplicate of best-handheld-shower-heads-for-seniors (that guide already ranks big switch, pause and grip; same YOO.MEE, GwernKB, FASDUNT, AquaCare pool)	requeued round-05
-best-handheld-shower-heads-for-limited-mobility	duplicate	duplicate of best-handheld-shower-heads-for-seniors (long hose and low-reach mount already its angle; same generic pool)	requeued round-05
-best-handheld-shower-heads-for-small-bathrooms	duplicate	duplicate of best-handheld-shower-heads-for-seniors (same generic pool, no size-specific products)	requeued round-05
-best-shower-mats-for-seniors	duplicate	duplicate of best-bath-mats-for-elderly (in-shower suction mats are the same product)	requeued round-05
-best-thermometers	duplicate	duplicate of best-thermometers-for-seniors (existing guide)	requeued round-05
-best-thermometers-for-home	duplicate	duplicate of best-thermometers-for-seniors (existing guide)	requeued round-05
+best-dementia-clocks-under-15	thin	no dementia clock under $15 in any input (cheapest $25.49)	written round-05
+best-dementia-clocks-under-20	thin	no dementia clock under $20 in any input (cheapest $25.49)	written round-05
+best-electric-blankets-under-25	thin	only 2 heated blankets under $25 across inputs	written round-05
+best-recumbent-bikes	duplicate	duplicate of best-recumbent-bikes-for-seniors (existing guide)	written round-05
+best-recumbent-bikes-for-apartments	duplicate	duplicate of best-recumbent-bikes-for-small-spaces	written round-05
+best-walking-pads	duplicate	duplicate of best-walking-pads-for-seniors (existing guide)	written round-05
+best-walking-pads-for-apartments	duplicate	duplicate of best-walking-pads-for-small-spaces	written round-05
+best-walking-pads-for-home	duplicate	duplicate of best-walking-pads-for-seniors (existing guide)	written round-05
+best-walking-pads-for-low-impact	duplicate	duplicate of best-walking-pads-for-seniors (every walking pad is low impact; pool also mixes vibration plates and seated ellipticals)	written round-05
+best-fall-detection-devices-for-seniors	duplicate	duplicate of best-with-fall-detection-medical-alert-systems-for-seniors (existing guide, same products: ADT, LogicMark, SecuLife, CoCo)	written round-05
+best-handheld-shower-heads	duplicate	duplicate of best-handheld-shower-heads-for-seniors (existing guide)	written round-05
+best-handheld-shower-heads-for-arthritis	duplicate	duplicate of best-handheld-shower-heads-for-seniors (that guide already ranks big switch, pause and grip; same YOO.MEE, GwernKB, FASDUNT, AquaCare pool)	written round-05
+best-handheld-shower-heads-for-limited-mobility	duplicate	duplicate of best-handheld-shower-heads-for-seniors (long hose and low-reach mount already its angle; same generic pool)	written round-05
+best-handheld-shower-heads-for-small-bathrooms	duplicate	duplicate of best-handheld-shower-heads-for-seniors (same generic pool, no size-specific products)	written round-05
+best-shower-mats-for-seniors	duplicate	duplicate of best-bath-mats-for-elderly (in-shower suction mats are the same product)	written round-05
+best-thermometers	duplicate	duplicate of best-thermometers-for-seniors (existing guide)	written round-05
+best-thermometers-for-home	duplicate	duplicate of best-thermometers-for-seniors (existing guide)	written round-05
 best-automatic-pill-dispensers	duplicate	duplicate of best-automatic-pill-dispensers-for-elderly	pending
-best-automatic-pill-dispensers-for-monthly-use	duplicate	duplicate of best-automatic-pill-dispensers-for-elderly (nearly every automatic dispenser is a 28 to 31 day tray)	requeued round-05
-best-automatic-pill-dispensers-for-locking	duplicate	duplicate of best-automatic-pill-dispensers-for-dementia (same locked-dispenser intent and pool)	requeued round-05
-best-senior-cell-phones-for-simple-use	duplicate	duplicate of best-senior-cell-phones (existing guide, same phones)	requeued round-05
-best-dementia-clocks-for-dementia	duplicate	duplicate of best-dementia-clocks (existing guide)	requeued round-05
-best-dementia-clocks-for-alzheimers	duplicate	duplicate of best-dementia-clocks (existing guide)	requeued round-05
-best-electric-blankets	duplicate	duplicate of best-electric-blankets-for-seniors (existing guide)	requeued round-05
+best-automatic-pill-dispensers-for-monthly-use	duplicate	duplicate of best-automatic-pill-dispensers-for-elderly (nearly every automatic dispenser is a 28 to 31 day tray)	written round-05
+best-automatic-pill-dispensers-for-locking	duplicate	duplicate of best-automatic-pill-dispensers-for-dementia (same locked-dispenser intent and pool)	written round-05
+best-senior-cell-phones-for-simple-use	duplicate	duplicate of best-senior-cell-phones (existing guide, same phones)	written round-05
+best-dementia-clocks-for-dementia	duplicate	duplicate of best-dementia-clocks (existing guide)	written round-05
+best-dementia-clocks-for-alzheimers	duplicate	duplicate of best-dementia-clocks (existing guide)	written round-05
+best-electric-blankets	duplicate	duplicate of best-electric-blankets-for-seniors (existing guide)	written round-05
 best-back-braces	duplicate	duplicate of best-back-braces-for-elderly	pending
-best-air-purifiers	duplicate	duplicate of best-air-purifiers-for-seniors (existing guide)	requeued round-05
-best-air-purifiers-for-small-rooms	duplicate	duplicate of best-air-purifiers-for-bedrooms (same small-room, quiet intent)	requeued round-05
-best-reaching-tools-for-seniors	duplicate	duplicate of best-reacher-grabbers-for-seniors (existing guide)	requeued round-05
-best-dementia-activities-for-seniors	duplicate	duplicate of best-gifts-for-seniors-with-dementia (existing guide uses the same activity products: Joyful Generations cards, water painting sheets, large piece puzzles, Easy Color and Frame)	requeued round-05
-best-patient-lifts-under-300	thin	Only one lift under the cap (PERLECARE stand aid, used in the under-500 guide) plus a sling accessory; search.mjs unavailable (no .env.local)	requeued round-05
+best-air-purifiers	duplicate	duplicate of best-air-purifiers-for-seniors (existing guide)	written round-05
+best-air-purifiers-for-small-rooms	duplicate	duplicate of best-air-purifiers-for-bedrooms (same small-room, quiet intent)	written round-05
+best-reaching-tools-for-seniors	duplicate	duplicate of best-reacher-grabbers-for-seniors (existing guide)	written round-05
+best-dementia-activities-for-seniors	duplicate	duplicate of best-gifts-for-seniors-with-dementia (existing guide uses the same activity products: Joyful Generations cards, water painting sheets, large piece puzzles, Easy Color and Frame)	written round-05
+best-patient-lifts-under-300	thin	Only one lift under the cap (PERLECARE stand aid, used in the under-500 guide) plus a sling accessory; search.mjs unavailable (no .env.local)	written round-05
 best-night-lights-for-elderly	duplicate	duplicate of best-night-lights-for-seniors	pending
 best-motion-sensor-lights-for-elderly	duplicate	duplicate of best-motion-sensor-lights-for-seniors	pending
 best-flip-phones-for-elderly	duplicate	duplicate of best-flip-phones-for-seniors	pending
-best-flip-phones-for-seniors-under-50	thin	Only 3 flip phones under the cap across all inputs (Jitterbug Flip3, TCL Flip 3 Tracfone, renewed My Flip 2); search.mjs unavailable	requeued round-05
+best-flip-phones-for-seniors-under-50	thin	Only 3 flip phones under the cap across all inputs (Jitterbug Flip3, TCL Flip 3 Tracfone, renewed My Flip 2); search.mjs unavailable	written round-05
 best-humidifiers-for-elderly	duplicate	duplicate of best-humidifiers-for-seniors	pending
 best-electric-can-openers-for-elderly	duplicate	duplicate of best-electric-can-openers-for-seniors	pending
 best-coffee-makers-for-elderly	duplicate	duplicate of best-coffee-makers-for-seniors	pending
@@ -412,10 +412,10 @@ best-slip-on-shoes-for-elderly	duplicate	duplicate of best-slip-on-shoes-for-sen
 best-mattress-toppers-for-elderly	duplicate	duplicate of best-mattress-toppers-for-seniors	pending
 best-raised-garden-beds-for-elderly	duplicate	duplicate of best-raised-garden-beds-for-seniors	pending
 best-pickleball-paddles-for-elderly	duplicate	duplicate of best-pickleball-paddles-for-seniors	pending
-best-pickleball-paddles-for-seniors-under-25	thin	only 3 distinct paddles under the cap across all inputs (BAGAIL, AOPOUL, SVICX); search.mjs needs .env.local, which is absent	requeued round-05
+best-pickleball-paddles-for-seniors-under-25	thin	only 3 distinct paddles under the cap across all inputs (BAGAIL, AOPOUL, SVICX); search.mjs needs .env.local, which is absent	written round-05
 best-white-noise-machines-for-elderly	duplicate	duplicate of best-white-noise-machines-for-seniors	pending
-best-posture-correctors-for-seniors	duplicate	duplicate of best-back-braces-for-posture	requeued round-05
-best-hand-massagers-for-home	duplicate	duplicate of best-hand-massagers	requeued round-05
+best-posture-correctors-for-seniors	duplicate	duplicate of best-back-braces-for-posture	written round-05
+best-hand-massagers-for-home	duplicate	duplicate of best-hand-massagers	written round-05
 best-electric-jar-openers-for-weak-hands	duplicate	duplicate of best-electric-jar-openers-for-arthritis (same products and intent, listings target both)	requeued round-05
 best-electric-jar-openers-for-stuck-lids	duplicate	duplicate of best-electric-jar-openers (every electric opener targets stuck lids)	requeued round-05
 best-long-handled-shoe-horns-for-limited-mobility	duplicate	duplicate of best-long-handled-shoe-horns-for-seniors (existing guide, same intent and product pool)	requeued round-05
@@ -426,4 +426,4 @@ best-garden-kneelers-for-gardening	duplicate	duplicate of best-garden-kneelers	r
 best-knee-scooters-for-broken-ankles	duplicate	duplicate of best-knee-scooters-for-after-foot-surgery (same non-weight-bearing use and same product pool; remaining inputs are duplicate BlessReach listings)	requeued round-05
 best-smart-watches-for-large-screens	duplicate	duplicate of best-smart-watches-for-low-vision	requeued round-05
 best-smart-watches-for-dementia	duplicate	duplicate of best-smart-watches-for-fall-detection (same on-topic pool: Fajocru, Seculife, CoCo, Audar)	requeued round-05
-best-smart-watches-for-gps-tracking	thin	input mostly kids' 4G watches, fewer than 4 on-topic senior products; senior GPS models covered in fall-detection	requeued round-05
+best-smart-watches-for-gps-tracking	thin	input mostly kids' 4G watches, fewer than 4 on-topic senior products; senior GPS models covered in fall-detection	written round-05
