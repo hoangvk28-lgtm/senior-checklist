@@ -178,3 +178,5 @@
 | best-gifts-for-grandpa | done | 6 gifts: slippers, flannel throw, nightstand organizer, trivia book, grippy socks, cap |
 | best-gifts-for-elderly-dad | done | 6 gifts: car assist handle, long shoe horn, cordless heat wrap, life story journal, nostalgia trivia book, large print word search |
 | best-gifts-for-60-year-old-woman | done | 6 gifts: 60th gift set, poncho, wearable blanket, solar chime, fun socks, funny notebook; milestone angle, not frailty |
+| best-gifts-for-seniors-with-dementia | done | 6 gifts: Memoryboard, day clock, conversation cards, large piece puzzles, water painting, coloring book; health claims omitted |
+| best-gifts-for-seniors-who-have-everything | done | 6 gifts: reacher, electric grinders, jar opener set (reused from jar openers guide), slipper socks, back scratcher, toilet night light |
