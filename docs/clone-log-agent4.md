@@ -48,3 +48,90 @@ Scope: docs/rounds/round-02-agent4.txt (12 slugs), written by agent B on branch 
 | best-back-braces-for-lower-back-pain | done | 6 products (duplicate Sparthos and FEATOL size listings dropped; FREETOO women's version dropped as near duplicate; listing claims about curing herniated discs and copper relieving pain not repeated) |
 | best-back-massagers-for-shiatsu | skip | duplicate of best-back-massagers (round 01 guide is nearly all shiatsu units and shares Zyllion ZMA-13, Nekteck, Snailax and Boriwat candidates) |
 | best-massage-chairs | skip | duplicate of best-full-body-massage-chairs (earlier in round-02-slugs.txt) and best-massage-chairs-for-seniors (shares FURNIMAT and JIATULUNVO candidates) |
+
+## Round 03
+
+Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4. Duplicate check against the whole docs/rounds/round-03-slugs.txt and guides already in data/guides/. Rules used: "for-elderly" equals "for-seniors"; a bare "best-X" equals "best-X-for-seniors" on this site (round 01 precedent); two budget slugs for the same product are the same intent when the higher cap is at most twice the lower one (the earlier slug is kept), while a budget slug and a non-budget slug stay separate (round 02 precedent, best-recliners-under-200).
+
+| slug | status | note |
+|---|---|---|
+| best-reacher-grabbers-under-15 | skip | duplicate of best-reacher-grabbers-for-seniors-under-25 (same budget intent, caps within 2x) |
+| best-reacher-grabbers-under-20 | skip | duplicate of best-reacher-grabbers-for-seniors-under-25 |
+| best-canes | skip | duplicate of best-canes-for-seniors |
+| best-medical-alert-systems | skip | duplicate of best-medical-alert-systems-for-seniors |
+| best-medical-alert-systems-for-living-alone | skip | duplicate of best-medical-alert-systems-for-seniors (same intent; candidates are the same pendants and pagers) |
+| best-medical-alert-systems-for-home | skip | duplicate of best-medical-alert-systems-for-seniors (input is mostly caregiver pagers, the rest repeat the seniors pool) |
+| best-reacher-grabbers | skip | duplicate of best-reacher-grabbers-for-seniors (round 01) |
+| best-pill-organizers-for-elderly | skip | duplicate of best-pill-organizers-for-seniors |
+| best-air-fryers-for-elderly | skip | duplicate of best-air-fryers-for-seniors |
+| best-cordless-vacuums-for-elderly | skip | duplicate of best-cordless-vacuums-for-seniors |
+| best-lift-recliners-for-seniors-under-750 | skip | duplicate of best-lift-chairs-for-seniors-under-750 (lift recliner and lift chair are the same product) |
+| best-bed-rails-under-50 | skip | duplicate of best-bed-rails-for-seniors-under-100 |
+| best-bed-rails-under-75 | skip | duplicate of best-bed-rails-for-seniors-under-100 |
+| best-shower-benches-under-25 | skip | duplicate of best-shower-benches-for-seniors-under-50 |
+| best-shower-benches-under-35 | skip | duplicate of best-shower-benches-for-seniors-under-50 |
+| best-toilet-safety-rails-under-25 | skip | duplicate of best-toilet-safety-rails-for-seniors-under-50 |
+| best-toilet-safety-rails-under-35 | skip | duplicate of best-toilet-safety-rails-for-seniors-under-50 |
+| best-pulse-oximeters-under-15 | skip | duplicate of best-pulse-oximeters-for-seniors-under-25 |
+| best-pulse-oximeters-under-20 | skip | duplicate of best-pulse-oximeters-for-seniors-under-25 |
+| best-weighted-blankets-under-25 | skip | duplicate of best-weighted-blankets-for-seniors-under-50 |
+| best-weighted-blankets-under-35 | skip | duplicate of best-weighted-blankets-for-seniors-under-50 |
+| best-leg-massagers-under-50 | skip | duplicate of best-leg-massagers-for-seniors-under-100 |
+| best-leg-massagers-under-75 | skip | duplicate of best-leg-massagers-for-seniors-under-100 |
+| best-back-massagers-under-25 | skip | duplicate of best-back-massagers-for-seniors-under-50 |
+| best-back-massagers-under-35 | skip | duplicate of best-back-massagers-for-seniors-under-50 |
+| best-adaptive-clothing-under-25 | skip | duplicate of best-adaptive-clothing-for-seniors-under-50 |
+| best-adaptive-clothing-under-35 | skip | duplicate of best-adaptive-clothing-for-seniors-under-50 |
+| best-lumbar-supports-under-15 | skip | duplicate of best-lumbar-supports-for-seniors-under-25 |
+| best-lumbar-supports-under-20 | skip | duplicate of best-lumbar-supports-for-seniors-under-25 |
+| best-zero-gravity-chairs-under-50 | skip | duplicate of best-zero-gravity-chairs-for-seniors-under-100 |
+| best-zero-gravity-chairs-under-75 | skip | duplicate of best-zero-gravity-chairs-for-seniors-under-100 |
+| best-lightweight-vacuums-under-50 | skip | duplicate of best-lightweight-vacuums-for-seniors-under-100 |
+| best-lightweight-vacuums-under-75 | skip | duplicate of best-lightweight-vacuums-for-seniors-under-100 |
+| best-wheelchairs | skip | duplicate of best-wheelchairs-for-seniors |
+| best-transport-wheelchairs-for-travel | skip | duplicate of best-lightweight-transport-wheelchairs (travel chairs are the light folding transport chairs; same candidate pool) |
+| best-bed-rails | skip | duplicate of best-bed-rails-for-seniors (round 01) |
+| best-bed-rails-for-adults | skip | duplicate of best-bed-rails-for-seniors (round 01) |
+| best-shower-benches | skip | duplicate of best-shower-benches-for-seniors (existing) |
+| best-shower-benches-for-bariatric | skip | duplicate of best-heavy-duty-shower-benches (bariatric and heavy duty target the same high-capacity benches) |
+| best-toilet-safety-rails-for-bariatric | skip | duplicate of best-heavy-duty-toilet-safety-rails |
+| best-pulse-oximeters | skip | duplicate of best-pulse-oximeters-for-seniors |
+| best-automatic-pill-dispensers-for-seniors | skip | duplicate of best-with-alarm-automatic-pill-dispensers (automatic dispensers are alarm dispensers; same intent) |
+| best-senior-cell-phones-for-seniors | skip | duplicate of best-senior-cell-phones |
+| best-dementia-clocks-for-seniors | skip | duplicate of best-dementia-clocks |
+| best-back-braces-for-seniors | skip | duplicate of best-back-braces-for-lower-back-pain (round 02; same FEATOL, Sparthos, FREETOO and MUELLER pool) |
+| best-leg-massagers | skip | duplicate of best-leg-massagers-for-seniors (round 01) |
+| best-leg-massagers-for-swollen-legs | skip | duplicate of best-leg-massagers-for-circulation (round 01; same air compression massagers and intent) |
+| best-back-massagers-for-chairs | skip | duplicate of best-massage-cushions (a chair back massager is a massage seat cushion) |
+| best-adaptive-clothing | skip | duplicate of best-adaptive-clothing-for-seniors |
+| best-hospital-beds | skip | duplicate of best-hospital-beds-for-seniors (round 02) |
+| best-hospital-beds-for-home | skip | duplicate of best-hospital-beds-for-home-care |
+| best-heavy-duty-hospital-beds | skip | duplicate of best-hospital-beds-for-bariatric |
+| best-hospital-beds-for-caregivers | skip | duplicate of best-hospital-beds-for-home-care |
+| best-hospital-beds-for-small-rooms | skip | only 4 hospital beds in the input and none has a compact or small-room design; the rest are overbed tables, caddies and mattresses |
+| best-lumbar-supports | skip | duplicate of best-lumbar-supports-for-seniors |
+| best-lumbar-supports-for-back-pain | skip | duplicate of best-lumbar-supports-for-seniors (input is back braces and pillows, same intent) |
+| best-bedside-commodes-for-elderly | skip | duplicate of best-bedside-commodes-for-seniors |
+| best-large-button-phones-for-elderly | skip | duplicate of best-large-button-phones-for-seniors (round 01) |
+| best-magnifying-glasses-for-elderly | skip | duplicate of best-magnifying-glasses-for-seniors |
+| best-reading-glasses-for-elderly | skip | duplicate of best-reading-glasses-for-seniors |
+| best-tens-units-for-elderly | skip | duplicate of best-tens-units-for-seniors |
+| best-knee-braces-for-elderly | skip | duplicate of best-knee-braces-for-seniors |
+| best-neck-massagers-for-elderly | skip | duplicate of best-neck-massagers-for-seniors |
+| best-adaptive-utensils-for-elderly | skip | duplicate of best-adaptive-utensils-for-seniors |
+| best-walking-shoes-for-elderly | skip | duplicate of best-walking-shoes-for-seniors (round 01) |
+| best-electric-bikes-for-elderly | skip | duplicate of best-electric-bikes-for-seniors (round 01) |
+| best-hand-massagers-for-seniors | skip | duplicate of best-hand-massagers-for-arthritis (round 01; same hand massager pool and audience) |
+| best-electric-jar-openers-for-seniors | skip | duplicate of best-electric-jar-openers |
+| best-cooling-pillows-for-seniors | skip | duplicate of best-pillows-for-cooling (round 01) |
+| best-knee-scooters-for-seniors | skip | duplicate of best-knee-scooters |
+| best-pill-organizers-under-15 | skip | duplicate of best-pill-organizers-for-seniors-under-25 |
+| best-pill-organizers-under-20 | skip | duplicate of best-pill-organizers-for-seniors-under-25 |
+| best-air-fryers-under-25 | skip | duplicate of best-air-fryers-for-seniors-under-50 |
+| best-air-fryers-under-35 | skip | duplicate of best-air-fryers-for-seniors-under-50 |
+| best-cordless-vacuums-under-50 | skip | duplicate of best-cordless-vacuums-for-seniors-under-100 |
+| best-cordless-vacuums-under-75 | skip | duplicate of best-cordless-vacuums-for-seniors-under-100 |
+| best-pill-organizers-for-large-print | skip | duplicate of best-pill-organizers-for-low-vision (large print is the low-vision feature) |
+| best-pill-organizers-for-weekly-use | skip | duplicate of best-pill-organizers (a weekly 7-day box is the standard pill organizer) |
+| best-air-fryers | skip | duplicate of best-air-fryers-for-seniors |
+| best-air-fryers-for-one-person | skip | duplicate of best-air-fryers-for-small-kitchens (same small-basket fryers) |
