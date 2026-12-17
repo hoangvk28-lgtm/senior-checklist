@@ -139,3 +139,9 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-reading-glasses-for-seniors | done | 6 readers (multi-packs, metal, screen, progressive, high power); JMH magnifier in input left out as off-topic |
 | best-knee-braces-for-seniors | done | 6 supports (3 wraparounds, 2 sleeves, 1 gentle warmer); knee massager left out as off-topic |
 | best-adaptive-utensils-for-seniors | done | 6 picks: wide, weighted, foam, bendable, strapped sets plus foam tubing for own cutlery |
+| best-lift-chairs-under-300 | done | 6 power lift recliners all under the cap when checked (2 pooled from power-lift-recliners and heavy-duty inputs); office chairs and mechanic creepers in input left out as off-topic |
+| best-lift-chairs-under-500 | done | 6 lift recliners under the cap when checked, none shared with under-300 (4 pooled from other lift chair and recliner inputs); office chair and floor lifts in input left out |
+| best-otc-hearing-aids-under-100 | done | 5 rechargeable sets; left out Audien and LAMYOO (already in other hearing aid guides), a set marketed for severe loss, and a near-identical duplicate listing |
+| best-otc-hearing-aids-under-150 | done | 6 sets in varied styles, none shared with under-100 or the existing hearing aid guides (5 pooled from other hearing aid inputs); left out a set marketed for severe loss |
+| best-mattresses-under-100 | done | 5 mattresses (1 full hybrid, 4 thin twins); only these were real mattresses under the cap; a floor futon and a mattress pad in the input left out |
+| best-mattresses-under-150 | done | 5 mattresses (2 hybrids, 3 foam), none shared with under-100 (4 pooled from under-100 and mattresses-for-elderly inputs); truck-bed air mattress, wedges and support pads in input left out |
