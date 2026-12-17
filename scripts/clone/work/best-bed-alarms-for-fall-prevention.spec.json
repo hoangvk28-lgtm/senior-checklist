@@ -1,0 +1,610 @@
+{
+ "guideSlug": "best-bed-alarms-for-fall-prevention",
+ "categorySlug": "health-monitoring",
+ "mainKeyword": "bed alarms for fall prevention",
+ "guideTitle": "Best Bed Alarms for Fall Prevention, by Sensor Type and Alert (2026)",
+ "metaTitle": "Bed Alarms for Fall Prevention by Sensor",
+ "metaDescription": "Bed alarms for fall prevention compared by sensor: bed pads, early exit pads, floor mats and motion sensors, plus pager range, alert type and false alarms.",
+ "lastUpdated": "2026-12-17",
+ "readTime": "12 min",
+ "heroImage": "https://m.media-amazon.com/images/I/51Kqdyf9pkL._SL500_.jpg",
+ "expertTake": "A bed alarm prevents falls only if it warns the caregiver in time to get there, so sensor type and where the alert sounds matter most. Our pick is the Lunderg large wireless system: a 20 by 30 inch pad with anti-slip stickers to cut false alarms, and a pocket pager with up to 400 ft range, so there is no loud bedside alarm. For earlier warning, the ElderlyHaven pad alerts as the person starts to rise and adds a wearable call button. For people who climb over rails or walk at night, the Smart Caregiver floor mat alerts when stepped on. Ask the care team how to combine an alarm with other fall precautions.",
+ "introParagraphs": [
+  "A bed alarm watches for a person leaving bed and alerts a caregiver. The trigger can be a pressure pad under the sheet that senses weight leaving, a floor mat that senses a foot stepping down, or a motion sensor aimed at the bedside or doorway. Each catches a different moment: pads catch the start of getting up, mats catch the first step, motion sensors catch movement in an area.",
+  "Where the alert goes matters too. A bedside alarm may startle a confused person, while a pager or remote receiver lets the caregiver respond quietly. False alarms from a shifting pad wear caregivers out. This guide compares bed alarms by sensor type, timing, alert location and range, and power. Picks are above and reviews follow. An alarm supports supervision but does not replace it; ask the care team about a full fall plan."
+ ],
+ "products": [
+  {
+   "id": "B0BSGT3JCT",
+   "rank": 1,
+   "badge": "Best Bed Alarm for Fall Prevention Overall",
+   "name": "Lunderg Large Wireless Bed Alarm, 20 x 30 in Pad, 400 ft Pager",
+   "amazonUrl": "https://www.amazon.com/dp/B0BSGT3JCT?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51Kqdyf9pkL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "20 x 30 in sensor pad",
+    "Pager up to 400 ft",
+    "Anti-slip stickers",
+    "No bedside alarm"
+   ],
+   "specList": [
+    {
+     "label": "Pad",
+     "value": "20 x 30 in"
+    },
+    {
+     "label": "Alert",
+     "value": "Handheld pager"
+    },
+    {
+     "label": "Range",
+     "value": "Up to 400 ft"
+    },
+    {
+     "label": "Pad hold",
+     "value": "Anti-slip stickers"
+    },
+    {
+     "label": "Setup",
+     "value": "No Wi-Fi, batteries included"
+    },
+    {
+     "label": "Eligibility",
+     "value": "FSA and HSA"
+    }
+   ],
+   "description": "Lunderg's system is our top pick because its larger 20 by 30 inch pad covers more of the bed for restless sleepers, and anti-slip stickers keep it from shifting, the leading cause of false alarms.\n\nThe alert goes only to a pocket pager with up to 400 ft range, not to a speaker beside the bed, so a person with dementia is not startled. The pager has adjustable volume, a clip and a wall bracket, and everything pairs without Wi-Fi.\n\nPlace the pad under the shoulders or hips as directed.",
+   "bestFor": "Most families caring at home.",
+   "pros": [
+    "Large pad",
+    "Quiet bedside",
+    "Long range",
+    "Fewer false alarms"
+   ],
+   "cons": [
+    "Batteries to replace",
+    "Pad only"
+   ]
+  },
+  {
+   "id": "B0H6DRQ7WJ",
+   "rank": 2,
+   "badge": "Earliest Warning",
+   "name": "ElderlyHaven Early Bed-Exit Alarm, 10 x 35 in Pad, Call Button",
+   "amazonUrl": "https://www.amazon.com/dp/B0H6DRQ7WJ?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41mNrrlvhKL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "Early bed-exit alert",
+    "10 x 35 in pad",
+    "Wearable call button",
+    "Pager supports 8 sensors"
+   ],
+   "specList": [
+    {
+     "label": "Alert timing",
+     "value": "As the person starts to rise"
+    },
+    {
+     "label": "Pad",
+     "value": "10 x 35 in"
+    },
+    {
+     "label": "Modes",
+     "value": "Sound, vibration, light"
+    },
+    {
+     "label": "Call button",
+     "value": "Wearable"
+    },
+    {
+     "label": "Expansion",
+     "value": "Up to 8 sensors"
+    },
+    {
+     "label": "Setup",
+     "value": "Pre-paired, no Wi-Fi"
+    }
+   ],
+   "description": "ElderlyHaven's pad is designed to alert as the person starts to get up rather than after they leave the bed, giving more time to reach them.\n\nAlerts can be sound, vibration or light, a wearable call button lets the person ask for help, and one pager handles up to 8 sensors across the home.\n\nExpect some setup tuning.",
+   "bestFor": "Caregivers who need extra seconds.",
+   "pros": [
+    "Early alert",
+    "Call button",
+    "Expandable",
+    "Vibration"
+   ],
+   "cons": [
+    "Narrow pad",
+    "Tuning"
+   ]
+  },
+  {
+   "id": "B00A7ZUSA0",
+   "rank": 3,
+   "badge": "Best Floor Mat",
+   "name": "Smart Caregiver Floor Mat Alarm, 24 x 48 in",
+   "amazonUrl": "https://www.amazon.com/dp/B00A7ZUSA0?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51Gs9Qo8NdL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "24 x 48 in pressure mat",
+    "Alerts when stepped on",
+    "Beveled non-slip edges",
+    "Status light, reset switch"
+   ],
+   "specList": [
+    {
+     "label": "Mat",
+     "value": "24 x 48 in, heavy duty"
+    },
+    {
+     "label": "Trigger",
+     "value": "Step on mat"
+    },
+    {
+     "label": "Edges",
+     "value": "Beveled, non-slip"
+    },
+    {
+     "label": "Cord",
+     "value": "8 ft"
+    },
+    {
+     "label": "Power",
+     "value": "3 AA, no AC"
+    },
+    {
+     "label": "Use",
+     "value": "Bed, chair or doorway"
+    }
+   ],
+   "description": "Smart Caregiver's floor mat alerts when a foot lands on it, which catches people who climb over rails or the foot of the bed, where a bed pad may miss them.\n\nThe 24 by 48 inch mat has beveled non-slip edges, and the monitor has a status light and reset switch.\n\nMats can be a trip hazard; place carefully.",
+   "bestFor": "Night walkers.",
+   "pros": [
+    "Catches stepping",
+    "Large",
+    "Beveled",
+    "Doorway use"
+   ],
+   "cons": [
+    "Trip risk",
+    "Wired monitor"
+   ]
+  },
+  {
+   "id": "B0GH663RJY",
+   "rank": 4,
+   "badge": "Best Plug-In",
+   "name": "Briidea Bed Alarm, 20 x 28 in Waterproof Pad, Wall Power",
+   "amazonUrl": "https://www.amazon.com/dp/B0GH663RJY?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31f1pjHuyNL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "20 x 28 in pad",
+    "Waterproof, latex free",
+    "Wall powered",
+    "Wireless alarm away from bed"
+   ],
+   "specList": [
+    {
+     "label": "Pad",
+     "value": "20 x 28 in"
+    },
+    {
+     "label": "Material",
+     "value": "Waterproof nylon, latex free"
+    },
+    {
+     "label": "Power",
+     "value": "5V wall adapter"
+    },
+    {
+     "label": "Alarm",
+     "value": "Wireless, adjustable volume"
+    },
+    {
+     "label": "Range",
+     "value": "Long range"
+    },
+    {
+     "label": "Batteries",
+     "value": "None"
+    }
+   ],
+   "description": "Briidea's pad runs on wall power, so there are no batteries to die overnight, and the alarm unit sits away from the bed.\n\nThe waterproof latex-free pad wipes clean, and the large sensing area helps detection.\n\nNeeds an outlet nearby.",
+   "bestFor": "Families who forget battery changes.",
+   "pros": [
+    "No batteries",
+    "Waterproof",
+    "Large",
+    "Quiet bedside"
+   ],
+   "cons": [
+    "Needs outlet",
+    "Fewer modes"
+   ]
+  },
+  {
+   "id": "B00PUOIDV4",
+   "rank": 5,
+   "badge": "Best Bedside Reminder",
+   "name": "Smart Caregiver Bed Exit Alarm, 10 x 30 in Pad",
+   "amazonUrl": "https://www.amazon.com/dp/B00PUOIDV4?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51Pdm1e55pL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "10 x 30 in vinyl pad",
+    "Bedside alarm",
+    "Sealed for incontinence",
+    "Two volumes, reset"
+   ],
+   "specList": [
+    {
+     "label": "Pad",
+     "value": "10 x 30 in vinyl, foam interior"
+    },
+    {
+     "label": "Alert",
+     "value": "In-room monitor"
+    },
+    {
+     "label": "Sealing",
+     "value": "Incontinence protection"
+    },
+    {
+     "label": "Volume",
+     "value": "2 levels"
+    },
+    {
+     "label": "Reset",
+     "value": "Button"
+    },
+    {
+     "label": "Placement",
+     "value": "Under fitted sheet"
+    }
+   ],
+   "description": "Smart Caregiver's in-room alarm can remind someone to stay seated until help arrives, which works for people who respond to a cue.\n\nThe sealed vinyl pad suits incontinence and fits under the sheet at shoulders or hips.\n\nBedside sound may upset some users.",
+   "bestFor": "People who respond to a reminder.",
+   "pros": [
+    "Reminder",
+    "Sealed pad",
+    "Simple",
+    "Reset button"
+   ],
+   "cons": [
+    "Loud bedside",
+    "No pager"
+   ]
+  },
+  {
+   "id": "B087C8LKT6",
+   "rank": 6,
+   "badge": "Best Motion Sensor",
+   "name": "EverNary Wireless Motion Sensor Alarm, 2 Sensors, 2 Receivers",
+   "amazonUrl": "https://www.amazon.com/dp/B087C8LKT6?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41A5qWUDrdS._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "2 motion sensors",
+    "2 plug-in receivers",
+    "16.4 ft x 110 degree detection",
+    "260 ft range"
+   ],
+   "specList": [
+    {
+     "label": "Sensors",
+     "value": "2 motion"
+    },
+    {
+     "label": "Receivers",
+     "value": "2 plug-in"
+    },
+    {
+     "label": "Detection",
+     "value": "16.4 ft, 110 degrees"
+    },
+    {
+     "label": "Range",
+     "value": "260 ft"
+    },
+    {
+     "label": "Alerts",
+     "value": "Sound and LED"
+    },
+    {
+     "label": "Power",
+     "value": "Battery or USB"
+    }
+   ],
+   "description": "EverNary's kit uses motion sensors aimed at the bedside or doorway, with no pad on the bed at all, and two receivers for two rooms.\n\nDetection reaches 16.4 ft across 110 degrees and signals receivers up to 260 ft away.\n\nPets can trigger it.",
+   "bestFor": "Monitoring a doorway.",
+   "pros": [
+    "No pad",
+    "Two rooms",
+    "Flexible",
+    "Cheap"
+   ],
+   "cons": [
+    "Pet triggers",
+    "Later warning"
+   ]
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Sensor",
+   "explanation": "Pads catch rising; mats catch stepping; motion catches movement."
+  },
+  {
+   "criterion": "Timing",
+   "explanation": "The ElderlyHaven alerts earliest."
+  },
+  {
+   "criterion": "Alert location",
+   "explanation": "Pagers, like the Lunderg's, keep the bedside quiet."
+  },
+  {
+   "criterion": "False alarms",
+   "explanation": "Larger, anchored pads help."
+  },
+  {
+   "criterion": "Power",
+   "explanation": "The Briidea is wall powered."
+  },
+  {
+   "criterion": "Range",
+   "explanation": "The Lunderg reaches 400 ft."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Bed pad",
+   "meaning": "Weight sensor.",
+   "watchFor": "Place correctly."
+  },
+  {
+   "spec": "Floor mat",
+   "meaning": "Step sensor.",
+   "watchFor": "Trip risk."
+  },
+  {
+   "spec": "Motion sensor",
+   "meaning": "Infrared.",
+   "watchFor": "Pets trigger."
+  },
+  {
+   "spec": "Pager",
+   "meaning": "Remote receiver.",
+   "watchFor": "Keep charged."
+  },
+  {
+   "spec": "Range",
+   "meaning": "Signal distance.",
+   "watchFor": "Walls reduce."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Timing",
+   "description": "We compared triggers."
+  },
+  {
+   "title": "Alerts",
+   "description": "We compared receivers."
+  },
+  {
+   "title": "Reliability",
+   "description": "We noted false alarm features."
+  },
+  {
+   "title": "Setup",
+   "description": "We compared pairing."
+  },
+  {
+   "title": "Power",
+   "description": "We compared batteries."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Behavior",
+   "table": {
+    "headers": [
+     "Behavior",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Gets up suddenly",
+      "ElderlyHaven",
+      "Early alert"
+     ],
+     [
+      "Climbs over rails",
+      "Smart Caregiver mat",
+      "Stepping"
+     ],
+     [
+      "Wanders to door",
+      "EverNary",
+      "Motion"
+     ],
+     [
+      "Restless sleeper",
+      "Lunderg",
+      "Large pad"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Alert",
+   "table": {
+    "headers": [
+     "Alert",
+     "Picks",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Pager",
+      "Lunderg, ElderlyHaven",
+      "Quiet bedside"
+     ],
+     [
+      "Remote unit",
+      "Briidea, EverNary",
+      "Away from bed"
+     ],
+     [
+      "Bedside",
+      "Smart Caregiver pad",
+      "Reminder"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Pad vs Mat vs Motion",
+   "cards": [
+    {
+     "label": "Pad",
+     "text": "Earliest."
+    },
+    {
+     "label": "Mat",
+     "text": "First step."
+    },
+    {
+     "label": "Motion",
+     "text": "Area coverage."
+    }
+   ]
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Picks",
+     "Notes"
+    ],
+    "rows": [
+     [
+      "Lower",
+      "EverNary, Smart Caregiver pad",
+      "Basic"
+     ],
+     [
+      "Middle",
+      "Briidea, ElderlyHaven",
+      "Features"
+     ],
+     [
+      "Higher",
+      "Lunderg, Smart Caregiver mat",
+      "Coverage"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For a Person With Dementia Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Quiet bedside, pager alerts."
+    },
+    {
+     "label": "In this comparison",
+     "text": "Lunderg or ElderlyHaven."
+    }
+   ],
+   "note": "Combine with a low bed and lighting."
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "Frequent night exits."
+    },
+    {
+     "label": "Save if",
+     "text": "Occasional checks."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Test alarm",
+   "interval": "Daily",
+   "why": "Reliability."
+  },
+  {
+   "task": "Replace batteries",
+   "interval": "Monthly",
+   "why": "Avoid failure."
+  },
+  {
+   "task": "Check pad position",
+   "interval": "Nightly",
+   "why": "False alarms."
+  },
+  {
+   "task": "Clean pad",
+   "interval": "Weekly",
+   "why": "Hygiene."
+  },
+  {
+   "task": "Check range",
+   "interval": "Monthly",
+   "why": "Signal."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do bed alarms prevent falls?",
+   "a": "They warn caregivers; response time matters."
+  },
+  {
+   "q": "Pad or mat?",
+   "a": "Pads alert earlier; mats catch stepping."
+  },
+  {
+   "q": "Bedside or pager?",
+   "a": "Pagers avoid startling."
+  },
+  {
+   "q": "False alarms?",
+   "a": "Anchor pads well."
+  },
+  {
+   "q": "Wi-Fi needed?",
+   "a": "None here require it."
+  },
+  {
+   "q": "Restraint concerns?",
+   "a": "Some facilities limit bedside alarms; ask."
+  }
+ ],
+ "relatedGuides": [
+  {
+   "title": "Bed Alarms for Seniors",
+   "href": "/guide/best-bed-alarms-for-seniors"
+  },
+  {
+   "title": "Assist Bed Rails for Seniors",
+   "href": "/guide/best-assist-bed-rails-for-seniors"
+  },
+  {
+   "title": "Bed Rails for Seniors",
+   "href": "/guide/best-bed-rails-for-seniors"
+  }
+ ]
+}
