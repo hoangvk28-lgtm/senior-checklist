@@ -133,3 +133,6 @@
 | best-bed-alarms-for-seniors | done | 6 systems; listing regulatory and response-time claims left out |
 | best-electric-jar-openers | done | 6 openers; KITCHENMUH skipped (in jar-openers guide) |
 | best-cooling-pillows-for-neck-pain | done | 6 contour pillows; two VJASD models (different heights); cooling is cover-based, stated honestly |
+| best-video-calling-devices-for-seniors | done | 5 devices; Meta Portal models left out (discontinued line); camera units need consent note |
+| best-binoculars-for-seniors | done | 6 pairs; 20x and higher models left out (too shaky by hand) |
+| best-knee-scooters | done | 5 products; iWALK hands-free crutch excluded (maker says not recommended for elderly) |
