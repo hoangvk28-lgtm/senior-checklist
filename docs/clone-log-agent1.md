@@ -120,3 +120,7 @@
 | best-patient-lifts-for-bariatric | done | 5 products: ProHeal 600 lb full-body, MDMaxx 600 lb, HaiyoHBED 500 lb, ProHeal 600 lb sit-to-stand, Toptople (features say 450 lb, title 500 lb; described as 450 lb); DAHAIY left out (in best-patient-lifts), slings and positioning pad off topic, Lumex LF1600 400 lb non-powered stand aid left out |
 | best-treadmills-for-seniors | skip | duplicate of the existing guide best-walking-pads-for-seniors (titled Walking Pads and Treadmills for Seniors), which already uses four of these long-handrail treadmills; the remaining pool is mostly Redliro colour/version listings |
 | best-heavy-duty-transfer-benches | done | 5 products: NOVA 500 lb, Medline bariatric 500 lb, WHROLLIS 450 lb, Allvibrant 450 lb, VEVOR 400 lb; Lumex 600 lb (in best-shower-chairs-for-bariatric), AWBYBO (in best-transfer-benches-for-elderly), Drive, HOMLAND, DMI and Medline B086TPM48Y (in shower bench guides) left out to avoid repeats; Medline Microban (standard duty) left out |
+| best-wheelchair-cushions-for-pressure-sores | done | 5 air cushions; strong clinician note; no prevention claims |
+| best-coccyx-cushions | done | 6 cushions; all unused ASINs (sciatica/office guides use other items from same brands) |
+| best-slip-resistant-walking-shoes-for-seniors | done | 6 shoes; HI-TEC, Skechers, Taquco are work shoes with slip-resistant outsoles (on topic) |
+| best-slip-on-walking-shoes-for-seniors | done | 6 shoes; B0CB1XKPZD (in walking-shoes guide) avoided |
