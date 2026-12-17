@@ -185,6 +185,8 @@
 
 Web search budget (200 calls shared by all agents) ran out after 36 guides; the last 14 slugs are pending, not skipped, and can be written in a later run.
 
+Rerun for those 14 slugs: 10 written (2 searches each), 1 skipped as a duplicate (no searches), 3 still pending because the shared web search budget ran out again (electric blankets under 50, back braces under 50, air purifiers under 100).
+
 | slug | status | note | web searches |
 |---|---|---|---|
 | best-air-fryers-for-arthritis | done | 5 products: Chefman 4 Qt, Emeril French Door, DUMOS 3 Qt, Instant Pot Vortex Plus Mini, DUMOS 6.3 Qt; Ninja AF141, OLIXIS and Cosori left out (already in best-air-fryers-for-seniors), glass-bowl fryers held for the low vision guide, cookbook off topic | 2 |
@@ -255,25 +257,25 @@ Web search budget (200 calls shared by all agents) ran out after 36 guides; the 
 | best-tens-units-for-neck-pain | done | 5 TENS for neck, placement safety | 2 |
 | best-knee-braces | skip | duplicate of best-knee-braces-for-seniors | 0 |
 | best-knee-braces-for-meniscus-tears | done | 5 braces by support level | 2 |
-| best-knee-braces-for-walking | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
-| best-neck-massagers-for-arthritis | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
-| best-humidifiers-for-seniors | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-knee-braces-for-walking | done | rerun: 5 products: DR. BRACE ELITE, UFlex, EXOUS, CAMBIVO, Sparthos; NEENCA, Bracoo, Modvel, JIUFENTIAN left out (already in other knee guides), JOMVD (same brace as the meniscus pick) and Orthomen post-op ROM brace (off topic) left out; first search succeeded on retry after a 1 minute wait | 2 |
+| best-neck-massagers-for-arthritis | done | rerun: 5 products: Nekteck cordless, NOTIBAN, Snailax, swancode handheld, swancode pillow; Nekteck corded, MagicMakers, RESTECK, Mo Cuishle left out (used in other guides); both searches succeeded on retry after a 1 minute wait | 2 |
+| best-humidifiers-for-seniors | done | rerun: 6 products: Levoit 3.2L, DREO Smart 4L, Afloia, Levoit Classic 160, DREO HM311, Vicks warm mist; Lacidoll, BREEZOME, Provirtec, DREO 3L, Levoit NeoClassic 450 left out | 2 |
 | best-adaptive-utensils | skip | duplicate of best-adaptive-utensils-for-seniors | 0 |
-| best-adaptive-utensils-for-arthritis | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
-| best-adaptive-utensils-for-parkinsons | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-adaptive-utensils-for-arthritis | done | rerun: 6 products: Uiifan, Nourislif, Forzaddik, KintKita 3pc, GREENANTS swivel, LLOUSSAK; Special Supplies, BUNMO foam, Fampery left out (in other guides), jar opener off topic, weighted sets held for the Parkinsons guide; Uiifan listing contradicts itself on weight and the copy says so | 2 |
+| best-adaptive-utensils-for-parkinsons | done | rerun: 5 products: BaseSmall 7oz, BaseSmall 42 degree, PKPKAUT, Duluvop, Vincere; Holotap, KintKita 4pc, Special Supplies, Nourislif left out (in other guides), Wentur 7oz redundant with BaseSmall, MiloZen and GREENANTS weighted left out (no published weight or overlap) | 2 |
 | best-adaptive-utensils-for-tremors | skip | duplicate of best-adaptive-utensils-for-parkinsons (same weighted and stabilizing utensil intent) | 0 |
 | best-slip-on-shoes-for-seniors | skip | duplicate of best-slip-on-walking-shoes-for-seniors | 0 |
 | best-walking-shoes | skip | duplicate of best-walking-shoes-for-seniors | 0 |
-| best-walking-shoes-for-women | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
-| best-mattress-toppers-for-seniors | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-walking-shoes-for-women | done | rerun: 6 products: Brooks Adrenaline GTS 25, Brooks Ghost 18, Skechers Go Walk Flex Slip-ins, New Balance 608 v5, New Balance 680 v9, NORTIV 8; Skechers Max Cushioning B0DHLN49LB is a colour listing of the seniors guide pick, Under Armour, Nike, NB Arishi, Skechers Bobs left out | 2 |
+| best-mattress-toppers-for-seniors | done | rerun: 5 products: ViscoSoft Restore HD, BDEUS 3.8in, Linenspa 3in, Bedsure 5in, Niagara pad; medical pressure overlays (HOMBYS, Vive, Lunderg) off topic, SINWEEK, NightHug, DOWNCOOL, MLILY in other topper guides or left out, BEDLORE, ChiXpace, Fracho near-duplicate pads, BDEUS Twin XL is a size listing | 2 |
 | best-electric-bikes | skip | duplicate of best-electric-bikes-for-seniors | 0 |
-| best-electric-bikes-for-women | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
-| best-electric-bikes-for-men | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
-| best-handheld-shower-heads-for-seniors-under-50 | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-electric-bikes-for-women | done | rerun: 5 products: Gotrax Dolphin, Axiniu, Gotrax R1, Loeook, SASIKEIBIKE; Funhang listings left out (in seniors and under-750 guides), Jasion EB5 and sixblues held for the mens guide, URLIFE and AYOLNY (not step-through) and LELEKUAI left out; second search succeeded on retry after a 1 minute wait | 2 |
+| best-electric-bikes-for-men | done | rerun: 6 products: Schwinn High Timber, sixblues EB3S, Jasion RetroVolt 2.0, DTTZH, Jasion EB5, Askmy; FLIWIN (20 mph limiter sold as unlockable to 32 mph) and ASKGO 2500W 30 mph left out as too fast, TST left out (in under-750 guide), sixblues EB3L near-duplicate, AYOLNY, LELEKUAI left out; RetroVolt copy warns its 30 mph claim exceeds path class limits | 2 |
+| best-handheld-shower-heads-for-seniors-under-50 | done | rerun: 6 products: Medline, PWERAN, FEELSO, Nottia, BOZYBO chrome, Veken matte black; FASDUNT left out (in best-handheld-shower-heads-for-seniors), BOZYBO black and nickel are colour listings, Veken B0H69J1436, BOZYBO nickel and HammerHead over the cap; search 1 succeeded on the first retry, search 2 on the second retry (1 minute waits) | 2 |
 | best-thermometers-for-seniors-under-25 | skip | input has only 5 candidates and 2 under the cap; fewer than 4 | 0 |
-| best-senior-cell-phones-for-seniors-under-100 | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-senior-cell-phones-for-seniors-under-100 | skip | duplicate of best-senior-cell-phones: all 6 picks in that guide are already under 100 dollars, and of the in-cap pool only 3 phones (LUNAR, BLU K2, Easyfone T200) are unused by it and best-flip-phones-for-seniors, fewer than 4; no searches run | 0 |
 | best-dementia-clocks-for-seniors-under-25 | skip | no candidate priced under the cap | 0 |
-| best-electric-blankets-for-seniors-under-50 | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
-| best-back-braces-for-seniors-under-50 | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
-| best-air-purifiers-for-seniors-under-100 | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-electric-blankets-for-seniors-under-50 | pending | rerun: not written; search 1 succeeded on the second retry, search 2 refused on the first try and both retries (1 minute waits), shared web search budget used up; lineup ready for a later run: Bedsure GentleSoft, BEARKISS, Eastsora, Hansleep, ESTINGO, Cozorbt (Bedsure B0BZR6YBHK left out, in seniors guide) | 1 |
+| best-back-braces-for-seniors-under-50 | pending | rerun: not written; search refused on the first try and both retries (1 minute waits), shared web search budget used up; lineup ready for a later run: MUELLER B00267SFKC, BraceUP, FVVWVV, NeoHealth, cybryeh, MUELLER B0BJ72VXWC | 0 |
+| best-air-purifiers-for-seniors-under-100 | pending | rerun: not written; search refused on the first try and both retries (1 minute waits), shared web search budget used up; note for the later run: best-air-purifiers-for-seniors already uses the 3 AHAM-verified in-cap units (Levoit Core 300, Levoit Core Mini, DREO 539), the rest of the in-cap pool (Honeyuan, VOOPNU, FULMINARE, MOOKA, AROEVE, FreAire) has no CADR and inflated coverage claims, so expect either limited reuse with honest caveats or a skip | 0 |
 | best-recumbent-bikes-for-elderly | skip | duplicate of best-recumbent-bikes-for-seniors | 0 |
