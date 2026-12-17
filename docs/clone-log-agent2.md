@@ -169,3 +169,98 @@
 | best-otc-hearing-aids-for-moderate-hearing-loss | done | 6 products; Cearvol listing says mild to moderately severe; copy keeps to OTC range |
 | best-otc-hearing-aids-for-small-ears | done | 6 products |
 | best-otc-hearing-aids-for-tv-watching | done | 6 products; top pick and one other are sound amplifiers, labeled as such |
+
+## Round 04
+
+Scope: docs/rounds/round-04-agent2.txt (88 slugs), branch claude/round04-agent2. Duplicate check against the whole docs/rounds/round-04-slugs.txt (earlier slug wins) and guides already in data/guides/ (rounds 01 to 03). search.mjs unavailable (no .env.local).
+
+| slug | status | note |
+|---|---|---|
+| best-walking-pads-for-elderly | skip | duplicate of best-walking-pads-for-seniors (existing guide) |
+| best-handheld-shower-heads-for-elderly | skip | duplicate of best-handheld-shower-heads-for-seniors (existing guide) |
+| best-thermometers-for-elderly | skip | duplicate of best-thermometers-for-seniors (existing guide) |
+| best-automatic-pill-dispensers-for-elderly | skip | duplicate of best-with-alarm-automatic-pill-dispensers (existing guide; automatic dispensers are alarm dispensers) |
+| best-senior-cell-phones-for-elderly | skip | duplicate of best-senior-cell-phones (existing guide) |
+| best-dementia-clocks-for-elderly | skip | duplicate of best-dementia-clocks (existing guide) |
+| best-electric-blankets-for-elderly | skip | duplicate of best-electric-blankets-for-seniors (existing guide) |
+| best-air-purifiers-for-elderly | skip | duplicate of best-air-purifiers-for-seniors (existing guide) |
+| best-transfer-benches-under-50 | skip | no transfer bench under the cap in the input (lowest is a Medline bench above it; rest are sauna mats, tapestries, casters) |
+| best-transfer-benches-under-75 | skip | only 1 transfer bench under the cap (Medline); fewer than 4 |
+| best-wheelchair-cushions-under-25 | skip | only 3 cushions under the cap (Drive Medical, SweetSlubr, Helishy); fewer than 4 |
+| best-stair-lifts-for-curved-stairs | skip | only 2 real stair lifts (AmeriGlide Rave 2, Universal), both for straight stairs; rest are covers, chargers, canes, treads |
+| best-stair-lifts-for-narrow-stairs | skip | only 2 real stair lifts; rest are stair canes, dollies, lift steps, a ladder and a stair chair |
+| best-stair-lifts-for-outdoor-use | skip | only 2 stair lifts (Harmar 350-OD, Universal); rest are treads, ladders, RV steps, covers |
+| best-heavy-duty-stair-lifts | skip | only 2 stair lifts; rest are motorized moving dollies (off topic) |
+| best-stair-lifts-for-home | skip | duplicate of best-stair-lifts-for-elderly (earlier in round 04); input also has only 3 stair lifts |
+| best-transfer-benches-for-bathtubs | skip | duplicate of best-transfer-benches-for-elderly (existing guide; a transfer bench is a tub bench by definition) |
+| best-walk-in-tubs-for-small-bathrooms | skip | only 2 walk-in tubs in the input; rest are tub inserts, rugs, splash guards, a portable tub |
+| best-heavy-duty-walk-in-tubs | skip | no tub in the input states a weight capacity, so a heavy-duty ranking cannot be backed by data; lineup would repeat best-walk-in-tubs-for-seniors |
+| best-walk-in-tubs-for-home | skip | duplicate of best-walk-in-tubs-for-elderly (earlier in round 04) and best-walk-in-tubs-for-seniors |
+| best-bath-mats | skip | duplicate of best-bath-mats-for-elderly (earlier in round 04) and best-non-slip-bath-mats |
+| best-diabetic-shoes-for-seniors | skip | duplicate of best-orthopedic-diabetic-shoes (existing guide) |
+| best-wheelchair-cushions-for-long-sitting | skip | duplicate of best-seat-cushions-for-long-sitting and best-wheelchair-cushions-for-pressure-sores (existing guides) |
+| best-coccyx-cushions-for-seniors | skip | duplicate of best-coccyx-cushions (existing guide) |
+| best-sewing-machines-for-seniors | skip | duplicate of best-sewing-machines-for-elderly (existing guide) |
+| best-arthritis-gloves-for-seniors | skip | duplicate of best-compression-gloves-for-seniors (earlier in round 04; arthritis gloves are compression gloves) |
+| best-can-openers-under-15 | skip | only 3 can openers under the cap (Muwanna, SHAWSON, KitchenAid); fewer than 4 |
+| best-robot-vacuums-under-50 | skip | only 3 toy-grade no-name robots under the cap; fewer than 4 |
+| best-robot-vacuums-under-75 | skip | no robot vacuum under the cap in the input |
+| best-can-openers | skip | duplicate of best-can-openers-for-elderly (earlier in round 04) and best-can-openers-for-seniors |
+| best-can-openers-for-weak-hands | skip | duplicate of best-can-openers-for-arthritis (same need: low grip and twist strength) |
+| best-can-openers-for-left-handed-users | skip | only 2 distinct left-handed openers (KYDLLF/Eleckey are one generic design, plus Lefty's); rest are right-handed manuals |
+| best-robot-vacuums | skip | duplicate of best-robot-vacuums-for-elderly (earlier in round 04) and best-robot-vacuums-for-seniors |
+| best-robot-vacuums-for-limited-mobility | skip | duplicate of best-robot-vacuums-for-arthritis (same intent: hands-off cleaning, self-emptying, no bending) |
+| best-power-wheelchairs-under-300 | skip | only 2 power chairs under the cap (Serianie, RollNova); fewer than 4 |
+| best-hand-massagers-for-seniors-under-50 | skip | only 3 distinct massagers under the cap (MZCNU, VqVozSua, ALLJOY); fewer than 4 |
+| best-cooling-pillows-for-seniors-under-25 | skip | only 1 pillow under the cap (QUTOOL standard) |
+| best-garden-kneelers-for-seniors-under-25 | skip | only 1 kneeler under the cap (Roixeeds) |
+| best-knee-scooters-for-seniors-under-100 | skip | only 3 knee scooters under the cap (Houltune, 2 BlessReach); rest over the cap or accessories |
+| best-electric-jar-openers-for-elderly | skip | duplicate of best-electric-jar-openers (existing guide) |
+| best-sock-aids-for-elderly | skip | duplicate of best-sock-aids-for-seniors (existing guide) |
+| best-long-handled-shoe-horns-for-elderly | skip | duplicate of best-long-handled-shoe-horns-for-seniors (existing guide) |
+| best-cooling-pillows-for-elderly | skip | duplicate of best-pillows-for-cooling (existing guide) |
+| best-garden-kneelers-for-elderly | skip | duplicate of best-garden-kneelers-for-seniors (existing guide) |
+| best-knee-scooters-for-elderly | skip | duplicate of best-knee-scooters (existing guide) |
+| best-microwaves-for-seniors-under-50 | skip | input has no microwave under the cap (two books and one over-the-range unit) |
+| best-smart-watches-for-elderly | skip | duplicate of best-smart-watches-for-seniors (existing guide) |
+| best-electric-kettles-for-elderly | skip | duplicate of best-electric-kettles-for-seniors (existing guide) |
+| best-microwaves-for-elderly | skip | duplicate of best-microwaves-for-seniors (existing guide) |
+| best-toaster-ovens-for-elderly | skip | duplicate of best-toaster-ovens-for-seniors (existing guide) |
+| best-non-slip-slippers-for-elderly | skip | duplicate of best-non-slip-slippers-for-seniors (earlier in round 04) |
+| best-adjustable-beds-for-elderly | skip | duplicate of best-adjustable-beds-for-seniors (earlier in round 04) |
+| best-back-braces-for-elderly | done | 6 products, metaTitle 42, metaDescription 158, 2 web searches |
+| best-wheelchair-ramps-for-seniors-under-200 | done | 6 products, metaTitle 39, metaDescription 153, 2 web searches |
+| best-patient-lifts-for-seniors-under-750 | done | 6 products, metaTitle 36, metaDescription 160, 2 web searches |
+| best-bath-mats-under-15 | done | 6 products, metaTitle 31, metaDescription 148, 2 web searches |
+| best-bath-mats-under-20 | done | 4 products, metaTitle 31, metaDescription 159, 2 web searches |
+| best-wheelchair-cushions-under-35 | done | 6 products, metaTitle 41, metaDescription 157, 2 web searches |
+| best-quad-canes-for-seniors | done | 6 products, metaTitle 34, metaDescription 159, 2 web searches |
+| best-door-alarms-for-seniors | done | 6 products, metaTitle 35, metaDescription 158, 2 web searches |
+| best-walk-in-tubs-for-arthritis | done | 6 products, metaTitle 38, metaDescription 156, 2 web searches |
+| best-walk-in-tubs-for-mobile-homes | done | 6 products, metaTitle 41, metaDescription 158, 2 web searches |
+| best-bath-mats-for-balance-problems | done | 5 products, metaTitle 42, metaDescription 152, 2 web searches |
+| best-glucose-meters-for-seniors | done | 6 products, metaTitle 38, metaDescription 155, 2 web searches |
+| best-compression-gloves-for-seniors | done | 6 products, metaTitle 42, metaDescription 154, 2 web searches |
+| best-rocking-chairs-for-seniors | done | 6 products, metaTitle 38, metaDescription 158, 2 web searches |
+| best-pill-cutters-for-seniors | done | 6 products, metaTitle 36, metaDescription 149, 2 web searches |
+| best-can-openers-under-20 | done | 6 products, metaTitle 33, metaDescription 157, 2 web searches |
+| best-can-openers-for-arthritis | done | 6 products, metaTitle 37, metaDescription 157, 2 web searches |
+| best-can-openers-for-one-handed-use | done | 6 products, metaTitle 42, metaDescription 156, 2 web searches |
+| best-can-openers-for-parkinsons | done | 6 products, metaTitle 32, metaDescription 147, 2 web searches |
+| best-robot-vacuums-for-arthritis | done | 6 products, metaTitle 32, metaDescription 150, 2 web searches |
+| best-robot-vacuums-for-pet-hair | done | 6 products, metaTitle 31, metaDescription 152, 2 web searches |
+| best-robot-vacuums-for-hardwood-floors | done | 6 products, metaTitle 38, metaDescription 148, 2 web searches |
+| best-robot-vacuums-for-small-apartments | done | 6 products, metaTitle 39, metaDescription 147, 2 web searches |
+| best-power-wheelchairs-under-500 | done | 4 products, metaTitle 33, metaDescription 150, 2 web searches |
+| best-electric-bikes-under-300 | done | 6 products, metaTitle 30, metaDescription 150, 2 web searches |
+| best-electric-bikes-under-500 | done | 6 products, metaTitle 30, metaDescription 155, 2 web searches |
+| best-electric-jar-openers-for-seniors-under-50 | done | 5 products, metaTitle 35, metaDescription 158, 2 web searches |
+| best-sock-aids-for-seniors-under-25 | done | 6 products, metaTitle 36, metaDescription 146, 2 web searches |
+| best-long-handled-shoe-horns-for-seniors-under-25 | done | 6 products, metaTitle 30, metaDescription 153, 2 web searches |
+| best-hand-massagers-for-elderly | done | 6 products, metaTitle 31, metaDescription 150, 2 web searches |
+| best-smart-watches-for-seniors-under-100 | done | 6 products, metaTitle 41, metaDescription 147, 2 web searches |
+| best-electric-kettles-for-seniors-under-50 | done | 6 products, metaTitle 43, metaDescription 149, 2 web searches |
+| best-toaster-ovens-for-seniors-under-50 | done | 4 products, metaTitle 40, metaDescription 150, 2 web searches |
+| best-non-slip-slippers-for-seniors-under-25 | done | 5 products, metaTitle 32, metaDescription 148, 1 web search (second refused: shared search budget used up) |
+| best-home-generators-for-seniors | skip | not written: shared web search budget used up, 0 of the required 2 to 3 searches possible; left for a follow-up run |
+| best-recumbent-bikes-for-seniors-under-200 | skip | not written: shared web search budget used up, 0 of the required 2 to 3 searches possible; left for a follow-up run |
