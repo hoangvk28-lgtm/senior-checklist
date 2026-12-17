@@ -183,3 +183,98 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-lumbar-supports-for-seniors-under-25 | done | 6 products; 5 pooled from other lumbar inputs (own input had 1 usable pillow plus braces and a heat strap) |
 | best-zero-gravity-chairs-for-seniors-under-100 | done | 6 products; 4 pooled; massage, heated and 2-pack chairs left out, DUMOS left out (same listing as NEWBULIG) |
 | best-lightweight-vacuums-for-seniors-under-100 | done | 6 products, all pooled; own input was bath mats only (off-topic) |
+
+# Clone log: round 04, agent 3
+
+Scope: 88 slugs in docs/rounds/round-04-agent3.txt. Branch claude/round04-agent3.
+
+| slug | status | note |
+|---|---|---|
+| best-recumbent-bikes | skip | duplicate of best-recumbent-bikes-for-seniors (existing guide) |
+| best-recumbent-bikes-for-apartments | skip | duplicate of best-recumbent-bikes-for-small-spaces |
+| best-walking-pads | skip | duplicate of best-walking-pads-for-seniors (existing guide) |
+| best-walking-pads-for-apartments | skip | duplicate of best-walking-pads-for-small-spaces |
+| best-walking-pads-for-home | skip | duplicate of best-walking-pads-for-seniors (existing guide) |
+| best-walking-pads-for-low-impact | skip | duplicate of best-walking-pads-for-seniors (every walking pad is low impact; pool also mixes vibration plates and seated ellipticals) |
+| best-handheld-shower-heads | skip | duplicate of best-handheld-shower-heads-for-seniors (existing guide) |
+| best-shower-mats-for-seniors | skip | duplicate of best-bath-mats-for-elderly (in-shower suction mats are the same product) |
+| best-thermometers | skip | duplicate of best-thermometers-for-seniors (existing guide) |
+| best-thermometers-for-home | skip | duplicate of best-thermometers-for-seniors (existing guide) |
+| best-automatic-pill-dispensers | skip | duplicate of best-automatic-pill-dispensers-for-elderly |
+| best-automatic-pill-dispensers-for-monthly-use | skip | duplicate of best-automatic-pill-dispensers-for-elderly (nearly every automatic dispenser is a 28 to 31 day tray) |
+| best-automatic-pill-dispensers-for-locking | skip | duplicate of best-automatic-pill-dispensers-for-dementia (same locked-dispenser intent and pool) |
+| best-senior-cell-phones-for-simple-use | skip | duplicate of best-senior-cell-phones (existing guide, same phones) |
+| best-dementia-clocks-for-dementia | skip | duplicate of best-dementia-clocks (existing guide) |
+| best-dementia-clocks-for-alzheimers | skip | duplicate of best-dementia-clocks (existing guide) |
+| best-electric-blankets | skip | duplicate of best-electric-blankets-for-seniors (existing guide) |
+| best-back-braces | skip | duplicate of best-back-braces-for-elderly |
+| best-air-purifiers | skip | duplicate of best-air-purifiers-for-seniors (existing guide) |
+| best-air-purifiers-for-small-rooms | skip | duplicate of best-air-purifiers-for-bedrooms (same small-room, quiet intent) |
+| best-reaching-tools-for-seniors | skip | duplicate of best-reacher-grabbers-for-seniors (existing guide) |
+| best-senior-cell-phones-under-50 | skip | fewer than 4 real senior phones under $50 across inputs |
+| best-handheld-shower-heads-for-small-bathrooms | skip | duplicate of best-handheld-shower-heads-for-seniors (same generic pool, no size-specific products) |
+| best-dementia-clocks-under-15 | skip | no dementia clock under $15 in any input (cheapest $25.49) |
+| best-dementia-clocks-under-20 | skip | no dementia clock under $20 in any input (cheapest $25.49) |
+| best-electric-blankets-under-25 | skip | only 2 heated blankets under $25 across inputs |
+| best-fall-detection-devices-for-seniors | skip | duplicate of best-with-fall-detection-medical-alert-systems-for-seniors (existing guide, same products: ADT, LogicMark, SecuLife, CoCo) |
+| best-handheld-shower-heads-for-arthritis | skip | duplicate of best-handheld-shower-heads-for-seniors (that guide already ranks big switch, pause and grip; same YOO.MEE, GwernKB, FASDUNT, AquaCare pool) |
+| best-handheld-shower-heads-for-limited-mobility | skip | duplicate of best-handheld-shower-heads-for-seniors (long hose and low-reach mount already its angle; same generic pool) |
+| best-dementia-activities-for-seniors | skip | duplicate of best-gifts-for-seniors-with-dementia (existing guide uses the same activity products: Joyful Generations cards, water painting sheets, large piece puzzles, Easy Color and Frame) |
+| best-walking-pads-for-seniors-under-200 | done | 6 products |
+| best-handheld-shower-heads-under-25 | done | 6 products; pooled from sibling inputs: Medline Premium, AquaSense 3-Setting, JDO 6-Setting, Briout 5-Setting, Marbrasse 3-Setting |
+| best-handheld-shower-heads-under-35 | done | 6 products; pooled from sibling inputs: Carex Handheld, NOVA Handheld, Umyder 8-Mode, BESAQUO 9-Function |
+| best-thermometers-under-15 | done | 6 products; pooled from sibling inputs: Vicks SpeedRead, femometer DET-306, ANMEATE Non-Contact, Viproud Non-Contact, Boncare Digital |
+| best-thermometers-under-20 | done | 6 products; pooled from sibling inputs: Braun Digital, iHealth PT3, Viproud No-Touch, GoodBaby Non-Contact |
+| best-automatic-pill-dispensers-for-seniors-under-200 | done | 6 products; pooled from sibling inputs: LiveFine 28-Day, LiveFine Auto |
+| best-senior-cell-phones-under-75 | done | 6 products; pooled from sibling inputs: artfone G3 |
+| best-electric-blankets-under-35 | done | 6 products; pooled from sibling inputs: Hansleep Heated, Beautyrest Reversible, WindWeave Heated, VENTIMI Heated |
+| best-back-braces-under-25 | done | 6 products; pooled from sibling inputs: FEATOL Back, TESETON Back, FVVWVV Breathable |
+| best-back-braces-under-35 | done | 6 products; pooled from sibling inputs: MUELLER Sports, SOLOEVER Copper, CODIAO Ultra-Thin, Copper Compression |
+| best-air-purifiers-under-50 | done | 6 products; pooled from sibling inputs: MOOKA B-D02L, Purivortex PX500 |
+| best-air-purifiers-under-75 | done | 6 products; pooled from sibling inputs: MOOKA KJ190H, ECOSELF HEPA, AIRTOK H13 |
+| best-pedal-exercisers-for-seniors | done | 6 products |
+| best-recumbent-bikes-for-arthritis | done | 6 products |
+| best-recumbent-bikes-for-back-pain | done | 6 products |
+| best-recumbent-bikes-for-small-spaces | done | 6 products |
+| best-heavy-duty-recumbent-bikes | done | 6 products |
+| best-walking-pads-for-small-spaces | done | 6 products |
+| best-walking-pads-for-under-desk | done | 6 products |
+| best-bathroom-scales-for-seniors | done | 6 products |
+| best-thermometers-for-low-vision | done | 6 products; pooled from sibling inputs: Reizen Talking, iHealth PT3, GoodBaby No-Touch, Exergen TAT-2000C+, Viproud No-Touch, ANMEATE Non-Contact |
+| best-thermometers-for-forehead | done | 6 products |
+| best-automatic-pill-dispensers-for-dementia | done | 6 products; pooled from sibling inputs: MedReady Automatic, LiveFine 28-Day, LiveFine 21-Compartment |
+| best-automatic-pill-dispensers-for-caregivers | done | 6 products |
+| best-senior-cell-phones-for-hearing-loss | done | 6 products; pooled from sibling inputs: artfone G6, artfone G3, Easyfone T6, Lively Jitterbug |
+| best-senior-cell-phones-for-low-vision | done | 6 products; pooled from sibling inputs: Lively Jitterbug, BLU K2, Easyfone T6 |
+| best-dementia-clocks-for-low-vision | done | 6 products; pooled from sibling inputs: Robin Day |
+| best-electric-blankets-for-twin-beds | done | 6 products |
+| best-electric-blankets-for-queen-beds | done | 6 products |
+| best-back-braces-for-osteoporosis | done | 6 products |
+| best-back-braces-for-posture | done | 6 products |
+| best-air-purifiers-for-bedrooms | done | 6 products |
+| best-air-purifiers-for-allergies | done | 6 products |
+| best-gps-trackers-for-seniors | done | 6 products, 2 web searches (re-run) |
+| best-hearing-amplifiers-for-seniors | done | 6 products, 2 web searches (re-run); dropped Reizen (no data), OTC hearing aids, duplicate IROGER |
+| best-tv-listening-devices-for-seniors | done | 6 products, 2 web searches (re-run); dropped duplicate TV Ears 11741 and weaker listings |
+| best-amplified-phones-for-seniors | done | 6 products, 2 web searches (re-run); categorySlug comfort-daily-living per input; dropped KX-TGU433W (+12 dB only), accessory handset, duplicate multi-handset listings |
+| best-digital-photo-frames-for-seniors | done | 6 products, 2 web searches (re-run) |
+| best-diabetic-socks-for-seniors | done | 6 products, 2 web searches (re-run); distinct from best-compression-socks-for-diabetics, no shared products |
+| best-orthopedic-insoles-for-seniors | done | 5 products, 2 web searches (re-run); dropped heel and supination wedges and generic inserts |
+| best-space-heaters-for-seniors | done | 6 products, 2 web searches (re-run) |
+| best-single-serve-coffee-makers-for-seniors | done | 6 products, 2 web searches (re-run) |
+| best-rice-cookers-for-seniors | done | 6 products, 2 web searches (re-run) |
+| best-slow-cookers-for-seniors | done | 6 products, 2 web searches (re-run); dropped cookbooks and oversize models |
+| best-electric-pressure-cookers-for-seniors | done | 6 products, 2 web searches (re-run); dropped canners, commercial model and duplicate colors |
+| best-induction-cooktops-for-seniors | done | 6 products, 2 web searches (re-run); dropped built-in 30 inch cooktops and lesser-documented portables |
+| best-lightweight-cookware-for-seniors | done | 6 products, 2 web searches (re-run); dropped heavy-gauge T-Fal and tri-ply HexClad sets |
+| best-food-choppers-for-seniors | done | 6 products, 2 web searches (re-run); dropped Ninja Express Chop (conflicting capacity data) and lesser listings |
+| best-blenders-for-seniors | done | 6 products, 2 web searches (re-run); dropped Oster (sparse data) and Ninja BL610 (near-duplicate of BR201) |
+| best-toasters-for-seniors | done | 6 products, 2 web searches (re-run); dropped duplicate Hamilton Beach and BLACK+DECKER listings |
+| best-step-stools-for-seniors | done | 6 products, 2 web searches (re-run); categorySlug easy-kitchen per input; dropped handle-less platform stool and 4-step ladder |
+| best-lightweight-garden-tools-for-seniors | done | 6 products, 2 web searches (re-run); kneelers dropped (existing garden kneeler guide), reacher dropped, steel/wood set dropped |
+| best-video-doorbells-for-seniors | done | 6 products, 2 web searches (re-run); dropped push-to-talk TKMARS and near-duplicate monitor kits |
+| best-home-security-cameras-for-seniors | done | 6 products, 2 web searches (re-run); dropped Anona 4K 2-packs and generic 2-pack |
+| best-smart-locks-for-seniors | done | 6 products, 2 web searches (re-run); dropped eufy C32 (interior doors only) and duplicate Philips deadbolt |
+| best-radios-for-seniors | done | 6 products, 2 web searches (re-run); dropped near-duplicate DreamSky and BAIJIALI portables |
+| best-tricycles-for-seniors | done | 6 products, 2 web searches (re-run); one e-trike kept (Jasion); other e-trikes and duplicate color listings dropped |
+| best-sunglasses-for-seniors | done | 6 products, 2 web searches (re-run); dropped fashion frames and multi-pack duplicates |
