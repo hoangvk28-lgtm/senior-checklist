@@ -263,3 +263,6 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-smart-watches-for-low-vision | done, 5 products | 2 searches; includes talking and large-print watches |
 | best-smart-watches-for-large-screens | skipped | duplicate of best-smart-watches-for-low-vision (0 searches) |
 | best-smart-watches-for-fall-detection | done, 6 products | 2 searches; Seculife borrowed from dementia input; CoCo is a color variant of the model in existing smart-watches-for-seniors |
+| best-smart-watches-for-dementia | skipped | 0 searches; duplicate of best-smart-watches-for-fall-detection (same on-topic pool: Fajocru, Seculife, CoCo, Audar) |
+| best-smart-watches-for-heart-rate | done, 6 products | 2 searches; BP readings flagged as estimates (FDA warning on unauthorized BP devices) |
+| best-smart-watches-for-gps-tracking | skipped | 0 searches; input mostly kids' 4G watches, fewer than 4 on-topic senior products; senior GPS models covered in fall-detection |
