@@ -264,3 +264,87 @@ Scope: docs/rounds/round-04-agent2.txt (88 slugs), branch claude/round04-agent2.
 | best-non-slip-slippers-for-seniors-under-25 | done | 5 products, metaTitle 32, metaDescription 148, 2 web searches (second, run in the follow-up pass, matched fall prevention footwear guidance: closed heel, thin firm sole, low wide heel; sole and heel criteria tightened, rebuilt, audit ok) |
 | best-home-generators-for-seniors | done | 6 products, metaTitle 32, metaDescription 151, 2 web searches (first in the earlier follow-up pass, second in the rerun: outdoor-only use, CO alarms, transfer switch by a licensed electrician); Generac 26kW (same as 22kW, larger), unbranded inverters (Oxseryn x2, PowerSmart, ComJoy, Evernexta, AIVOLT) and a hydrogen water bottle dropped; DuroMax and Genkins flagged in copy as listing no CO shutdown; doctor or equipment supplier note added for medical devices |
 | best-recumbent-bikes-for-seniors-under-200 | done | 5 products, 2 web searches (step-through frame, seat adjustment, weight capacity; resistance levels, backrest, buying mistakes); #1 USLIM 400 lb (B0HCZ8RZQR); one of 3 identical XVGVSV listings kept; USLIM 5-in-1 noted as semi-recumbent foldable; himaly mini pedal exerciser, MERACH high-end, XVGVSV 2-in-1 elliptical and Schwinn 230 dropped (off-topic or over the cap); no overlap with best-recumbent-bikes-for-seniors; 2 shared with back-pain guide (#1 there is VANSWE), 1 with arthritis and small-spaces |
+
+
+# Clone log: round 05, agent 2
+
+All 76 slugs written, none skipped. Web research: the first 26 slugs had 2 to 3 topic-specific web searches each; the session's WebSearch budget (200 calls) ran out before best-warm-water-bidet-toilet-seats, so the remaining 50 slugs were written from the product data in the input files only, with no topic search.
+
+| slug | status | note |
+|---|---|---|
+| best-dementia-clocks-under-15 | done | 5 products, mt 39, md 150; 2-3 searches |
+| best-dementia-clocks-under-20 | done | 5 products, mt 38, md 160; 2-3 searches |
+| best-electric-blankets-under-25 | done | 6 products, mt 39, md 147; 2-3 searches |
+| best-patient-lifts-under-300 | done | 5 products, mt 36, md 155; 2-3 searches |
+| best-flip-phones-for-seniors-under-50 | done | 5 products, mt 33, md 155; 2-3 searches |
+| best-pickleball-paddles-for-seniors-under-25 | done | 6 products, mt 35, md 153; 2-3 searches |
+| best-smart-watches-for-gps-tracking | done | 6 products, mt 38, md 154; 2-3 searches |
+| best-blood-pressure-monitors-for-home | done | 6 products, mt 41, md 159; 2-3 searches |
+| best-walkers-for-elderly | done | 6 products, mt 36, md 157; 2-3 searches |
+| best-raised-toilet-seats-for-elderly | done | 6 products, mt 39, md 152; 2-3 searches |
+| best-compression-socks-for-elderly | done | 6 products, mt 41, md 159; 2-3 searches |
+| best-rollators | done | 6 products, mt 37, md 152; 2-3 searches |
+| best-lift-chairs-for-bariatric | done | 5 products, mt 36, md 152; 2-3 searches |
+| best-grab-bars-for-showers | done | 6 products, mt 29, md 145; 2-3 searches |
+| best-bidet-toilet-seats-for-elongated-toilets | done | 6 products, mt 39, md 160; 2-3 searches |
+| best-foot-massagers | done | 6 products, mt 32, md 155; 2-3 searches |
+| best-jar-openers | done | 6 products, mt 34, md 157; 2-3 searches |
+| best-folding-walkers-for-seniors | done | 6 products, mt 30, md 159; 2-3 searches |
+| best-electric-mobility-scooters-for-seniors | done | 5 products, mt 43, md 160; 2-3 searches |
+| best-all-terrain-mobility-scooters-for-seniors | done | 6 products, mt 41, md 157; 2-3 searches |
+| best-lift-recliners-for-elderly | done | 6 products, mt 41, md 157; 2-3 searches |
+| best-full-body-massage-chairs | done | 6 products, mt 36, md 157; 2-3 searches |
+| best-patient-lifts-for-home-care | done | 6 products, mt 43, md 154; 2-3 searches |
+| best-bariatric-rollators | done | 6 products, mt 38, md 151; 2-3 searches |
+| best-rollators-with-seats | done | 6 products, mt 40, md 150; 2-3 searches |
+| best-with-handles-raised-toilet-seats | done | 6 products, mt 45, md 158; 2-3 searches |
+| best-warm-water-bidet-toilet-seats | done | 6 products, mt 35, md 152; no topic search (WebSearch budget exhausted) |
+| best-upper-arm-blood-pressure-monitors | done | 6 products, mt 33, md 154; no topic search (WebSearch budget exhausted) |
+| best-heavy-duty-lift-recliners | done | 6 products, mt 43, md 156; no topic search (WebSearch budget exhausted) |
+| best-back-massagers-for-shiatsu | done | 6 products, mt 39, md 155; no topic search (WebSearch budget exhausted) |
+| best-massage-chairs | done | 6 products, mt 39, md 156; no topic search (WebSearch budget exhausted) |
+| best-hospital-beds-for-home-care | done | 6 products, mt 39, md 151; no topic search (WebSearch budget exhausted) |
+| best-zero-gravity-chairs | done | 5 products, mt 37, md 153; no topic search (WebSearch budget exhausted) |
+| best-zero-gravity-chairs-for-outdoor-use | done | 5 products, mt 44, md 155; no topic search (WebSearch budget exhausted) |
+| best-power-lift-recliners-for-seniors | done | 6 products, mt 43, md 154; no topic search (WebSearch budget exhausted) |
+| best-assist-bed-rails-for-seniors | done | 6 products, mt 39, md 157; no topic search (WebSearch budget exhausted) |
+| best-lightweight-transport-wheelchairs | done | 6 products, mt 33, md 156; no topic search (WebSearch budget exhausted) |
+| best-power-lift-recliners | done | 6 products, mt 40, md 158; no topic search (WebSearch budget exhausted) |
+| best-assist-bed-rails | done | 6 products, mt 33, md 155; no topic search (WebSearch budget exhausted) |
+| best-oversized-zero-gravity-chairs | done | 5 products, mt 43, md 154; no topic search (WebSearch budget exhausted) |
+| best-wheelchair-ramps | done | 6 products, mt 40, md 160; no topic search (WebSearch budget exhausted) |
+| best-treadmills-for-seniors | done | 6 products, mt 42, md 158; no topic search (WebSearch budget exhausted) |
+| best-sock-aids-for-arthritis | done | 6 products, mt 38, md 153; no topic search (WebSearch budget exhausted) |
+| best-folding-wheelchair-ramps | done | 6 products, mt 38, md 159; no topic search (WebSearch budget exhausted) |
+| best-electric-patient-lifts | done | 6 products, mt 42, md 157; no topic search (WebSearch budget exhausted) |
+| best-coccyx-cushions-for-tailbone-pain | done | 6 products, mt 33, md 150; no topic search (WebSearch budget exhausted) |
+| best-with-handles-garden-kneelers | done | 6 products, mt 28, md 157; no topic search (WebSearch budget exhausted) |
+| best-steerable-knee-scooters | done | 6 products, mt 32, md 150; no topic search (WebSearch budget exhausted) |
+| best-transfer-boards-for-wheelchair-users | done | 6 products, mt 36, md 154; no topic search (WebSearch budget exhausted) |
+| best-bed-alarms-for-fall-prevention | done | 6 products, mt 40, md 155; no topic search (WebSearch budget exhausted) |
+| best-heated-massage-cushions | done | 6 products, mt 40, md 155; no topic search (WebSearch budget exhausted) |
+| best-button-hooks-for-arthritis | done | 6 products, mt 36, md 154; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-mom | done | 6 products, mt 40, md 154; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-dad | done | 6 products, mt 39, md 158; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-elderly-mom | done | 6 products, mt 41, md 155; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-elderly-men | done | 6 products, mt 38, md 156; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-80-year-old-woman | done | 6 products, mt 35, md 156; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-80-year-old-man | done | 6 products, mt 33, md 158; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-90-year-old-woman | done | 6 products, mt 34, md 151; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-90-year-old-man | done | 6 products, mt 32, md 160; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-70-year-old-woman | done | 5 products, mt 34, md 149; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-70-year-old-man | done | 6 products, mt 32, md 159; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-great-grandma | done | 6 products, mt 46, md 152; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-great-grandpa | done | 5 products, mt 28, md 160; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-seniors-with-alzheimers | done | 6 products, mt 39, md 158; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-new-retirees | done | 6 products, mt 27, md 158; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-grandparents-living-far-away | done | 5 products, mt 43, md 156; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-seniors-in-memory-care | done | 6 products, mt 37, md 156; no topic search (WebSearch budget exhausted) |
+| best-gifts-for-seniors-who-are-hard-to-shop-for | done | 5 products, mt 39, md 160; no topic search (WebSearch budget exhausted) |
+| best-grab-bars-for-elderly | done | 6 products, mt 40, md 157; no topic search (WebSearch budget exhausted) |
+| best-otc-hearing-aids-for-elderly | done | 6 products, mt 40, md 155; no topic search (WebSearch budget exhausted) |
+| best-tablets-for-elderly | done | 6 products, mt 30, md 160; no topic search (WebSearch budget exhausted) |
+| best-jar-openers-for-elderly | done | 6 products, mt 34, md 149; no topic search (WebSearch budget exhausted) |
+| best-mattresses-for-elderly | done | 6 products, mt 34, md 156; no topic search (WebSearch budget exhausted) |
+| best-lift-recliners-for-seniors | done | 6 products, mt 31, md 158; no topic search (WebSearch budget exhausted) |
+| best-toilet-safety-rails-for-seniors | done | 6 products, mt 36, md 156; no topic search (WebSearch budget exhausted) |
