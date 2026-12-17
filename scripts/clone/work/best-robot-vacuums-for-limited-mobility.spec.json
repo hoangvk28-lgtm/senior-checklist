@@ -1,0 +1,181 @@
+{
+  "guideSlug": "best-robot-vacuums-for-limited-mobility",
+  "categorySlug": "comfort-daily-living",
+  "mainKeyword": "robot vacuums for limited mobility",
+  "guideTitle": "Best Robot Vacuums for Limited Mobility: Full-Automation Docks and Hands-Free Control (2026)",
+  "metaTitle": "Robot Vacuums for Limited Mobility (2026)",
+  "metaDescription": "Robot vacuums for limited mobility, compared by self-emptying and mop-washing docks, voice and remote control, obstacle avoidance and how little you touch.",
+  "lastUpdated": "2026-12-17",
+  "readTime": "11 min",
+  "heroImage": "https://m.media-amazon.com/images/I/31PFXfMl-uL._SL500_.jpg",
+  "expertTake": "For someone who uses a walker or wheelchair, or simply cannot bend and carry, the roborock Qrevo S Pro is the robot we would choose: its dock empties the dust bag, washes the mops in hot water and dries them, so the only regular jobs are swapping a sealed bag and the water tanks. The ILIFE A30s Plus is the vacuum-only pick with a remote, voice control and a station that empties after every run. The Shark AV2501AE is the bagless self-empty choice, and the Tikom G8000 Max is the budget option with four ways to start it.",
+  "introParagraphs": [
+    "When bending, kneeling or carrying a vacuum is hard, the best robot is the one you almost never have to touch. The dock matters more than the robot: a station that empties the bin, and ideally washes and dries the mop, turns weeks of small chores into an occasional bag swap. Control matters too, because a remote or voice command is easier than kneeling to press a button on the floor.",
+    "This guide ranks robot vacuums for limited mobility by how much they do on their own: self-emptying and mop-washing docks, voice and remote control, obstacle avoidance and how easy the remaining upkeep is from a standing or seated position. The top picks are above and the full reviews are below."
+  ],
+  "products": [
+    {
+      "id": "B0GGRSMXKN", "rank": 1, "badge": "Best Overall",
+      "name": "roborock Qrevo S Pro Robot Vacuum and Mop with Self-Washing Dock",
+      "amazonUrl": "https://www.amazon.com/dp/B0GGRSMXKN?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31PFXfMl-uL._SL500_.jpg", "price": "",
+      "specs": ["Self-empty, 7 to 9 weeks", "Washes mops at 167F", "Warm-air mop drying", "Obstacle avoidance"],
+      "specList": [
+        {"label": "Dock", "value": "Sealed 2.7 L bag, about 7 to 9 weeks"},
+        {"label": "Mop care", "value": "167F wash, 113F warm-air dry"},
+        {"label": "Mop lift", "value": "10 mm on carpet"},
+        {"label": "Navigation", "value": "Smart obstacle avoidance, 3.8 in tall"},
+        {"label": "Brushes", "value": "Zero-tangle side brush, rubber main brush"},
+        {"label": "Wi-Fi", "value": "2.4 GHz only"}
+      ],
+      "description": "The Qrevo S Pro removes nearly every hands-on task. Its dock empties dust into a sealed bag that lasts about seven to nine weeks, washes the spinning mops in hot water after each use and dries them with warm air, so there are no wet pads to pick up off the floor. The mops lift on carpet, and obstacle detection steers it around shoes and furniture legs.\n\nThe dock still has clean and dirty water tanks that someone must fill and empty, and they are heavier than a dust bag. Carrying them to a sink is the one chore to plan for, so check whether you or a helper can manage that. It needs 2.4 GHz Wi-Fi and an app for setup.\n\nThe all-rubber main brush and zero-tangle side brush cut down on hair cutting, the job most owners dread. Schedules and room settings run from the app, so once set up it runs without you.",
+      "bestFor": "Anyone who wants vacuuming and mopping with almost no handling.",
+      "pros": ["Dock empties, washes and dries the mops", "Sealed bag lasts weeks", "Mops lift on carpet", "Anti-tangle brushes reduce cleaning"],
+      "cons": ["Water tanks need filling and emptying", "App needed for setup"]
+    },
+    {
+      "id": "B0HB2C6THZ", "rank": 2, "badge": "Best Remote and Voice Control",
+      "name": "ILIFE A30s Plus Self-Emptying Robot Vacuum, LiDAR, Remote Included",
+      "amazonUrl": "https://www.amazon.com/dp/B0HB2C6THZ?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41lBNrSdStL._SL500_.jpg", "price": "",
+      "specs": ["App, voice and remote", "Empties after every run", "5 bags included", "LiDAR mapping"],
+      "specList": [
+        {"label": "Dock", "value": "2.2 L station, 5 bags, up to 250 days total"},
+        {"label": "Control", "value": "App, Alexa, Google Assistant, remote"},
+        {"label": "Navigation", "value": "LiDAR, no-go zones"},
+        {"label": "Runtime", "value": "Up to 150 min, auto recharge and resume"},
+        {"label": "Brushes", "value": "Dual anti-tangle"},
+        {"label": "Mopping", "value": "None, vacuum only"}
+      ],
+      "description": "The A30s Plus gives you three ways to start a clean without bending: a voice assistant, the app or the included remote. That matters for anyone who finds a phone fiddly but still wants a schedule set up once by a family member. The station empties the robot after every run, and the box includes five bags, which ILIFE rates at up to 250 days of use in total.\n\nIt does not mop. If hard floors need regular wet cleaning, the Qrevo S Pro or eufy E25 suit better. The app needs 2.4 GHz Wi-Fi.\n\nLiDAR mapping lets you set no-go zones around a walker parking spot or a pet bowl, and it recharges and resumes on its own. Dual anti-tangle brushes cut the hair-cutting chore.",
+      "bestFor": "People who prefer a remote or voice over a phone app.",
+      "pros": ["Remote, voice and app control", "Empties after every run", "Five bags in the box", "LiDAR with no-go zones"],
+      "cons": ["No mopping", "App requires 2.4 GHz Wi-Fi"]
+    },
+    {
+      "id": "B08QZVSC8D", "rank": 3, "badge": "Best Bagless Self-Empty",
+      "name": "Shark AV2501AE AI Robot Vacuum with XL HEPA Self-Empty Base",
+      "amazonUrl": "https://www.amazon.com/dp/B08QZVSC8D?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41P8UvZaqAL._SL500_.jpg", "price": "",
+      "specs": ["Bagless base, 60 days", "HEPA filtration", "LiDAR mapping", "Alexa and Google"],
+      "specList": [
+        {"label": "Dock", "value": "Bagless, up to 60 days"},
+        {"label": "Filtration", "value": "True HEPA"},
+        {"label": "Navigation", "value": "360 degree LiDAR, Matrix Clean grid"},
+        {"label": "Brushroll", "value": "Self-cleaning"},
+        {"label": "Runtime", "value": "Up to 120 min, recharge and resume"},
+        {"label": "Control", "value": "App, Alexa, Google Assistant"}
+      ],
+      "description": "Shark's base is bagless, so there are no bags to buy or swap. Instead you empty the base's bin into the trash about every 60 days by Shark's rating. For some people that is easier than fitting a new bag; for others, carrying and tipping a bin is the harder job, so think about which suits your hands and balance.\n\nIt vacuums only. Emptying a bagless bin releases a little dust, which a sealed bag avoids, so a bagged dock may suit allergy sufferers better despite the HEPA filter.\n\nThe self-cleaning brushroll resists hair wrap, and Matrix Clean navigation makes multiple passes in a grid. Voice control through Alexa or Google starts it without bending.",
+      "bestFor": "People who would rather tip a bin than buy and fit bags.",
+      "pros": ["No bags to buy", "Self-cleaning brushroll", "HEPA filtration", "Voice control"],
+      "cons": ["Bin must be carried and emptied", "No mopping"]
+    },
+    {
+      "id": "B0FK2HPNCB", "rank": 4, "badge": "Best Premium Mopping",
+      "name": "eufy E25 Robot Vacuum and Mop with HydroJet Roller and All-in-One Station",
+      "amazonUrl": "https://www.amazon.com/dp/B0FK2HPNCB?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Q-HkfBBgL._SL500_.jpg", "price": "",
+      "specs": ["Roller mop rinsed while cleaning", "Self-wash and hot-air dry", "3 L bag, about 75 days", "Voice control"],
+      "specList": [
+        {"label": "Mop", "value": "HydroJet roller rinsed with clean water as it mops"},
+        {"label": "Station", "value": "Self-empties, washes mop, 50C dry, refills robot"},
+        {"label": "Bag", "value": "3 L, about 75 days"},
+        {"label": "Carpet", "value": "10.8 mm mop lift"},
+        {"label": "Thresholds", "value": "Climbs 21 mm"},
+        {"label": "Control", "value": "App, Alexa, Google, Siri"}
+      ],
+      "description": "The E25 keeps its roller mop fresh by rinsing it with clean water as it works, and the station empties dust, washes the mop, dries it with hot air and refills the robot's water. It works with Alexa, Google Assistant and Siri, and setup needs no drilling.\n\nIt is the most expensive pick here, and the station, like the Qrevo S Pro's, has water tanks that someone needs to fill and empty. For carpet-heavy homes the mop adds little.\n\nAn extendable side brush reaches along baseboards and furniture legs, and AI obstacle avoidance helps it steer around clutter. It saves up to five floor plans.",
+      "bestFor": "Hard floor homes that want the cleanest mopping with no handling.",
+      "pros": ["Roller mop rinsed as it cleans", "Station washes, dries and refills", "Works with three voice assistants", "Extendable edge brush"],
+      "cons": ["Most expensive pick", "Water tanks to manage"]
+    },
+    {
+      "id": "B0DWX69JVG", "rank": 5, "badge": "Best Mid-Range Self-Empty",
+      "name": "roborock Q7 M5+ Robot Vacuum and Mop, Self-Empty Dock",
+      "amazonUrl": "https://www.amazon.com/dp/B0DWX69JVG?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/418QVNeplbL._SL500_.jpg", "price": "",
+      "specs": ["Sealed bag, 7 to 9 weeks", "LiDAR mapping", "Anti-tangle brushes", "Vacuum and mop"],
+      "specList": [
+        {"label": "Dock", "value": "Sealed 2.7 L bag, about 7 to 9 weeks"},
+        {"label": "Navigation", "value": "PreciSense LiDAR"},
+        {"label": "Brushes", "value": "JawScrapers main brush, anti-tangle side brush"},
+        {"label": "Mopping", "value": "3 water flow settings"},
+        {"label": "Control", "value": "App, 2.4 GHz Wi-Fi"}
+      ],
+      "description": "The Q7 M5+ gives you the same sealed-bag self-emptying as the Qrevo S Pro at a lower cost, with LiDAR mapping and anti-tangle brushes. A sealed bag keeps dust contained when you swap it.\n\nThe mop is a simple pad that you must remove and rinse by hand, which means bending. If that is hard, treat it as a vacuum and leave the mop off. Control is app only, with no remote listed.\n\nSchedules, spot cleans and no-go zones run from the app, so a family member can set it up once.",
+      "bestFor": "Budgets that want a sealed-bag dock and LiDAR.",
+      "pros": ["Sealed bag lasts weeks", "LiDAR mapping", "Anti-tangle brushes", "Lower cost than full docks"],
+      "cons": ["Mop pad must be removed by hand", "App only"]
+    },
+    {
+      "id": "B0DV53XDDJ", "rank": 6, "badge": "Best Budget",
+      "name": "Tikom G8000 Max Robot Vacuum and Mop, App, Remote and Voice",
+      "amazonUrl": "https://www.amazon.com/dp/B0DV53XDDJ?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41q-PYvv+sL._SL500_.jpg", "price": "",
+      "specs": ["App, remote, voice, button", "Up to 150 min", "2.99 in slim", "Vacuum and mop"],
+      "specList": [
+        {"label": "Control", "value": "App, remote, voice and button"},
+        {"label": "Bin", "value": "450 mL dust, 300 mL water"},
+        {"label": "Runtime", "value": "Up to 150 min quiet mode"},
+        {"label": "Height", "value": "2.99 in"},
+        {"label": "Modes", "value": "Spot, edge, zig-zag, manual"},
+        {"label": "Dock", "value": "Charging only"}
+      ],
+      "description": "The G8000 Max is the lowest cost route to hands-free starting: it takes app, remote, voice or button commands. The slim body reaches under beds, and it returns to charge when low.\n\nThere is no self-emptying dock, so someone must remove and empty the bin, and rinse the mop, after runs. For a person who cannot bend at all, that makes it better as a helper-maintained robot than a fully independent one. It also does not use LiDAR mapping.\n\nA remote with manual mode lets you steer it to a spill from a chair.",
+      "bestFor": "Tight budgets where a helper can empty the bin.",
+      "pros": ["Four ways to control it", "Remote steering from a chair", "Long runtime", "Low cost"],
+      "cons": ["No self-emptying dock", "No mapping"]
+    }
+  ],
+  "buyingCriteria": [
+    {"criterion": "What the dock does", "explanation": "Self-empty only (ILIFE A30s Plus, Shark, roborock Q7 M5+) or self-empty plus mop wash and dry (Qrevo S Pro, eufy E25)."},
+    {"criterion": "Bag or bagless", "explanation": "A sealed bag is lifted out and binned. A bagless base like the Shark needs a bin tipped out."},
+    {"criterion": "Control from a chair", "explanation": "Remote and voice control help most. The ILIFE A30s Plus and Tikom include remotes."},
+    {"criterion": "Water tank handling", "explanation": "Mop-washing docks need tanks filled and emptied; plan who carries them."},
+    {"criterion": "Obstacle avoidance", "explanation": "Avoiding cords and shoes means fewer rescues from the floor."},
+    {"criterion": "Mapping and zones", "explanation": "No-go zones keep the robot away from walker parking spots and cords."}
+  ],
+  "specDecoder": [
+    {"spec": "Self-empty days", "meaning": "How long the dock bag or bin lasts.", "watchFor": "Varies with pets and floor area."},
+    {"spec": "Mop wash temperature", "meaning": "Hot water used to rinse mops in the dock.", "watchFor": "Tanks still need handling."},
+    {"spec": "Mop lift", "meaning": "How far the mop rises on carpet.", "watchFor": "10 mm or more avoids wet rugs."},
+    {"spec": "2.4 GHz Wi-Fi", "meaning": "Network band required.", "watchFor": "Set up by a helper if needed."},
+    {"spec": "Threshold climb", "meaning": "Door sill height it crosses.", "watchFor": "Avoids getting stuck between rooms."}
+  ],
+  "howWeEvaluated": [
+    {"title": "Hands-off time", "description": "We ranked docks by how many chores they remove."},
+    {"title": "Seated control", "description": "Our team weighed remote and voice options."},
+    {"title": "Remaining chores", "description": "We noted tanks, bags, bins and pads still needing hands."},
+    {"title": "Navigation", "description": "We favored mapping and obstacle avoidance."},
+    {"title": "Brush care", "description": "We credited anti-tangle brushes."}
+  ],
+  "howToChoose": [
+    {"subheading": "By Need", "table": {"headers": ["Need", "Pick", "Why"], "rows": [["Fewest chores", "Qrevo S Pro", "Washes and dries mops"], ["Remote and voice", "ILIFE A30s Plus", "Remote included"], ["No bags", "Shark AV2501AE", "Bagless base"], ["Best mopping", "eufy E25", "Roller mop"], ["Budget", "Tikom G8000 Max", "Four controls"]]}},
+    {"subheading": "Mop-Washing Dock vs Self-Empty Only", "cards": [{"label": "Mop-washing dock", "text": "No pads to handle, but tanks to fill and empty."}, {"label": "Self-empty only", "text": "Just a bag swap, but no wet cleaning or pads to rinse by hand."}], "note": "If carrying water is hard, a vacuum-only self-empty robot may be easier."},
+    {"subheading": "By Control", "table": {"headers": ["Control", "Picks"], "rows": [["Remote", "ILIFE A30s Plus, Tikom"], ["Voice", "ILIFE, Shark, eufy E25, Tikom"], ["App only", "roborock Q7 M5+"]]}},
+    {"subheading": "Bag vs Bagless", "cards": [{"label": "Sealed bag", "text": "Lift out and bin. Less dust."}, {"label": "Bagless", "text": "No bags to buy, but tip a bin."}]},
+    {"subheading": "Getting a Helper's Setup", "cards": [{"label": "Do once", "text": "App setup, map, schedule, no-go zones."}, {"label": "Then", "text": "Voice or remote for daily starts."}]},
+    {"subheading": "Talk to Your Therapist", "cards": [{"label": "Note", "text": "An occupational therapist can advise on safe home routines and reaching tasks."}]}
+  ],
+  "maintenance": [
+    {"task": "Swap the dock bag", "interval": "When the app alerts", "why": "A full bag stops emptying."},
+    {"task": "Refill and empty water tanks", "interval": "Every few runs", "why": "Keeps mop washing working."},
+    {"task": "Check brushes", "interval": "Monthly", "why": "Even anti-tangle brushes collect some hair."},
+    {"task": "Clear floor clutter", "interval": "Before runs", "why": "Cords and socks cause stalls."},
+    {"task": "Wipe sensors", "interval": "Monthly", "why": "Dirty sensors cause bumping."}
+  ],
+  "faq": [
+    {"q": "Is a robot vacuum worth it with limited mobility?", "a": "Yes for daily upkeep; a helper can handle occasional deep cleans."},
+    {"q": "What chores remain with a full dock?", "a": "Bag swaps, water tanks and occasional brush checks."},
+    {"q": "Can I control it without a phone?", "a": "Yes with a remote or voice assistant, after setup."},
+    {"q": "Will it get stuck on cords?", "a": "Sometimes; obstacle avoidance helps but tidy cords first."},
+    {"q": "Will it bump into a walker or wheelchair?", "a": "It may touch furniture legs; set no-go zones where needed."},
+    {"q": "Is this medical advice?", "a": "No. Talk to your doctor or therapist about safe household tasks."}
+  ],
+  "relatedGuides": [
+    {"title": "Best Robot Vacuums for Arthritis (2026)", "href": "/guide/best-robot-vacuums-for-arthritis"},
+    {"title": "Best Robot Vacuums (2026)", "href": "/guide/best-robot-vacuums"},
+    {"title": "Best Robot Vacuums for Seniors (2026)", "href": "/guide/best-robot-vacuums-for-seniors"}
+  ]
+}
