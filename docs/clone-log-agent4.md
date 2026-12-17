@@ -232,3 +232,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-stand-mixers-for-seniors | done, 6 products | distinct from best-lightweight-stand-mixers (full-size and handling angle); no overlap with that guide; Kitchen in the box color variant and cookbook dropped |
 | best-sock-aids | done, 6 products | type-based angle; no overlap with best-sock-aids-for-seniors; DMI, Sammons Preston 30 in, JFMkaer from sibling inputs; CAidRE B0BX2K78CJ duplicate listing dropped |
 | best-sock-aids-for-after-hip-replacement | done, 5 products | kits plus one standalone aid; Phantawell 6PC dropped as near-identical to Nourislif |
+| best-sock-aids-for-after-knee-surgery | done, 5 products | Easy Sock Ox also in best-sock-aids-for-seniors (reused for remover angle); AHIER from back-pain input |
