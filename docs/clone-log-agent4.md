@@ -212,3 +212,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-white-noise-machines-for-elderly | skip | duplicate of best-white-noise-machines-for-seniors |
 | best-white-noise-machines-for-seniors-under-25 | done, 6 products | Color Noise night light model, SoundMe plug-in and BrownNoise similar to picks; YONSEN timer tops out at 60 minutes |
 | best-gait-belts-for-seniors | done, 6 products | general gait belt guide, distinct from best-with-handles-gait-belts; KkaFFe plastic buckles, Winteriew, DAOLONG and Enapiroml similar basic belts; MIHEQIKQI 10 pack is for facilities |
+| best-resistance-bands-for-seniors | done, 6 products | book listing dropped; Relaxgiant similar to Gemscream; lianjindun, Ogurey, Renoj and zhiamz similar generic sets; COFOF and RitFit similar to WHATAFIT |
