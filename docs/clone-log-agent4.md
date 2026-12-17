@@ -259,3 +259,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-eye-masks-for-seniors | done, 6 products | 2 searches; input categorySlug was health-monitoring, used comfort-daily-living to match best-weighted-eye-masks; YFONG skipped (in existing weighted guide) |
 | best-knee-scooters-for-after-foot-surgery | done, 6 products | 2 searches; Vive and BlessReach 350 lb reused from existing best-knee-scooters; Aojin borrowed from broken-ankles input |
 | best-knee-scooters-for-broken-ankles | skipped | duplicate of best-knee-scooters-for-after-foot-surgery (same non-weight-bearing use and same product pool; remaining inputs are duplicate BlessReach listings) (0 searches) |
+| best-smart-watches | done, 6 products | 2 searches; no overlap with existing best-smart-watches-for-seniors |
