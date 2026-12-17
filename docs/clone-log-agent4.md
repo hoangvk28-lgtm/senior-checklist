@@ -19,3 +19,11 @@
 | best-automatic-pill-dispensers-for-locking | 6 | 35 | 150 | done |
 | best-senior-cell-phones-for-elderly | 6 | 38 | 154 | done |
 | best-senior-cell-phones-for-simple-use | 6 | 34 | 160 | done |
+| best-dementia-clocks-for-elderly | 6 | 38 | 152 | done |
+| best-dementia-clocks-for-dementia | 6 | 40 | 160 | done |
+| best-dementia-clocks-for-alzheimers | 5 | 34 | 157 | done |
+| best-electric-blankets-for-elderly | 6 | 44 | 154 | done |
+| best-electric-blankets | 6 | 41 | 153 | done |
+| best-air-purifiers-for-elderly | 6 | 40 | 157 | done |
+| best-air-purifiers | 6 | 38 | 158 | done |
+| best-air-purifiers-for-small-rooms | 6 | 36 | 154 | done |
