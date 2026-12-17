@@ -388,3 +388,56 @@ Second rerun for those 3: air purifiers under 100 skipped (reason in its row); e
 | best-back-braces-for-seniors-under-50 | done | final run: 5 products: MUELLER B00267SFKC, BraceUP, cybryeh, NeoHealth, FVVWVV; MUELLER B0BJ72VXWC dropped as a near-duplicate of B00267SFKC (same 4 steel springs, removable pad, 28 to 50 in Regular sizing); Sparthos, MUELLER B001OAXE0S, FREETOO left out (in best-back-braces-for-lower-back-pain); copper fiber claim not used as a benefit | 2 |
 | best-air-purifiers-for-seniors-under-100 | skip | second rerun: fewer than 4 on-topic purifiers with clear specs that are not already in a guide. The only in-cap units with stated CADR or coverage backing (Levoit Core 300 B07VVK39F7, Levoit Core Mini B09GTRVJQM, DREO 539 B0H691WC3S) are already in best-air-purifiers-for-seniors, so the intent overlaps that guide; the rest of the in-cap pool (Honeyuan, VOOPNU, FULMINARE, MOOKA, AROEVE, FreAire) lists no CADR and claims 1076 to 1095 sq ft coverage at budget sizes, and these brands were left out of the seniors guide for the same reason; no searches run | 0 |
 | best-recumbent-bikes-for-elderly | skip | duplicate of best-recumbent-bikes-for-seniors | 0 |
+
+## Round 05, batch 2 (2026-12-17)
+
+The 32 slugs from the "Not written in this run" list above, all written in this batch. Every guide passes scripts/audit-guides.mjs. Products come only from the input data in scripts/clone/work (no Amazon search key). The batch had a budget of 64 web searches; all 64 were used. best-adaptive-utensils-under-15 was written with 0 searches because the budget was spent, under the no-skip rule.
+
+| slug | products | metaTitle | metaDescription | status |
+|---|---|---|---|---|
+| best-wheelchairs-with-cushions | 6: Vive, CvitalelPersd, JUNZELIUYI, Medorol, MUROCEA, Helishy | 37 | 150 | done |
+| best-grab-bars-under-25 | 6: GBS, Gotega, Tesuchan, joyrain, AmazerBath, Islafeliz | 31 | 141 | done |
+| best-grab-bars-under-35 | 6: GBS, Moen, GBS, Ravinte, Roytool, TianfuSpanda | 44 | 150 | done |
+| best-raised-toilet-seats-under-25 | 5: DMI, AquaSense, HealthSmart, M, Ablecare | 41 | 142 | done |
+| best-tablets-under-75 | 6: Amazon, ECOPAD, COTGOD, COOPERS, ZZB, ZZB | 29 | 154 | done |
+| best-compression-socks-under-15 | 6: FITFEL, STEPWELL, Truform, Saniripple, FuelMeFoot, Copper | 39 | 160 | done |
+| best-foot-massagers-under-25 | 5: Vive, BESKAR, TheraFlow, YONOOQ, MEGAWISE | 36 | 154 | done |
+| best-foot-massagers-under-35 | 5: CCHYF, cotsoco, AWIL, Homedics, Nekteck | 36 | 156 | done |
+| best-mattresses-for-seniors-under-200 | 6: Curelia, SUAYEA, NewMolly, AVAGA, Linenspa, EGOHOME | 45 | 160 | done |
+| best-pillows-under-15 | 6: Ylekto, Far, BeKoool, HI, Gosider, JOLLYVOGUE | 29 | 152 | done |
+| best-tablets-for-low-vision | 5: Amazon, Acer, Amazon, MEIZE, Samsung | 34 | 157 | done |
+| best-tablets-for-dementia | 6: Livindi, Livindi, MaxAngel, Jeazans, HOTWAV, Ulefone | 32 | 155 | done |
+| best-tablets-for-simple-use | 5: Amazon, GrandPad, Samsung, FEONAL, Android | 34 | 157 | done |
+| best-tablets-for-first-time-users | 6: Apple, ALLDOCUBE, Samsung, Cloudangle, Android, iPad | 40 | 144 | done |
+| best-mobility-scooters-under-300 | 5: IQIRAF, BIQISSI, Rylox, Goldseason, Easy | 40 | 133 | done |
+| best-mobility-scooters-under-500 | 6: mobigogo, Unificare, Tietie, SWIFTECO, WAYCARE, Hoverfly | 40 | 140 | done |
+| best-fathers-day-gifts-for-grandma | 6: 5Aup, 5Aup, BFJLIFE, Milcier, ENGZHI, EUDHYAC | 37 | 160 | done |
+| best-shower-benches-for-seniors-under-50 | 6: Hiqufet, Medline, Vaunn, Delog, HOMLAND, ONSGLM | 43 | 156 | done |
+| best-wheelchairs-for-seniors-under-200 | 5: Medline, Drive, Medline, HNLBFG, Fasjloctavty | 41 | 156 | done |
+| best-pulse-oximeters-for-low-vision | 6: easy@Home, IKANGTAIBAO, HOLFENRY, LOOKEE, Wellue, Vital | 37 | 154 | done |
+| best-hospital-beds-for-small-rooms | 6: Real, RESTISLAND, ESHINE, Holdwell, FLEXISPOT, Surblue | 36 | 158 | done |
+| best-wheelchairs-under-100 | 5: toxaaiwr, BENBOR, Grebest, DMI, Helishy | 29 | 158 | done |
+| best-wheelchairs-under-150 | 6: Drive, Drive, Drive, Garvee, APexTtawsed, VORTEXTOVE | 29 | 149 | done |
+| best-transport-wheelchairs-under-100 | 5: Grebest, Invacare, Medline, Drive, Drive | 39 | 159 | done |
+| best-robot-vacuums-for-seniors-under-100 | 5: ILIFE, ILIFE, Yigars, MAMNV, Generic | 43 | 156 | done |
+| best-bedside-commodes-under-50 | 5: Drive, Medline, Medline, Estink, Seaside | 33 | 155 | done |
+| best-bedside-commodes-under-75 | 6: Japard, HOMLAND, Carex, Soaids, Loyoda, Pvzoqisur | 33 | 152 | done |
+| best-large-button-phones-under-25 | 5: AT&T, AT&T, Future, Awishwell, Blue | 36 | 152 | done |
+| best-magnifying-glasses-under-15 | 5: YUGYUJ, Feosky, Desirez2Door, AKKYCVS, PHICANT | 35 | 140 | done |
+| best-tens-units-under-25 | 5: KingPavonini, CESLIFF, TENKER, AUVON, AUVON | 27 | 152 | done |
+| best-neck-massagers-under-25 | 5: VOYOR, AMZPONY, qiloos, Hongxlaobiao, cotsoco | 31 | 160 | done |
+| best-adaptive-utensils-under-15 | 5: urbanhouse, Nourislif, HVRQYY, Sammons, Vive | 34 | 160 | done |
+
+### Notes, batch 2
+
+- best-raised-toilet-seats-under-25: no rigid toilet riser under the cap in any input; lineup uses the closest in-cap seats and aids, stated honestly. Needs user attention.
+- best-pillows-under-15: no full size bed pillow under the cap; support, wedge and travel pillows used instead, stated honestly. Needs user attention.
+- best-fathers-day-gifts-for-grandma: keyword is contradictory (Father's Day, grandma); written with an inclusive "gifts for grandma around Father's Day" angle. Needs user attention (consider dropping or renaming the topic).
+- best-wheelchairs-under-100: no self propelled wheelchair under the cap in the data; lineup is transport chairs, a rolling commode chair and a cushion, stated honestly. Needs user attention.
+- best-pulse-oximeters-for-low-vision: no talking oximeter in the data; guide says so and covers large display, beep and vibration alternatives plus a log book. Needs user attention.
+- best-wheelchairs-with-cushions, best-tablets-for-low-vision, best-tablets-for-dementia, best-transport-wheelchairs-under-100, best-wheelchairs-under-100, best-wheelchairs-under-150, best-wheelchairs-for-seniors-under-200: built mostly from other slugs' input files because their own input was thin or off topic.
+- Slightly over the cap in the listing data, flagged in each guide's copy: Medline and both Drive chairs (transport-wheelchairs-under-100), VORTEXTOVE (wheelchairs-under-150), Loyoda (bedside-commodes-under-75), Blue Donuts (large-button-phones-under-25).
+- best-robot-vacuums-for-seniors-under-100: the Generic listing is thin and ranked last.
+- best-bedside-commodes-under-50 and -under-75: commode data is thin; the two guides share no product, and accessories (mat, liners) fill the lineups.
+- best-neck-massagers-under-25: #1 is the manual VOYOR (no pulses); the two necklace units are pulse type and carry doctor and pacemaker cautions; AMZPONY appears once more (non #1, also in the under-50 guide).
+- best-adaptive-utensils-under-15: 0 web searches (budget used up); #1 urbanhouse side slit foam grips (unused elsewhere); Nourislif appears once more (non #1, also in the arthritis guide). Needs user attention only for the missing searches.

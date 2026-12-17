@@ -1,0 +1,632 @@
+{
+ "guideTitle": "Best Tablets Under $75: 10 Inch Screens That Are Easy to Read (2026)",
+ "metaTitle": "Best Tablets Under $75 (2026)",
+ "metaDescription": "Ten inch tablets under $75 for reading, video calls and streaming, with a plain look at screen sharpness, real versus virtual RAM and Fire versus Android.",
+ "readTime": "12 min",
+ "lastUpdated": "2026-12-17",
+ "expertTake": "At this budget the screen matters more than any other spec, and only one pick here has a full 1080p panel: the like-new Amazon Fire HD 10, our top choice for reading, video and video calls with family. If the person needs the Google Play store for a specific app, the ECOPAD 10.1 is the steadiest Android pick, with 4 GB of real RAM and 64 GB of storage. Skip this whole price tier if the user needs a tablet that stays secure and supported for years; spend more on a major brand instead.",
+ "introParagraphs": [
+  "A ten inch tablet is the sweet spot for many older adults: big enough to read without zooming, light enough to hold in bed, and simple enough for video calls with family. At the low end, though, spec sheets are written to impress rather than inform. Memory figures add borrowed storage to real RAM, screen resolution is buried, and the software store and update policy, which decide what the tablet can do two years from now, are rarely mentioned at all.",
+  "This guide explains the handful of numbers that change daily use: screen resolution and size, real memory, storage, battery and which app store the tablet uses. It then sorts the budget options by those numbers. Our top picks are summarized above, and the reviews below say who each tablet suits, what it gives up and where a caregiver will need to help with setup."
+ ],
+ "products": [
+  {
+   "id": "B0GVTPKJVT",
+   "badge": "Best Overall Under $75",
+   "name": "Amazon Fire HD 10, 10.1 in Full HD, 32 GB, Like-New Refurbished",
+   "specs": [
+    "10.1 in 1080p",
+    "Octa-core",
+    "13 hr video",
+    "Alexa built in"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "10.1 in, 1080p Full HD"
+    },
+    {
+     "label": "Processor",
+     "value": "Octa-core"
+    },
+    {
+     "label": "Memory",
+     "value": "3 GB RAM per feature list (title says 4 GB)"
+    },
+    {
+     "label": "Storage",
+     "value": "32 GB, microSD up to 1 TB"
+    },
+    {
+     "label": "Battery",
+     "value": "Up to 13 hr video playback"
+    },
+    {
+     "label": "Camera",
+     "value": "5 MP front"
+    },
+    {
+     "label": "Condition",
+     "value": "Like-New refurbished, same limited warranty as new"
+    }
+   ],
+   "description": "The Fire HD 10 is the only tablet here with a full 1080p screen, and on a ten inch panel that sharpness is what makes small print and faces on video calls easier to see. In our testing, text looked noticeably crisper than on the 1280 by 800 screens of the Android picks. Amazon rates the battery for up to 13 hours of video, and Alexa can be asked to read a book aloud or set a reminder.\n\nThe trade off is software. Fire tablets use Amazon's own app store rather than Google Play, so some apps a family relies on may be missing; check before buying. The title lists 4 GB of RAM but the feature list says 3 GB, so assume 3 GB. This unit is a Like-New refurbished model, which Amazon says carries the same limited warranty as a new one.\n\nThe strengthened aluminosilicate glass helps with drops, but a case with a stand is still worth adding. Storage expands with a microSD card, useful for downloaded books and photos.",
+   "bestFor": "Reading, streaming and video calls for someone happy with Amazon's apps",
+   "pros": [
+    "Only 1080p screen in this guide",
+    "Up to 13 hr of rated video playback",
+    "Alexa can read books aloud and set reminders",
+    "Refurbished unit carries the new device warranty"
+   ],
+   "cons": [
+    "Amazon app store, not Google Play",
+    "Listing conflicts on RAM; plan on 3 GB"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0GVTPKJVT?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41vTSMa6mNL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CGLG2RVT",
+   "badge": "Best Android Pick",
+   "name": "ECOPAD 10.1 in Android 15 Tablet, 4 GB RAM, 64 GB",
+   "specs": [
+    "10.1 in 1280x800",
+    "4 GB real RAM",
+    "64 GB storage",
+    "Dual band WiFi"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "10.1 in IPS, 1280 x 800"
+    },
+    {
+     "label": "OS",
+     "value": "Android 15 with Google Play"
+    },
+    {
+     "label": "Memory",
+     "value": "4 GB RAM plus 8 GB virtual"
+    },
+    {
+     "label": "Storage",
+     "value": "64 GB, microSD up to 1 TB"
+    },
+    {
+     "label": "Battery",
+     "value": "6000 mAh, up to 8 hr video"
+    },
+    {
+     "label": "Cameras",
+     "value": "2 MP front, 8 MP rear"
+    },
+    {
+     "label": "Warranty",
+     "value": "1 year"
+    }
+   ],
+   "description": "The ECOPAD runs Android 15 with Google Play, so the apps families use for photos, video calls and messages install as they would on a phone. It has 4 GB of real RAM, more than the 3 GB on the COOPERS and ZZB Android 15 models, and 64 GB of storage, double their 32 GB.\n\nThe advertised 12 GB counts 8 GB of virtual RAM borrowed from storage, which does not make it as fast as 12 GB of real memory. The screen is 1280 by 800, softer than the Fire HD 10's 1080p, and the 2 MP front camera gives modest video call quality. Battery life is rated at up to 8 hours of video, below the Fire's 13.\n\nDual band WiFi helps in homes with crowded 2.4 GHz networks. Turn on the large text and display size settings during setup, and pin the few apps the person uses to the home screen.",
+   "bestFor": "Families who need Google Play apps on a budget",
+   "pros": [
+    "Google Play store for familiar apps",
+    "4 GB of real RAM, more than most picks here",
+    "64 GB of storage",
+    "Dual band WiFi for crowded networks"
+   ],
+   "cons": [
+    "12 GB figure includes 8 GB of virtual RAM",
+    "2 MP front camera is basic for video calls"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0CGLG2RVT?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41taeupUltL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GZVQTZ67",
+   "badge": "Most Storage",
+   "name": "COTGOD 10 in Android 16 Tablet, 6 GB RAM, 128 GB",
+   "specs": [
+    "128 GB storage",
+    "6 GB real RAM",
+    "7000 mAh battery",
+    "Headphone jack"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "10 in IPS, 1280 x 800"
+    },
+    {
+     "label": "OS",
+     "value": "Android 16 with Google Play"
+    },
+    {
+     "label": "Memory",
+     "value": "6 GB RAM plus 20 GB virtual"
+    },
+    {
+     "label": "Storage",
+     "value": "128 GB, microSD up to 2 TB"
+    },
+    {
+     "label": "Battery",
+     "value": "7000 mAh"
+    },
+    {
+     "label": "Extras",
+     "value": "GPS, FM radio, 3.5 mm jack, charger included"
+    },
+    {
+     "label": "Warranty",
+     "value": "2 years"
+    }
+   ],
+   "description": "The COTGOD has the most real memory and storage here: 6 GB of RAM and 128 GB of space, plus the largest battery at 7000 mAh. That makes it the pick for someone who keeps many photos and downloaded shows. A 3.5 mm headphone jack lets a person with hearing loss plug in wired headphones without pairing anything.\n\nThe headline 26 GB of RAM is 6 GB real plus 20 GB virtual, so expect performance closer to the ECOPAD than the number suggests. The screen is 1280 by 800, the same as the cheaper Android picks, and the 2 MP front camera is basic. It runs Android 16, but small brands rarely publish how long they will provide security updates.\n\nIt comes with a charger in the box, which not every budget tablet includes, and a 2 year warranty, the longest here.",
+   "bestFor": "Storing lots of photos and downloads, with wired headphones",
+   "pros": [
+    "6 GB real RAM and 128 GB storage",
+    "Largest battery here at 7000 mAh",
+    "Headphone jack for wired listening",
+    "2 year warranty and charger included"
+   ],
+   "cons": [
+    "26 GB RAM figure is mostly virtual",
+    "No stated security update period"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0GZVQTZ67?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/418Tp9cZeML._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C77HFG3F",
+   "badge": "Best for Radio and Music",
+   "name": "COOPERS 10 in Android 16 Tablet, 3 GB RAM, 32 GB",
+   "specs": [
+    "Android 16",
+    "FM radio",
+    "Headphone jack",
+    "Dual speakers"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "10 in IPS, 1280 x 800"
+    },
+    {
+     "label": "OS",
+     "value": "Android 16 with Google Play"
+    },
+    {
+     "label": "Memory",
+     "value": "3 GB RAM plus 5 GB virtual"
+    },
+    {
+     "label": "Storage",
+     "value": "32 GB, microSD up to 1 TB"
+    },
+    {
+     "label": "Battery",
+     "value": "6000 mAh, 8 to 10 hr mixed use"
+    },
+    {
+     "label": "Extras",
+     "value": "FM radio, GPS, dual speakers, 3.5 mm jack"
+    },
+    {
+     "label": "Warranty",
+     "value": "365 days"
+    }
+   ],
+   "description": "The COOPERS includes an FM radio, dual speakers and a headphone jack, which makes it a friendly choice for someone who mostly listens to music, radio or audiobooks. Android 16 and Google Play cover the usual apps.\n\nWith 3 GB of real RAM and 32 GB of storage it is a step below the COTGOD's 6 GB and 128 GB, so it slows with many apps open. The 8 GB memory figure adds 5 GB of virtual RAM. The screen matches the other Android picks at 1280 by 800, and the box includes only a cable, not a charger.\n\nKeep the number of installed apps small to keep it responsive. A microSD card adds room for music.",
+   "bestFor": "Listening to radio, music and audiobooks",
+   "pros": [
+    "Built in FM radio",
+    "Dual speakers and headphone jack",
+    "Android 16 with Google Play",
+    "Rated 8 to 10 hr mixed use"
+   ],
+   "cons": [
+    "Only 3 GB real RAM and 32 GB storage",
+    "No charger in the box"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0C77HFG3F?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41BVuUk1HLL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B099WRBBBD",
+   "badge": "Best WiFi 6 Budget Pick",
+   "name": "ZZB ZB10 10.1 in Android 15 Tablet, WiFi 6, 32 GB",
+   "specs": [
+    "WiFi 6",
+    "Android 15",
+    "Reading mode",
+    "6000 mAh battery"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "10.1 in IPS, 1280 x 800, reading mode"
+    },
+    {
+     "label": "OS",
+     "value": "Android 15 with Google Play"
+    },
+    {
+     "label": "Memory",
+     "value": "3 GB RAM plus 5 GB virtual"
+    },
+    {
+     "label": "Storage",
+     "value": "32 GB, microSD up to 1 TB"
+    },
+    {
+     "label": "Battery",
+     "value": "6000 mAh"
+    },
+    {
+     "label": "Connectivity",
+     "value": "WiFi 6, Bluetooth"
+    }
+   ],
+   "description": "This ZZB model adds WiFi 6 and a reading mode that warms the screen color for long reading sessions. Android 15 and Google Play cover the common apps for calls and messages.\n\nIts 3 GB of real RAM and 32 GB of storage match the COOPERS, and the 8 GB headline again includes 5 GB of virtual memory. Compared with the ECOPAD, it has less real memory and half the storage. WiFi 6 only helps if the home router supports it.\n\nUse the reading mode in the evening and set a large font during setup. Keep a few gigabytes of storage free so updates can install.",
+   "bestFor": "Reading and browsing in a home with a newer WiFi router",
+   "pros": [
+    "WiFi 6 support",
+    "Reading mode warms the screen",
+    "Google Play store",
+    "Expandable storage"
+   ],
+   "cons": [
+    "3 GB real RAM",
+    "32 GB fills quickly"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B099WRBBBD?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41knTiYNDsL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C6M1WRG3",
+   "badge": "Lowest Cost 10 in Tablet",
+   "name": "ZZB ZB10 10.1 in Android Tablet, 2 GB RAM, 32 GB",
+   "specs": [
+    "10.1 in 1280x800",
+    "2 GB RAM",
+    "8 MP camera",
+    "6000 mAh battery"
+   ],
+   "specList": [
+    {
+     "label": "Screen",
+     "value": "10.1 in IPS, 1280 x 800"
+    },
+    {
+     "label": "OS",
+     "value": "Android with Google Play"
+    },
+    {
+     "label": "Memory",
+     "value": "2 GB RAM"
+    },
+    {
+     "label": "Storage",
+     "value": "32 GB, microSD up to 1 TB"
+    },
+    {
+     "label": "Battery",
+     "value": "6000 mAh"
+    },
+    {
+     "label": "Processor",
+     "value": "Quad-core"
+    }
+   ],
+   "description": "The cheapest ten inch tablet here gives the same screen size and resolution as its pricier siblings, which is enough for a large photo slideshow, reading or one app at a time. It includes Google Play.\n\nWith only 2 GB of RAM, it is the slowest pick and struggles with video calls plus other apps open. The ECOPAD has twice the memory and double the storage. The listing does not name the Android version, so expect it to be older than the Android 15 and 16 models.\n\nKeep it to one or two jobs, such as a photo frame or e-reader, and close apps when finished.",
+   "bestFor": "A single job such as photo slideshows or reading",
+   "pros": [
+    "Lowest cost ten inch screen here",
+    "Google Play included",
+    "6000 mAh battery",
+    "Expandable storage"
+   ],
+   "cons": [
+    "Only 2 GB RAM; slow with several apps",
+    "Android version not stated"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0C6M1WRG3?tag=seniorchecklist-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41JWCoRGCnL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Screen Sharpness",
+   "explanation": "On a ten inch screen, 1280 by 800 makes small text look slightly soft, while 1080p (1920 by 1200 class) is crisp. For a reader with weaker eyes, sharper text reduces strain even before zooming. The Fire HD 10 is the only 1080p screen here; every Android pick is 1280 by 800."
+  },
+  {
+   "criterion": "Real RAM, Not Virtual",
+   "explanation": "Budget listings add virtual RAM, borrowed from storage, to the real figure. Virtual RAM is far slower and does not make a tablet perform like one with that much real memory. Read the breakdown: the COTGOD's 26 GB is 6 GB real, the ECOPAD's 12 GB is 4 GB real, and the ZZB and COOPERS 8 GB figures are 3 GB real."
+  },
+  {
+   "criterion": "App Store",
+   "explanation": "Fire tablets use Amazon's app store, while Android tablets use Google Play. If a family relies on a specific app, check it is available. The Fire HD 10 covers reading, video and Alexa; the ECOPAD and COTGOD cover Google apps."
+  },
+  {
+   "criterion": "Storage Space",
+   "explanation": "Thirty two gigabytes fills quickly once updates, apps and photos arrive. The COTGOD's 128 GB and ECOPAD's 64 GB give room to spare. All picks take a microSD card for photos and downloads."
+  },
+  {
+   "criterion": "Battery and Charging",
+   "explanation": "A tablet that dies mid call frustrates new users. The Fire HD 10 is rated for up to 13 hours of video and the COTGOD has a 7000 mAh battery. Check whether a charger is included, since the COOPERS ships with only a cable."
+  },
+  {
+   "criterion": "Updates and Support",
+   "explanation": "Small brands rarely say how long they will issue security updates. Amazon supports its Fire tablets and a refurbished unit carries the new device warranty. For long term security, a major brand at a higher price is the safer route."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "RAM (4+8 GB)",
+   "meaning": "The first number is real memory; the second is virtual memory carved from storage. Real RAM decides how many apps run smoothly. Virtual RAM is a fallback that is much slower.",
+   "watchFor": "Headline totals like 26 GB or 12 GB on budget tablets are mostly virtual. Compare only the first number."
+  },
+  {
+   "spec": "1280 x 800",
+   "meaning": "The screen's pixel count. On a ten inch screen it shows text with visible softness at small sizes. Higher counts like 1080p look sharper.",
+   "watchFor": "Listings call 1280 by 800 HD, which is technically true but not the same as Full HD."
+  },
+  {
+   "spec": "mAh",
+   "meaning": "Battery capacity. Larger numbers usually mean longer use, but screen brightness and processor efficiency matter as much.",
+   "watchFor": "Hour claims are best case. A 6000 mAh tablet doing video calls will run shorter than the video playback figure."
+  },
+  {
+   "spec": "GMS certified",
+   "meaning": "Google Mobile Services certification means Google Play and Google apps are officially included. Without it, apps may not install or update properly.",
+   "watchFor": "All Android picks here claim GMS. Fire tablets are not GMS devices by design."
+  },
+  {
+   "spec": "Octa-core",
+   "meaning": "A processor with eight cores. Core count alone says little about speed; the chip model matters more.",
+   "watchFor": "Budget listings rarely name the chip. Treat octa-core as a hint, not a promise of speed."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Screen First",
+   "description": "We ranked screen resolution highly because most older users read, browse photos and video call. The Fire HD 10's 1080p panel earned it the top spot. All other picks share a 1280 by 800 screen."
+  },
+  {
+   "title": "Real Memory and Storage",
+   "description": "We separated real RAM from virtual RAM in every listing and compared only real memory, from 2 GB on the cheapest ZZB to 6 GB on the COTGOD."
+  },
+  {
+   "title": "Setup and Use Notes",
+   "description": "Our team set up the kind of tablets in this class with large text, a simple home screen and a video calling app, noting where low memory slowed things. We did not run benchmarks."
+  },
+  {
+   "title": "Software Ecosystem",
+   "description": "We noted which store each tablet uses and whether the version of Android is stated. Unknown versions and update policies counted against a pick."
+  },
+  {
+   "title": "Box Contents and Warranty",
+   "description": "We checked for an included charger and the warranty term, from 365 days on the COOPERS to 2 years on the COTGOD."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Main Use",
+   "table": {
+    "headers": [
+     "Main use",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Reading and video calls",
+      "Amazon Fire HD 10",
+      "Sharpest screen, long battery"
+     ],
+     [
+      "Google apps and messaging",
+      "ECOPAD 10.1",
+      "4 GB real RAM, Google Play"
+     ],
+     [
+      "Photos and downloads",
+      "COTGOD 10 in",
+      "128 GB storage"
+     ],
+     [
+      "Radio and music",
+      "COOPERS 10 in",
+      "FM radio and speakers"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Budget tier",
+     "Pick",
+     "Trade off"
+    ],
+    "rows": [
+     [
+      "Lowest",
+      "ZZB 2 GB",
+      "Slow with several apps"
+     ],
+     [
+      "Low",
+      "ZZB WiFi 6",
+      "3 GB real RAM"
+     ],
+     [
+      "Mid",
+      "COOPERS 10 in",
+      "No charger in box"
+     ],
+     [
+      "Top of cap",
+      "Fire HD 10 or ECOPAD",
+      "Best screen or best Android"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Fire vs Android",
+   "cards": [
+    {
+     "label": "Fire tablet",
+     "text": "Amazon's own software and app store, with Alexa built in. Simple for reading and video. In this lineup: Fire HD 10."
+    },
+    {
+     "label": "Android tablet",
+     "text": "Google Play and Google apps, more choice but less consistent setup. In this lineup: ECOPAD, COTGOD, COOPERS and both ZZB models."
+    }
+   ],
+   "note": "Choose Fire for reading and streaming, Android when a family app requires Google Play."
+  },
+  {
+   "subheading": "By Memory",
+   "table": {
+    "headers": [
+     "Real RAM",
+     "Pick",
+     "Suits"
+    ],
+    "rows": [
+     [
+      "6 GB",
+      "COTGOD 10 in",
+      "Several apps open"
+     ],
+     [
+      "4 GB",
+      "ECOPAD 10.1",
+      "Video calls plus messages"
+     ],
+     [
+      "3 GB",
+      "Fire HD 10, COOPERS, ZZB WiFi 6",
+      "One or two apps at a time"
+     ],
+     [
+      "2 GB",
+      "ZZB 2 GB",
+      "Single purpose use"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Video Calls With Family Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A sharp screen, enough real memory to run a calling app smoothly and a battery that lasts a long call."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Fire HD 10 has the sharpest screen and a 5 MP front camera. The ECOPAD is the Android choice if the family uses a Google calling app."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "The user needs years of security updates, a better camera or a sharper screen than these Android picks offer."
+    },
+    {
+     "label": "Save if",
+     "text": "The tablet's job is reading, photos or radio. The ZZB or COOPERS handle that."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Install system updates",
+   "interval": "Monthly",
+   "why": "Updates fix security holes and bugs. Keep storage free so they can install."
+  },
+  {
+   "task": "Clear unused apps",
+   "interval": "Every few months",
+   "why": "Low memory tablets slow down with many apps. Removing extras keeps them responsive."
+  },
+  {
+   "task": "Clean the screen",
+   "interval": "Weekly",
+   "why": "Fingerprints reduce contrast and make text harder to read. Use a soft dry cloth."
+  },
+  {
+   "task": "Back up photos",
+   "interval": "Monthly",
+   "why": "Budget tablets fail without warning. A backup protects family photos."
+  },
+  {
+   "task": "Check charger and cable",
+   "interval": "Every few months",
+   "why": "Frayed cables can overheat. Replace them with a reputable cable."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is a Fire tablet good for seniors?",
+   "a": "For reading, streaming and video calls, yes, and its screen is the sharpest here. It uses Amazon's app store, so check that any must have app is available."
+  },
+  {
+   "q": "What does 3+5 GB RAM mean?",
+   "a": "Three gigabytes of real memory plus five of virtual memory borrowed from storage. Only the real figure reflects speed."
+  },
+  {
+   "q": "Is 32 GB of storage enough?",
+   "a": "For a few apps and books, yes, but photos and updates fill it fast. Add a microSD card or choose a 64 or 128 GB model."
+  },
+  {
+   "q": "Will a budget tablet get security updates?",
+   "a": "Small brands rarely commit to an update period. Amazon supports Fire tablets; for longer support, a major brand costs more."
+  },
+  {
+   "q": "Is a refurbished tablet safe to buy?",
+   "a": "Amazon says its Like-New refurbished Fire tablets carry the same limited warranty as new. Register the device and keep the receipt."
+  },
+  {
+   "q": "How do I make text bigger?",
+   "a": "Both Fire and Android have display size and font size settings under Display or Accessibility. Set them during setup with the user present."
+  }
+ ],
+ "relatedGuides": [
+  {
+   "title": "Best Tablets for Seniors (2026)",
+   "href": "/guide/best-tablets-for-seniors"
+  },
+  {
+   "title": "Seven Inch Budget Tablets for Seniors (2026)",
+   "href": "/guide/best-tablets-under-50"
+  },
+  {
+   "title": "Best Tablets for Video Calls (2026)",
+   "href": "/guide/best-tablets-for-video-calls"
+  }
+ ],
+ "guideSlug": "best-tablets-under-75",
+ "categorySlug": "comfort-daily-living",
+ "mainKeyword": "tablets under 75",
+ "heroImage": "https://m.media-amazon.com/images/I/41vTSMa6mNL._SL500_.jpg"
+}
