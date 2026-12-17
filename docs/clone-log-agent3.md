@@ -278,3 +278,34 @@ Scope: 88 slugs in docs/rounds/round-04-agent3.txt. Branch claude/round04-agent3
 | best-radios-for-seniors | done | 6 products, 2 web searches (re-run); dropped near-duplicate DreamSky and BAIJIALI portables |
 | best-tricycles-for-seniors | done | 6 products, 2 web searches (re-run); one e-trike kept (Jasion); other e-trikes and duplicate color listings dropped |
 | best-sunglasses-for-seniors | done | 6 products, 2 web searches (re-run); dropped fashion frames and multi-pack duplicates |
+
+## Round 05
+
+Agent 3, branch claude/round05-agent3. 22 of 79 slugs written (2 web searches each), all audit ok. Writing stopped at best-bedside-commodes-for-seniors because the shared web search budget for this turn ran out; the remaining 57 slugs need a follow-up run with fresh search budget.
+
+| slug | status | notes |
+|---|---|---|
+| best-back-massagers-for-seniors | done | 5 products, 2 web searches, 3260 words |
+| best-jar-openers-for-parkinsons | done | 6 products, 2 web searches, 2636 words |
+| best-jar-openers-for-stuck-lids | done | 6 products, 2 web searches, 2605 words |
+| best-jar-openers-for-weak-hands | done | 6 products, 2 web searches, 2653 words |
+| best-lightweight-vacuums-for-seniors | done | 6 products, 2 web searches, 3514 words |
+| best-mattresses | done | 6 products, 2 web searches, 2704 words |
+| best-pill-organizers-for-large-print | done | 5 products, 2 web searches, 2696 words |
+| best-pill-organizers-for-seniors | done | 5 products, 2 web searches, 2868 words |
+| best-pill-organizers-for-weekly-use | done | 6 products, 2 web searches, 3008 words |
+| best-pillows | done | 6 products, 2 web searches, 2605 words |
+| best-pillows-for-neck-pain | done | 6 products, 2 web searches, 2623 words |
+| best-pulse-oximeters-for-seniors | done | 6 products, 2 web searches, 4354 words |
+| best-raised-toilet-seats-for-after-knee-surgery | done | 5 products, 2 web searches, 2786 words |
+| best-raised-toilet-seats-for-bariatric | done | 5 products, 2 web searches, 2985 words |
+| best-reacher-grabbers | done | 6 products, 2 web searches, 3544 words |
+| best-reacher-grabbers-for-elderly | done | 5 products, 2 web searches, 3596 words |
+| best-reacher-grabbers-for-kitchens | done | 6 products, 2 web searches, 3633 words |
+| best-seat-cushions | done | 6 products, 2 web searches, 2602 words |
+| best-seat-cushions-for-tailbone-pain | done | 6 products, 2 web searches, 2612 words |
+| best-tablets | done | 6 products, 2 web searches, 2950 words |
+| best-walkers | done | 5 products, 2 web searches, 3154 words |
+| best-weighted-blankets-for-seniors | done | 5 products, 2 web searches, 3600 words |
+
+Note: several guides (pillows, seat cushions, jar openers, mattresses) are about 2,600 to 2,700 words, under the 2,900 to 3,100 brief target.
