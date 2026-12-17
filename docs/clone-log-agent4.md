@@ -197,3 +197,11 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-flip-phones-for-seniors-under-50 | skip | Only 3 flip phones under the cap across all inputs (Jitterbug Flip3, TCL Flip 3 Tracfone, renewed My Flip 2); search.mjs unavailable |
 | best-humidifiers-for-elderly | skip | duplicate of best-humidifiers-for-seniors |
 | best-humidifiers-for-seniors-under-50 | done, 6 products | Own input had none under the cap; lineup taken from the humidifiers-for-elderly input (same data pull). DREO 3 L listings duplicate each other; DREO 4 L and BREEZOME similar; Vicks warm steam vaporizer similar to the warm mist pick |
+| best-electric-can-openers-for-elderly | skip | duplicate of best-electric-can-openers-for-seniors |
+| best-electric-can-openers-for-seniors-under-25 | done, 6 products | Elitra, Cuisinart CCO-55, Kitchen Mama, Canslab and KORSKR over the cap; Hamilton Beach, Cuisinart CCO-50, Zoomsnail and MUELLER taken from other can-opener inputs (same data pull); Amazon Basics already in the main electric guide; ARCWEISSO and Muwanna similar to the handheld picks |
+| best-coffee-makers-for-elderly | skip | duplicate of best-coffee-makers-for-seniors |
+| best-coffee-makers-for-seniors-under-50 | done, 6 products | Cuisinart DCC-3200, Keurig K-Express and SYBO urn over the cap; BLACK+DECKER single-serve listing has mismatched carafe features; second Elite single-serve listing duplicate (already in main guide) |
+| best-slip-on-shoes-for-elderly | skip | duplicate of best-slip-on-shoes-for-seniors |
+| best-slip-on-shoes-for-seniors-under-50 | done, 6 products | Scurtain already in the walking-shoes under-50 guide; JOLLYPETAL listings duplicate each other and are thin; TIANYUQI similar to YHOON |
+| best-mattress-toppers-for-elderly | skip | duplicate of best-mattress-toppers-for-seniors |
+| best-mattress-toppers-for-seniors-under-50 | done, 6 products | Vive hospital overlay, Milcabe, NightHug, Biteany and DOWNCOOL over the cap; GRUSIGN and BEDLORE similar to the bamboo pad |
