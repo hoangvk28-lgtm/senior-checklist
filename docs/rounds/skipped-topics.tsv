@@ -1,0 +1,278 @@
+slug	kind	note
+best-shower-chairs-for-elderly	duplicate	duplicate of best-shower-chairs-for-seniors
+best-raised-toilet-seats-for-seniors	duplicate	duplicate of best-raised-toilet-seats
+best-blood-pressure-monitors-for-home	duplicate	duplicate of best-blood-pressure-monitors
+best-recliners-for-elderly	duplicate	duplicate of best-recliners-for-seniors
+best-transport-wheelchairs	duplicate	duplicate of best-transport-wheelchairs-for-seniors
+best-mobility-scooters-for-seniors	duplicate	duplicate of best-mobility-scooters
+best-lift-chairs-for-seniors	duplicate	duplicate of best-lift-chairs-for-elderly
+best-lift-chairs-for-tall-seniors	thin	only 1 candidate (MCombo 7283 Large, 5'7" to 6'2") states a tall-user fit; others are floor lifts (VOCIC, MediHoist, off-topic) or chairs with no height data; search.mjs unavailable (no .env.local). Big-and-tall chairs are covered in best-heavy-duty-lift-chairs
+best-shower-chairs	duplicate	duplicate of best-shower-chairs-for-seniors
+best-recliners	duplicate	duplicate of best-recliners-for-seniors
+best-recliners-for-arthritis	thin	only 2 on-topic recliners (EONIX, RockRain lift recliners); the rest are seat-lift cushions, stand aids, a massage mat and a car leg extender
+best-stair-lifts-for-seniors	thin	only 2 real stair lifts in input (AmeriGlide Rave 2, Universal Lifts); rest are stair canes, step stools, stair-climbing wheelchairs; search.mjs unavailable (no .env.local)
+best-walkers-for-elderly	duplicate	see top (duplicate)
+best-raised-toilet-seats-for-elderly	duplicate	see top (duplicate)
+best-compression-socks-for-elderly	duplicate	see top (duplicate)
+best-massage-chairs-for-back-pain	thin	only 1 actual massage chair in input (HOMREST office chair); rest are shiatsu/vibration chair pads and pillows, which match best-back-massagers intent; search.mjs unavailable (no .env.local)
+best-rollators	duplicate	duplicate of best-rollators-for-seniors (same search intent, rollators are bought for older users)
+best-lift-chairs	duplicate	duplicate of best-lift-chairs-for-elderly
+best-lift-chairs-for-bariatric	duplicate	duplicate of best-heavy-duty-lift-chairs (bariatric = heavy-duty weight rating)
+best-grab-bars	duplicate	duplicate of best-grab-bars-for-seniors
+best-grab-bars-for-showers	duplicate	duplicate of best-grab-bars-for-seniors (same wall-mount shower bars, 10 of 14 candidates shared)
+best-bidet-toilet-seats-for-elongated-toilets	duplicate	duplicate of best-bidet-toilet-seats (most bidet seats ship in elongated size, 8 of 12 candidates shared)
+best-otc-hearing-aids	duplicate	duplicate of best-otc-hearing-aids-for-seniors
+best-compression-socks	duplicate	duplicate of best-compression-socks-for-seniors
+best-foot-massagers	duplicate	duplicate of best-shiatsu-foot-massagers (head term, shiatsu is the dominant type, 8 of 13 candidates shared)
+best-jar-openers	duplicate	duplicate of best-jar-openers-for-seniors (round 01)
+best-folding-walkers-for-seniors	duplicate	duplicate of best-folding-walkers (round 01)
+best-electric-mobility-scooters-for-seniors	duplicate	duplicate of best-mobility-scooters
+best-all-terrain-mobility-scooters-for-seniors	duplicate	duplicate of best-mobility-scooters-for-outdoor-use
+best-wheelchairs-with-cushions	thin	fewer than 4 on-topic products: the input holds only seat cushions, no wheelchairs (cushions are covered by best-seat-cushions-for-wheelchairs)
+best-lift-recliners-for-elderly	duplicate	duplicate of best-lift-chairs-for-elderly
+best-full-body-massage-chairs	duplicate	duplicate of best-massage-chairs-for-seniors (same chairs already used in 3 massage chair guides)
+best-patient-lifts-for-home-care	duplicate	duplicate of best-patient-lifts (same input, earlier in the slug list)
+best-bariatric-rollators	duplicate	duplicate of best-heavy-duty-rollators (round 01 guide already covers 450 to 550 lb bariatric rollators with the same candidates)
+best-rollators-with-seats	duplicate	duplicate of best-rollators-for-seniors (every rollator has a seat; same candidates and intent)
+best-with-handles-raised-toilet-seats	duplicate	duplicate of best-raised-toilet-seats (round 01 guide's lineup is already 5 of 6 seats with arms or handles, same candidates)
+best-warm-water-bidet-toilet-seats	duplicate	duplicate of best-electric-bidet-toilet-seats (warm water seats are the heated electric seats that guide covers; same XCQQ S9BL and KEETO B01V candidates, plus Brondell Swash already in best-bidet-toilet-seats)
+best-upper-arm-blood-pressure-monitors	duplicate	duplicate of best-blood-pressure-monitors (round 01 guide is all upper arm models with the same iHealth Track and OMRON Bronze, Iron and Platinum candidates)
+best-heavy-duty-lift-recliners	duplicate	duplicate of best-heavy-duty-lift-chairs (same intent; shares REHOUSING 500 lb and CANMOV 46 in and 27 in candidates)
+best-back-massagers-for-shiatsu	duplicate	duplicate of best-back-massagers (round 01 guide is nearly all shiatsu units and shares Zyllion ZMA-13, Nekteck, Snailax and Boriwat candidates)
+best-massage-chairs	duplicate	duplicate of best-full-body-massage-chairs (earlier in round-02-slugs.txt) and best-massage-chairs-for-seniors (shares FURNIMAT and JIATULUNVO candidates)
+best-hospital-beds-for-home-care	duplicate	duplicate of best-hospital-beds-for-seniors (round 01/02)
+best-zero-gravity-chairs	duplicate	duplicate of best-zero-gravity-chairs-for-patios (same outdoor lounger intent)
+best-zero-gravity-chairs-for-outdoor-use	duplicate	duplicate of best-zero-gravity-chairs-for-patios
+best-massage-chairs-under-300	thin	no full-body massage chair in the candidates is priced under the $300 cap; the in-cap items are gaming and office chairs, a theater recliner, a folding tattoo chair and seat pads (off topic), so fewer than 4 fit
+best-massage-chairs-under-500	thin	only 2 full-body massage chairs (HomJoones, AYJOIR) are under the $500 cap; the other in-cap items are massage office chairs and a seat pad (off topic), so fewer than 4 fit
+best-power-lift-recliners-for-seniors	duplicate	duplicate of best-lift-chairs-for-elderly
+best-assist-bed-rails-for-seniors	duplicate	duplicate of best-bed-rails-for-seniors
+best-power-wheelchairs	duplicate	duplicate of best-power-wheelchairs-for-seniors
+best-lightweight-transport-wheelchairs	duplicate	duplicate of best-transport-wheelchairs-for-seniors
+best-power-lift-recliners	duplicate	duplicate of best-lift-chairs-for-elderly
+best-assist-bed-rails	duplicate	duplicate of best-bed-rails-for-seniors
+best-oversized-zero-gravity-chairs	duplicate	duplicate of best-heavy-duty-zero-gravity-chairs
+best-wheelchair-ramps	duplicate	duplicate of best-wheelchair-ramps-for-home
+best-stair-lifts	thin	only 3 real stair lifts in the pool (AmeriGlide Rave 2, Universal Stair Lift, Harmar 350-OD); the rest are stair-climbing dollies, ladder levelers, stair canes, an evacuation chair and a power adapter
+best-treadmills-for-seniors	duplicate	duplicate of the existing guide best-walking-pads-for-seniors (titled Walking Pads and Treadmills for Seniors), which already uses four of these long-handrail treadmills; the remaining pool is mostly Redliro colour/version listings
+best-transfer-benches	duplicate	duplicate of best-transfer-benches-for-elderly
+best-walk-in-tubs	duplicate	duplicate of best-walk-in-tubs-for-seniors
+best-step-through-electric-bikes-for-seniors	thin	only 3 distinct unused 2-wheel models (URLIFE, Funhang cruiser, ZoulaGlide); overlaps best-electric-bikes-for-seniors (bikes and trikes)
+best-sock-aids-for-arthritis	duplicate	duplicate of best-sock-aids-for-seniors
+best-folding-wheelchair-ramps	duplicate	duplicate of best-portable-wheelchair-ramps
+best-electric-patient-lifts	duplicate	duplicate of best-patient-lifts (lineup already mostly electric)
+best-coccyx-cushions-for-tailbone-pain	duplicate	duplicate of best-coccyx-cushions
+best-with-handles-garden-kneelers	duplicate	duplicate of best-garden-kneelers-for-seniors
+best-steerable-knee-scooters	duplicate	duplicate of best-knee-scooters
+best-all-terrain-knee-scooters	thin	overlaps best-knee-scooters (Vive and both BlessReach all-terrain models already there); pool left only KneeRover, SUCCU and BlessReach color variants
+best-transfer-boards-for-wheelchair-users	duplicate	duplicate of best-transfer-boards-for-seniors
+best-bed-alarms-for-fall-prevention	duplicate	duplicate of best-bed-alarms-for-seniors
+best-heated-seat-cushions-for-cars	thin	pool has 6 non-heated cushions and heated pads whose data never states a 12V car plug; only 1 (USB, car charger) confirmed for car use
+best-heated-massage-cushions	duplicate	duplicate of best-massage-cushions
+best-button-hooks-for-arthritis	duplicate	duplicate of best-button-hooks-for-seniors
+best-ottomans-for-recliners	thin	pool is 12 recliner-plus-ottoman chair sets, no standalone ottomans; overlaps existing recliner guides
+best-bidet-toilet-seats-for-seniors	duplicate	duplicate of best-bidet-toilet-seats
+best-blood-pressure-monitors-for-seniors	duplicate	duplicate of best-blood-pressure-monitors
+best-heating-pads-for-seniors	duplicate	duplicate of best-heating-pads
+best-gifts-for-mom	duplicate	duplicate of best-gifts-for-elderly-women (existing guide, same audience)
+best-gifts-for-dad	duplicate	duplicate of best-gifts-for-elderly-dad (same audience on this site)
+best-gifts-for-elderly-mom	duplicate	duplicate of best-gifts-for-elderly-women
+best-gifts-for-elderly-men	duplicate	duplicate of best-gifts-for-elderly-dad
+best-gifts-for-80-year-old-woman	duplicate	duplicate of best-gifts-for-elderly-women
+best-gifts-for-80-year-old-man	duplicate	duplicate of best-gifts-for-elderly-dad
+best-gifts-for-90-year-old-woman	duplicate	duplicate of best-gifts-for-elderly-women
+best-gifts-for-90-year-old-man	duplicate	duplicate of best-gifts-for-elderly-dad
+best-gifts-for-70-year-old-woman	duplicate	duplicate of best-gifts-for-elderly-women
+best-gifts-for-70-year-old-man	duplicate	duplicate of best-gifts-for-elderly-dad
+best-gifts-for-great-grandma	duplicate	duplicate of best-gifts-for-grandma
+best-gifts-for-great-grandpa	duplicate	duplicate of best-gifts-for-grandpa
+best-gifts-for-seniors-with-alzheimers	duplicate	duplicate of best-gifts-for-seniors-with-dementia
+best-gifts-for-new-retirees	duplicate	duplicate of best-gifts-for-retirees
+best-gifts-for-grandparents-living-far-away	duplicate	duplicate of best-gifts-for-long-distance-grandparents
+best-gifts-for-seniors-who-cant-leave-the-house	thin	input has only 2 candidates, neither on-topic (fewer than 4)
+best-gifts-for-seniors-in-memory-care	duplicate	duplicate of best-gifts-for-seniors-with-dementia
+best-gifts-for-seniors-who-are-hard-to-shop-for	duplicate	duplicate of best-gifts-for-seniors-who-have-everything
+best-gifts-for-seniors-who-are-tech-averse	thin	input has 0 candidates
+best-pillows-for-seniors-under-25	thin	input has only 2 candidates (fewer than 4)
+best-grab-bars-for-elderly	duplicate	duplicate of best-grab-bars-for-seniors (round 01)
+best-bidet-toilet-seats-for-elderly	duplicate	duplicate of best-bidet-toilet-seats-for-seniors
+best-blood-pressure-monitors-for-elderly	duplicate	duplicate of best-blood-pressure-monitors-for-seniors
+best-otc-hearing-aids-for-elderly	duplicate	duplicate of best-otc-hearing-aids-for-seniors (round 01)
+best-tablets-for-elderly	duplicate	duplicate of best-tablets-for-seniors (round 01)
+best-heating-pads-for-elderly	duplicate	duplicate of best-heating-pads-for-seniors
+best-jar-openers-for-elderly	duplicate	duplicate of best-jar-openers-for-seniors (round 01)
+best-mattresses-for-elderly	duplicate	duplicate of best-mattresses-for-seniors (round 01)
+best-pillows-for-elderly	duplicate	duplicate of best-pillows-for-seniors
+best-seat-cushions-for-elderly	duplicate	duplicate of best-seat-cushions-for-seniors
+best-lift-recliners-for-seniors	duplicate	duplicate of best-power-lift-recliners-for-seniors (and best-lift-chairs-for-elderly)
+best-toilet-safety-rails-for-seniors	duplicate	duplicate of best-toilet-safety-rails (round 01)
+best-pulse-oximeters-for-seniors	duplicate	duplicate of best-pulse-oximeters-for-home (round 01)
+best-weighted-blankets-for-seniors	duplicate	duplicate of best-weighted-blankets (round 01)
+best-back-massagers-for-seniors	duplicate	duplicate of best-back-massagers (round 01)
+best-lightweight-vacuums-for-seniors	duplicate	duplicate of best-lightweight-vacuums (earlier in round 03 list)
+best-walkers-under-50	thin	input has no walker under the cap (only one rollator over $50, bags and seat covers); fewer than 4 on-topic
+best-walkers-under-75	thin	input is mostly off-topic (books, TV stand, hoodies); only 1 walker under the cap
+best-rollators-under-50	thin	input is rollator bags and seat covers only; no rollator under the cap
+best-rollators-under-75	thin	input has only 2 candidates (fewer than 4)
+best-shower-chairs-under-25	thin	only 2 candidates under the cap (two near identical folding stools); fewer than 4
+best-grab-bars-under-25	thin	only 1 candidate under the cap; fewer than 4
+best-grab-bars-under-35	thin	only 2 candidates under the cap; fewer than 4
+best-raised-toilet-seats-under-25	thin	no candidate under the cap
+best-tablets-under-75	thin	input has no tablet under the cap (only mounts, cables and pill tablets)
+best-compression-socks-under-15	thin	only 3 candidates under the cap; fewer than 4
+best-foot-massagers-under-25	thin	only 2 candidates under the cap (a roller and an EMS pad); fewer than 4
+best-foot-massagers-under-35	thin	only 2 foot massagers under the cap; fewer than 4
+best-mattresses-for-seniors-under-200	thin	input has 1 mattress under the cap; rest are beds over the cap or accessories
+best-pillows-under-15	thin	input is off topic (pool pillows, pillowcases, bolsters); no bed pillow under the cap
+best-recliners-for-seniors-under-200	duplicate	duplicate of best-recliners-under-200 (round 01)
+best-walkers	duplicate	duplicate of best-walkers-for-seniors (round 01)
+best-raised-toilet-seats-for-bariatric	duplicate	duplicate of best-heavy-duty-raised-toilet-seats
+best-raised-toilet-seats-for-after-knee-surgery	duplicate	duplicate of best-raised-toilet-seats-for-after-hip-replacement (same post surgery raised seat need and candidates)
+best-pill-organizers-for-seniors	duplicate	duplicate of best-pill-organizers (earlier in round 03 list)
+best-tablets	duplicate	duplicate of best-tablets-for-seniors (existing guide)
+best-tablets-for-low-vision	thin	input has no tablets (low vision paper, eye vitamins, screen magnifiers)
+best-tablets-for-dementia	thin	only 3 tablets in input; rest are prescription drug listings, a dog supplement and a sorting toy
+best-tablets-for-simple-use	thin	only 1 tablet (GrandPad, already in best-tablets-for-seniors); rest are cleaning tablets
+best-tablets-for-first-time-users	thin	no adult tablets in input (manuals, kids learning toys)
+best-jar-openers-for-weak-hands	duplicate	duplicate of best-jar-openers-for-arthritis (same intent and candidates)
+best-jar-openers-for-stuck-lids	duplicate	duplicate of best-jar-openers-for-seniors (general jar opener intent, same Otstar, OXO and Oleex candidates)
+best-jar-openers-for-parkinsons	duplicate	duplicate of best-jar-openers-for-one-handed-use (tremor needs are met by the same one-handed and electric openers; input holds only the arthritis list)
+best-mattresses	duplicate	duplicate of best-mattresses-for-seniors (existing guide)
+best-pillows	duplicate	duplicate of best-pillows-for-seniors (earlier in round 03 list)
+best-pillows-for-neck-pain	duplicate	duplicate of best-orthopedic-pillows (existing cervical pillow guide with the same Royal Therapy, Mellow and CosBed candidates)
+best-seat-cushions	duplicate	duplicate of best-seat-cushions-for-seniors (earlier in round 03 list)
+best-seat-cushions-for-tailbone-pain	duplicate	duplicate of best-coccyx-cushions-for-tailbone-pain (earlier in round 03 list)
+best-canes-for-elderly	duplicate	duplicate of best-canes-for-seniors
+best-medical-alert-systems-for-elderly	duplicate	duplicate of best-medical-alert-systems-for-seniors
+best-reacher-grabbers-for-elderly	duplicate	duplicate of best-reacher-grabbers-for-seniors (existing guide)
+best-bedside-commodes-for-seniors	duplicate	duplicate of best-bedside-commodes (existing guide)
+best-tens-units-for-seniors	duplicate	duplicate of best-tens-units (earlier in round 03 list)
+best-neck-massagers-for-seniors	duplicate	duplicate of best-neck-massagers (earlier in round 03 list)
+best-mobility-scooters-under-300	thin	only 1 scooter in the input lists at or below the cap
+best-mobility-scooters-under-500	thin	no scooter in the input lists at or below the cap
+best-mothers-day-gifts-for-seniors	duplicate	duplicate of best-gifts-for-elderly-mom
+best-fathers-day-gifts-for-seniors	duplicate	duplicate of best-gifts-for-elderly-dad
+best-retirement-gifts-for-seniors	duplicate	duplicate of best-gifts-for-retirees
+best-christmas-gifts-for-elderly	duplicate	duplicate of best-christmas-gifts-for-seniors
+best-birthday-gifts-for-elderly	duplicate	duplicate of best-birthday-gifts-for-seniors
+best-mothers-day-gifts-for-elderly	duplicate	duplicate of best-mothers-day-gifts-for-seniors
+best-fathers-day-gifts-for-elderly	duplicate	duplicate of best-fathers-day-gifts-for-seniors
+best-valentines-day-gifts-for-elderly	duplicate	duplicate of best-valentines-day-gifts-for-seniors
+best-thanksgiving-gifts-for-elderly	duplicate	duplicate of best-thanksgiving-gifts-for-seniors
+best-get-well-gifts-for-elderly	duplicate	duplicate of best-get-well-gifts-for-seniors
+best-sympathy-gifts-for-elderly	duplicate	duplicate of best-sympathy-gifts-for-seniors
+best-housewarming-gifts-for-elderly	duplicate	duplicate of best-housewarming-gifts-for-seniors
+best-easter-gifts-for-elderly	duplicate	duplicate of best-easter-gifts-for-seniors
+best-retirement-gifts-for-elderly	duplicate	duplicate of best-retirement-gifts-for-seniors
+best-anniversary-gifts-for-elderly	duplicate	duplicate of best-anniversary-gifts-for-seniors
+best-grandparents-day-gifts-for-elderly	duplicate	duplicate of best-grandparents-day-gifts-for-seniors
+best-hanukkah-gifts-for-elderly	duplicate	duplicate of best-hanukkah-gifts-for-seniors
+best-new-years-gifts-for-elderly	duplicate	duplicate of best-new-years-gifts-for-seniors
+best-birthday-gifts-for-grandma	duplicate	duplicate of best-gifts-for-grandma
+best-mothers-day-gifts-for-grandma	duplicate	duplicate of best-gifts-for-grandma
+best-fathers-day-gifts-for-grandma	thin	off-topic keyword (Father's Day gifts are not bought for grandmothers)
+best-sympathy-gifts-for-grandma	duplicate	duplicate of best-sympathy-gifts-for-seniors / best-gifts-for-widows; own input is loss-of-grandma memorials for grandchildren (off-audience)
+best-retirement-gifts-for-grandma	duplicate	duplicate of best-gifts-for-retirees
+best-grandparents-day-gifts-for-grandma	duplicate	duplicate of best-gifts-for-grandma
+best-shower-benches-for-seniors-under-50	thin	in-budget items are shower chairs plus one bamboo stool; that lineup is best-shower-chairs-for-seniors-under-50 (earlier in round 03 list); every transfer bench is over the cap
+best-wheelchairs-for-elderly	duplicate	duplicate of best-wheelchairs-for-seniors
+best-transport-wheelchairs-for-elderly	duplicate	duplicate of best-transport-wheelchairs-for-seniors (existing guide)
+best-bed-rails-for-elderly	duplicate	duplicate of best-bed-rails-for-seniors (existing guide)
+best-shower-benches-for-elderly	duplicate	duplicate of best-shower-benches-for-seniors (existing guide)
+best-toilet-safety-rails-for-elderly	duplicate	duplicate of best-toilet-safety-rails-for-seniors
+best-pulse-oximeters-for-elderly	duplicate	duplicate of best-pulse-oximeters-for-seniors
+best-weighted-blankets-for-elderly	duplicate	duplicate of best-weighted-blankets-for-seniors
+best-leg-massagers-for-elderly	duplicate	duplicate of best-leg-massagers-for-seniors (existing guide)
+best-back-massagers-for-elderly	duplicate	duplicate of best-back-massagers-for-seniors
+best-adaptive-clothing-for-elderly	duplicate	duplicate of best-adaptive-clothing-for-seniors
+best-hospital-beds-for-elderly	duplicate	duplicate of best-hospital-beds-for-seniors (existing guide)
+best-lumbar-supports-for-elderly	duplicate	duplicate of best-lumbar-supports-for-seniors
+best-lightweight-vacuums-for-elderly	duplicate	duplicate of best-lightweight-vacuums-for-seniors
+best-patient-lifts-for-seniors	duplicate	duplicate of best-patient-lifts (existing guide)
+best-transfer-benches-for-seniors	duplicate	duplicate of best-transfer-benches-for-elderly
+best-bath-mats-for-seniors	duplicate	duplicate of best-non-slip-bath-mats
+best-wheelchair-cushions-for-seniors	duplicate	duplicate of best-seat-cushions-for-wheelchairs (existing guide)
+best-medical-alert-systems-under-75	duplicate	duplicate of best-medical-alert-systems-for-seniors-under-100 (identical in-budget pool)
+best-reacher-grabbers-under-15	duplicate	duplicate of best-reacher-grabbers-for-seniors-under-25 (same budget intent, caps within 2x)
+best-reacher-grabbers-under-20	duplicate	duplicate of best-reacher-grabbers-for-seniors-under-25
+best-canes	duplicate	duplicate of best-canes-for-seniors
+best-medical-alert-systems	duplicate	duplicate of best-medical-alert-systems-for-seniors
+best-medical-alert-systems-for-living-alone	duplicate	duplicate of best-medical-alert-systems-for-seniors (same intent; candidates are the same pendants and pagers)
+best-medical-alert-systems-for-home	duplicate	duplicate of best-medical-alert-systems-for-seniors (input is mostly caregiver pagers, the rest repeat the seniors pool)
+best-reacher-grabbers	duplicate	duplicate of best-reacher-grabbers-for-seniors (round 01)
+best-reacher-grabbers-for-kitchens	duplicate	duplicate of best-reacher-grabbers-for-high-shelves (kitchen reaching is the upper-cabinet task; same candidate pool)
+best-pill-organizers-for-elderly	duplicate	duplicate of best-pill-organizers-for-seniors
+best-air-fryers-for-elderly	duplicate	duplicate of best-air-fryers-for-seniors
+best-cordless-vacuums-for-elderly	duplicate	duplicate of best-cordless-vacuums-for-seniors
+best-wheelchairs-for-seniors-under-200	thin	no self-propelled wheelchair under the cap (VOCIC 23 lb is over); every under-cap candidate is a transport chair, covered by best-transport-wheelchairs-for-seniors-under-200
+best-lift-recliners-for-seniors-under-750	duplicate	duplicate of best-lift-chairs-for-seniors-under-750 (lift recliner and lift chair are the same product)
+best-bed-rails-under-50	duplicate	duplicate of best-bed-rails-for-seniors-under-100
+best-bed-rails-under-75	duplicate	duplicate of best-bed-rails-for-seniors-under-100
+best-shower-benches-under-25	duplicate	duplicate of best-shower-benches-for-seniors-under-50
+best-shower-benches-under-35	duplicate	duplicate of best-shower-benches-for-seniors-under-50
+best-toilet-safety-rails-under-25	duplicate	duplicate of best-toilet-safety-rails-for-seniors-under-50
+best-toilet-safety-rails-under-35	duplicate	duplicate of best-toilet-safety-rails-for-seniors-under-50
+best-pulse-oximeters-under-15	duplicate	duplicate of best-pulse-oximeters-for-seniors-under-25
+best-pulse-oximeters-under-20	duplicate	duplicate of best-pulse-oximeters-for-seniors-under-25
+best-weighted-blankets-under-25	duplicate	duplicate of best-weighted-blankets-for-seniors-under-50
+best-weighted-blankets-under-35	duplicate	duplicate of best-weighted-blankets-for-seniors-under-50
+best-leg-massagers-under-50	duplicate	duplicate of best-leg-massagers-for-seniors-under-100
+best-leg-massagers-under-75	duplicate	duplicate of best-leg-massagers-for-seniors-under-100
+best-back-massagers-under-25	duplicate	duplicate of best-back-massagers-for-seniors-under-50
+best-back-massagers-under-35	duplicate	duplicate of best-back-massagers-for-seniors-under-50
+best-adaptive-clothing-under-25	duplicate	duplicate of best-adaptive-clothing-for-seniors-under-50
+best-adaptive-clothing-under-35	duplicate	duplicate of best-adaptive-clothing-for-seniors-under-50
+best-lumbar-supports-under-15	duplicate	duplicate of best-lumbar-supports-for-seniors-under-25
+best-lumbar-supports-under-20	duplicate	duplicate of best-lumbar-supports-for-seniors-under-25
+best-zero-gravity-chairs-under-50	duplicate	duplicate of best-zero-gravity-chairs-for-seniors-under-100
+best-zero-gravity-chairs-under-75	duplicate	duplicate of best-zero-gravity-chairs-for-seniors-under-100
+best-lightweight-vacuums-under-50	duplicate	duplicate of best-lightweight-vacuums-for-seniors-under-100
+best-lightweight-vacuums-under-75	duplicate	duplicate of best-lightweight-vacuums-for-seniors-under-100
+best-wheelchairs	duplicate	duplicate of best-wheelchairs-for-seniors
+best-transport-wheelchairs-for-travel	duplicate	duplicate of best-lightweight-transport-wheelchairs (travel chairs are the light folding transport chairs; same candidate pool)
+best-bed-rails	duplicate	duplicate of best-bed-rails-for-seniors (round 01)
+best-bed-rails-for-adults	duplicate	duplicate of best-bed-rails-for-seniors (round 01)
+best-shower-benches	duplicate	duplicate of best-shower-benches-for-seniors (existing)
+best-shower-benches-for-bariatric	duplicate	duplicate of best-heavy-duty-shower-benches (bariatric and heavy duty target the same high-capacity benches)
+best-toilet-safety-rails-for-bariatric	duplicate	duplicate of best-heavy-duty-toilet-safety-rails
+best-pulse-oximeters	duplicate	duplicate of best-pulse-oximeters-for-seniors
+best-pulse-oximeters-for-low-vision	thin	thin: 3 candidates, one is a log book and one a sports-only oximeter; fewer than 4 on-topic
+best-automatic-pill-dispensers-for-seniors	duplicate	duplicate of best-with-alarm-automatic-pill-dispensers (automatic dispensers are alarm dispensers; same intent)
+best-senior-cell-phones-for-seniors	duplicate	duplicate of best-senior-cell-phones
+best-dementia-clocks-for-seniors	duplicate	duplicate of best-dementia-clocks
+best-back-braces-for-seniors	duplicate	duplicate of best-back-braces-for-lower-back-pain (round 02; same FEATOL, Sparthos, FREETOO and MUELLER pool)
+best-leg-massagers	duplicate	duplicate of best-leg-massagers-for-seniors (round 01)
+best-leg-massagers-for-swollen-legs	duplicate	duplicate of best-leg-massagers-for-circulation (round 01; same air compression massagers and intent)
+best-back-massagers-for-chairs	duplicate	duplicate of best-massage-cushions (a chair back massager is a massage seat cushion)
+best-adaptive-clothing	duplicate	duplicate of best-adaptive-clothing-for-seniors
+best-hospital-beds	duplicate	duplicate of best-hospital-beds-for-seniors (round 02)
+best-hospital-beds-for-home	duplicate	duplicate of best-hospital-beds-for-home-care
+best-heavy-duty-hospital-beds	duplicate	duplicate of best-hospital-beds-for-bariatric
+best-hospital-beds-for-caregivers	duplicate	duplicate of best-hospital-beds-for-home-care
+best-hospital-beds-for-small-rooms	thin	only 4 hospital beds in the input and none has a compact or small-room design; the rest are overbed tables, caddies and mattresses
+best-lumbar-supports	duplicate	duplicate of best-lumbar-supports-for-seniors
+best-lumbar-supports-for-back-pain	duplicate	duplicate of best-lumbar-supports-for-seniors (input is back braces and pillows, same intent)
+best-bedside-commodes-for-elderly	duplicate	duplicate of best-bedside-commodes-for-seniors
+best-large-button-phones-for-elderly	duplicate	duplicate of best-large-button-phones-for-seniors (round 01)
+best-magnifying-glasses-for-elderly	duplicate	duplicate of best-magnifying-glasses-for-seniors
+best-reading-glasses-for-elderly	duplicate	duplicate of best-reading-glasses-for-seniors
+best-tens-units-for-elderly	duplicate	duplicate of best-tens-units-for-seniors
+best-knee-braces-for-elderly	duplicate	duplicate of best-knee-braces-for-seniors
+best-neck-massagers-for-elderly	duplicate	duplicate of best-neck-massagers-for-seniors
+best-adaptive-utensils-for-elderly	duplicate	duplicate of best-adaptive-utensils-for-seniors
+best-walking-shoes-for-elderly	duplicate	duplicate of best-walking-shoes-for-seniors (round 01)
+best-electric-bikes-for-elderly	duplicate	duplicate of best-electric-bikes-for-seniors (round 01)
+best-hand-massagers-for-seniors	duplicate	duplicate of best-hand-massagers-for-arthritis (round 01; same hand massager pool and audience)
+best-electric-jar-openers-for-seniors	duplicate	duplicate of best-electric-jar-openers
+best-cooling-pillows-for-seniors	duplicate	duplicate of best-pillows-for-cooling (round 01)
+best-knee-scooters-for-seniors	duplicate	duplicate of best-knee-scooters
+best-pill-organizers-under-15	duplicate	duplicate of best-pill-organizers-for-seniors-under-25
+best-pill-organizers-under-20	duplicate	duplicate of best-pill-organizers-for-seniors-under-25
+best-air-fryers-under-25	duplicate	duplicate of best-air-fryers-for-seniors-under-50
+best-air-fryers-under-35	duplicate	duplicate of best-air-fryers-for-seniors-under-50
+best-cordless-vacuums-under-50	duplicate	duplicate of best-cordless-vacuums-for-seniors-under-100
+best-cordless-vacuums-under-75	duplicate	duplicate of best-cordless-vacuums-for-seniors-under-100
+best-pill-organizers-for-large-print	duplicate	duplicate of best-pill-organizers-for-low-vision (large print is the low-vision feature)
+best-pill-organizers-for-weekly-use	duplicate	duplicate of best-pill-organizers (a weekly 7-day box is the standard pill organizer)
+best-air-fryers	duplicate	duplicate of best-air-fryers-for-seniors
+best-air-fryers-for-one-person	duplicate	duplicate of best-air-fryers-for-small-kitchens (same small-basket fryers)
