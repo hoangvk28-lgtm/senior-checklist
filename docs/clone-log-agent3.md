@@ -355,3 +355,56 @@ Notes:
 - best-back-massagers-for-chairs: sibling best-massage-cushions covers vibration cushions, so this guide leads with strap-on shiatsu units (#1 Snailax shiatsu chair pad B076HWNCP5), with no sibling products.
 - best-leg-massagers-for-swollen-legs: no sibling products; sibling best-leg-massagers-for-circulation is linked in relatedGuides.
 - Several guides are 2,550 to 2,700 words, which is above the 2,500 minimum but under the brief target of 2,900 to 3,100.
+
+## Round 05 batch 3 (2026-12-17)
+
+| slug | status | details |
+|---|---|---|
+| best-hospital-beds | done | 6 products, 3 web searches, 3431 words, metaTitle 41, metaDescription 159 |
+| best-hospital-beds-for-home | done | 6 products, 3 web searches, 3456 words, metaTitle 45, metaDescription 157 |
+| best-heavy-duty-hospital-beds | done | 6 products, 3 web searches, 3216 words, metaTitle 48, metaDescription 154 |
+| best-hospital-beds-for-caregivers | done | 6 products, 3 web searches, 3146 words, metaTitle 45, metaDescription 160 |
+| best-lumbar-supports-for-back-pain | done | 6 products, 3 web searches, 3036 words, metaTitle 42, metaDescription 156 |
+| best-large-button-phones-for-elderly | done | 6 products, 3 web searches, 2821 words, metaTitle 44, metaDescription 157 |
+| best-walking-shoes-for-elderly | done | 6 products, 3 web searches, 2640 words, metaTitle 45, metaDescription 153 |
+| best-electric-bikes-for-elderly | done | 6 products, 3 web searches, 2855 words, metaTitle 46, metaDescription 152 |
+| best-hand-massagers-for-seniors | done | 6 products, 3 web searches, 2524 words, metaTitle 37, metaDescription 155 |
+| best-cooling-pillows-for-seniors | done | 6 products, 3 web searches, 2521 words, metaTitle 39, metaDescription 153 |
+| best-air-fryers-for-one-person | done | 6 products, 3 web searches, 2513 words, metaTitle 42, metaDescription 152 |
+| best-air-fryers-for-easy-use | done | 6 products, 3 web searches, 2519 words, metaTitle 42, metaDescription 152 |
+| best-cordless-vacuums-for-limited-mobility | done | 6 products, 3 web searches, 2510 words, metaTitle 47, metaDescription 157 |
+| best-cordless-vacuums-for-hardwood-floors | done | 6 products, 3 web searches, 2514 words, metaTitle 39, metaDescription 151 |
+| best-bath-mats-for-elderly | done | 6 products, 3 web searches, 2524 words, metaTitle 48, metaDescription 153 |
+| best-wheelchair-cushions-for-elderly | done | 6 products, 3 web searches, 3214 words, metaTitle 42, metaDescription 155 |
+| best-heavy-duty-bedside-commodes | done | 6 products, 3 web searches, 3025 words, metaTitle 43, metaDescription 151 |
+| best-large-button-phones-for-landlines | done | 6 products, 3 web searches, 2858 words, metaTitle 45, metaDescription 158 |
+| best-large-button-phones-for-home | done | 6 products, 3 web searches, 2837 words, metaTitle 42, metaDescription 149 |
+| best-magnifying-glasses-for-reading | done | 6 products, 3 web searches, 2982 words, metaTitle 43, metaDescription 156 |
+| best-adaptive-utensils-for-tremors | done | 6 products, 3 web searches, 2749 words, metaTitle 41, metaDescription 156 |
+| best-slip-on-shoes-for-seniors | done | 6 products, 3 web searches, 2676 words, metaTitle 47, metaDescription 154 |
+
+### Batch 3 notes
+
+- best-hospital-beds: #1 VEICAR B0DTFDT6CP; sibling best-hospital-beds-for-seniors linked, no sibling products
+- best-hospital-beds-for-home: #1 ProHeal home-style B0FY7B8QSJ; VEICAR rotating B0HN52PGBH borrowed from best-hospital-beds input (also in best-hospital-beds-for-elderly input); 2 adjustable bases as closest fits
+- best-heavy-duty-hospital-beds: #1 Tuffcare Century Max B004HIUYMA and ProHeal mattress B0CWVN6WYG borrowed from best-hospital-beds-for-caregivers input; no sibling (bariatric) products
+- best-hospital-beds-for-caregivers: #1 UTGRESE B0HF4M4NTD; distinct lineup from other hospital bed guides; CoolShields positioning pad as caregiver add-on
+- best-lumbar-supports-for-back-pain: #1 TANYOO recliner pillow B0D1QPS871; day-to-night angle; no sibling products
+- best-large-button-phones-for-elderly: #1 VTech SN1127 B0BL2QS8KT; match-by-need angle; no sibling products
+- best-walking-shoes-for-elderly: #1 Easy Spirit Romy B07B9LQ7Z5; no sibling-flagged products; FitVille B0CFXDL1KX also in diabetic-shoes guide (not #1 here)
+- best-electric-bikes-for-elderly: #1 ANCHEER fat tire trike B0H93DNLYS; no sibling-flagged products; Funhang B0G92J1C9Z and TST B0HKJDQ7KC also appear in under-750 guide
+- best-hand-massagers-for-seniors: #1 ALLJOY air compression B0HCBZGQT5; no sibling-flagged products; lineup avoids the arthritis, elderly, home and generic hand massager lineups
+- best-cooling-pillows-for-seniors: #1 Yettbea bamboo set B0GL2763FM; no sibling-flagged products; includes positioning wedge set, head cradle and protector as situation picks
+- best-air-fryers-for-one-person: #1 Cuisinart AIR-80 B0D98WLVTB; no sibling-flagged products; Chefman 2 Qt B0DC11YH4J also appears in low-vision and under-50 guides (not #1)
+- best-air-fryers-for-easy-use: #1 Amazon Basics 6 Qt B0DN5M2KQ7; no sibling-flagged products; lineup has no overlap with the one-person guide written in this batch
+- best-cordless-vacuums-for-limited-mobility: #1 SMOTURE VAC06 B0HKNFYK9F; no sibling-flagged products; no overlap with seniors, arthritis or stairs vacuum lineups
+- best-cordless-vacuums-for-hardwood-floors: #1 Shark PowerPro Flex Pet Plus B0H8W28HSD; no sibling-flagged products (sibling is a lightweight corded-heavy hardwood guide); Dyson V9 B0HGNPTSMT and Shark IZ388H also appear as non-#1 in other vacuum guides
+- best-bath-mats-for-elderly: #1 TEMIR B0BZ3VWX9C; no sibling-flagged products; lineup has no overlap with the eight other bath mat guides
+- best-wheelchair-cushions-for-elderly: #1 AeriGnix B0FQ69QM6Z (also in the gel guide, not the sibling); Zantle B0H7JBFM6R is a separate listing of the sibling Zantle product line; no sibling-flagged ASINs
+- best-heavy-duty-bedside-commodes: #1 Goiqworr B0HG9HNCRF; lineup is the six ASINs the coordinator assigned, none overlaps the bariatric sibling or best-bedside-commodes-for-seniors
+- best-large-button-phones-for-landlines: #1 AT&T Trimline 210 B09R1RKWPM; outage/line-power angle; no sibling products
+- best-large-button-phones-for-home: #1 AT&T BL102-2 B086QB7WZ1; whole-house cordless angle; VTech VG232-4 B0D879BXRS borrowed from landlines input, AT&T BL108-3 B0GFSKDDKL from elderly input
+- best-magnifying-glasses-for-reading: #1 MagniPros B07S598RV5; no overlap with the sibling or other magnifier guides
+- best-adaptive-utensils-for-tremors: #1 BUNMO B07KRRDH77; no overlap with the Parkinsons sibling or the arthritis, seniors and under-N utensil guides
+- best-slip-on-shoes-for-seniors: #1 Merrell Jungle Moc B0000AFX6K; avoids all sibling and under-50 ASINs and the walking-shoes-for-elderly lineup
+- Every slug in this batch had exactly 3 WebSearch calls, 66 in total. No slug was skipped and none needs user attention.
