@@ -180,3 +180,6 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-leg-massagers-for-seniors-under-100 | done | 6 products; 3 pooled from other leg massager inputs (own input had 4 under cap, one a vibration foot plate); maker medical claims not repeated |
 | best-back-massagers-for-seniors-under-50 | done | 6 products; massage gun included only as caregiver-use pick with cautions; Mo Cuishle and second massage gun left out |
 | best-adaptive-clothing-for-seniors-under-50 | done | 6 products; Aylashine bedridden velcro set and duplicate Silverts open-back pieces left out |
+| best-lumbar-supports-for-seniors-under-25 | done | 6 products; 5 pooled from other lumbar inputs (own input had 1 usable pillow plus braces and a heat strap) |
+| best-zero-gravity-chairs-for-seniors-under-100 | done | 6 products; 4 pooled; massage, heated and 2-pack chairs left out, DUMOS left out (same listing as NEWBULIG) |
+| best-lightweight-vacuums-for-seniors-under-100 | done | 6 products, all pooled; own input was bath mats only (off-topic) |
