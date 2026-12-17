@@ -136,3 +136,7 @@
 | best-video-calling-devices-for-seniors | done | 5 devices; Meta Portal models left out (discontinued line); camera units need consent note |
 | best-binoculars-for-seniors | done | 6 pairs; 20x and higher models left out (too shaky by hand) |
 | best-knee-scooters | done | 5 products; iWALK hands-free crutch excluded (maker says not recommended for elderly) |
+| best-gel-wheelchair-cushions | done | 6 products; comfort cushions, clinician note for pressure injuries; avoided ASINs used in seat-cushions-for-wheelchairs |
+| best-sewing-machines-for-elderly | done | 6 products; hand-held machines and SE700 embroidery left out |
+| best-paraffin-wax-baths-for-arthritis | done | 6 products; no treatment claims, safety note for neuropathy/diabetes |
+| best-mattress-toppers-for-arthritis | done | 6 products; pool split with memory-foam-mattress-toppers to avoid overlap |
