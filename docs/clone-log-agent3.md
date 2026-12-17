@@ -145,3 +145,14 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-otc-hearing-aids-under-150 | done | 6 sets in varied styles, none shared with under-100 or the existing hearing aid guides (5 pooled from other hearing aid inputs); left out a set marketed for severe loss |
 | best-mattresses-under-100 | done | 5 mattresses (1 full hybrid, 4 thin twins); only these were real mattresses under the cap; a floor futon and a mattress pad in the input left out |
 | best-mattresses-under-150 | done | 5 mattresses (2 hybrids, 3 foam), none shared with under-100 (4 pooled from under-100 and mattresses-for-elderly inputs); truck-bed air mattress, wedges and support pads in input left out |
+| best-recliners-under-100 | done | 4 recliners (only 4 real recliners under the cap); cushions, covers, floor pads and sheepskin in input left out |
+| best-mothers-day-gifts-for-seniors | skip | duplicate of best-gifts-for-elderly-mom |
+| best-fathers-day-gifts-for-seniors | skip | duplicate of best-gifts-for-elderly-dad |
+| best-retirement-gifts-for-seniors | skip | duplicate of best-gifts-for-retirees |
+| best-birthday-gifts-for-grandma | skip | duplicate of best-gifts-for-grandma |
+| best-mothers-day-gifts-for-grandma | skip | duplicate of best-gifts-for-grandma |
+| best-retirement-gifts-for-grandma | skip | duplicate of best-gifts-for-retirees |
+| best-grandparents-day-gifts-for-grandma | skip | duplicate of best-gifts-for-grandma |
+| best-christmas-gifts-for-seniors | done | 6 gifts; a profanity-titled password logbook and a chocolate basket in the input left out |
+| best-birthday-gifts-for-seniors | done | 6 products; ageist memory gag items left out |
+| best-valentines-day-gifts-for-seniors | done | 6 products; non-grip fuzzy socks left out (slip risk) |
