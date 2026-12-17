@@ -157,3 +157,7 @@
 | best-sit-to-stand-aids-for-elderly | done | 4 rolling stand assist lifts + 2 couch/freestanding handles |
 | best-with-handles-gait-belts | done | 5 belts + 1 vest; Medical king (unverified 500 lb claim) and handle-less COW&COW excluded |
 | best-lightweight-stand-mixers | done | 6 compact and 2-in-1 mixers; full-size KitchenAid, commercial and 6+ qt mixers excluded; only Kitchen in the Box publishes weight |
+| best-wedge-leg-elevation-pillows | done | 6 wedges; MEGCXIT (looks identical to BIEEZZK) left out |
+| best-weighted-eye-masks | done | 6 masks; categorySlug set to comfort-daily-living (input said health-monitoring); nodpod survey stats not repeated |
+| best-ottomans-for-recliners | skip | pool is 12 recliner-plus-ottoman chair sets, no standalone ottomans; overlaps existing recliner guides |
+| best-bath-long-handled-sponges-for-seniors | done | 5 sponges + 1 brush (Backski, flagged as a brush alternative) |
