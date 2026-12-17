@@ -132,3 +132,10 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-canes-for-seniors-under-50 | done | 6 canes, upper band of budget (HurryCane and KingPavonini dual-handle from canes-for-elderly input; no overlap with canes-under-35 or under-25) |
 | best-canes-under-35 | done | 6 canes pooled from round-03 cane inputs (own input mostly wooden or novelty canes); no overlap with under-50 or under-25 |
 | best-canes-under-25 | done | 6 canes pooled from round-03 cane inputs (own input was off-topic: candy canes, books, props); no overlap with under-35 or under-50 |
+| best-medical-alert-systems-for-seniors-under-100 | done | 6 products by device price: 2 professionally monitored, 2 family-direct cellular, 2 no-fee pagers (ADT, Medical Guardian and CallToU intercom pooled from other medical alert inputs) |
+| best-medical-alert-systems-under-50 | done | 5 no-fee caregiver alert systems (no monitored system exists under the cap; guide says so plainly; listings titled with another brand's name are named by their own brand) |
+| best-reacher-grabbers-for-seniors-under-25 | done | 6 reachers (EZPIK and DMI already in best-reacher-grabbers-for-seniors and over the cap left out) |
+| best-magnifying-glasses-for-seniors | done | 6 handheld magnifiers (2 page, 4 round); no overlap with best-magnifying-glasses-for-coins |
+| best-reading-glasses-for-seniors | done | 6 readers (multi-packs, metal, screen, progressive, high power); JMH magnifier in input left out as off-topic |
+| best-knee-braces-for-seniors | done | 6 supports (3 wraparounds, 2 sleeves, 1 gentle warmer); knee massager left out as off-topic |
+| best-adaptive-utensils-for-seniors | done | 6 picks: wide, weighted, foam, bendable, strapped sets plus foam tubing for own cutlery |
