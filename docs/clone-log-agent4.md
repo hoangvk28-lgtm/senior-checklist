@@ -252,3 +252,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-garden-kneelers-for-gardening | skipped | duplicate of best-garden-kneelers (0 searches) |
 | best-garden-kneelers-for-arthritis | done, 6 products | 2 searches; no overlap with best-garden-kneelers or the existing -for-seniors guide |
 | best-garden-kneelers-for-knee-pain | done, 6 products | 2 searches; VEVOR 11in listing has conflicting capacity, lower used |
+| best-travel-pillows-for-seniors | done, 6 products | 2 searches |
