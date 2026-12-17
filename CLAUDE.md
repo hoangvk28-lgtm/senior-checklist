@@ -56,3 +56,8 @@ The writer briefs in `docs/BEST-GUIDE-*.md` and the `scripts/clone/*` round tool
 ## Deploy rule (2026-12-15, per user)
 - Production deploys only from `main`, pushed ONCE when a whole round is finished and verified. Never push `main` piecemeal.
 - No Cloudflare preview builds: every commit pushed to any non-main branch must start its message with `[skip ci]`, and push branches as rarely as possible (once at the end of a task).
+
+## No-skip rule for requeued topics (2026-12-17, per user)
+- Topics listed in `docs/rounds/skipped-topics.tsv` were skipped in rounds 01 to 04 as duplicates or thin. The user has reviewed them and says they are implementable and that the data supplied is sufficient. Once a topic is requeued (round 05 onward, see `docs/rounds/round-05-writer-prompt.md`), writers and Duet MUST write it. Do not mark `skip`, do not log "duplicate of" or "thin data", do not drop it.
+- Handle overlap by differentiation, not skipping: different angle, different primary pick, mostly different lineup (`inSiblingGuide` products at most once and never #1), different title and meta wording, sibling linked in `relatedGuides`. Handle thin data by more `scripts/clone/search.mjs` queries, then the closest genuinely adjacent products.
+- If a topic truly cannot be written, report the slug to the user as "needs user attention". Never skip it silently.
