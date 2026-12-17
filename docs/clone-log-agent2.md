@@ -44,3 +44,128 @@
 | best-walk-in-tubs-for-seniors | done | 6 products; Quick Tub conversion kit dropped (not a tub); left and right drain or door twins, the ANZZI 30 x 53 pair, the 12-jet ANZZI 27 x 53 and the FerdY 55 x 33 whirlpool listings dropped to keep the lineup varied |
 | best-medical-alert-systems-with-no-monthly-fee | done | 5 products; TurboSense caregiver pager kept and flagged in copy as slightly off-topic (alerts someone in the home only, does not call 911 or a phone); SmartGo 911 dropped as near-duplicate of 911 Help Now; PRNBRH pagers and extra ATS dialers dropped |
 | best-hemi-walkers | done | 5 products; rollators and the Support Way wheeled cane dropped (off-topic) |
+
+## Round 03
+
+| slug | status | note |
+|---|---|---|
+| best-gifts-for-new-retirees | skip | duplicate of best-gifts-for-retirees |
+| best-gifts-for-grandparents-living-far-away | skip | duplicate of best-gifts-for-long-distance-grandparents |
+| best-gifts-for-seniors-in-memory-care | skip | duplicate of best-gifts-for-seniors-with-dementia |
+| best-gifts-for-seniors-who-are-hard-to-shop-for | skip | duplicate of best-gifts-for-seniors-who-have-everything |
+| best-grab-bars-for-elderly | skip | duplicate of best-grab-bars-for-seniors (round 01) |
+| best-bidet-toilet-seats-for-elderly | skip | duplicate of best-bidet-toilet-seats-for-seniors |
+| best-blood-pressure-monitors-for-elderly | skip | duplicate of best-blood-pressure-monitors-for-seniors |
+| best-otc-hearing-aids-for-elderly | skip | duplicate of best-otc-hearing-aids-for-seniors (round 01) |
+| best-tablets-for-elderly | skip | duplicate of best-tablets-for-seniors (round 01) |
+| best-heating-pads-for-elderly | skip | duplicate of best-heating-pads-for-seniors |
+| best-jar-openers-for-elderly | skip | duplicate of best-jar-openers-for-seniors (round 01) |
+| best-mattresses-for-elderly | skip | duplicate of best-mattresses-for-seniors (round 01) |
+| best-pillows-for-elderly | skip | duplicate of best-pillows-for-seniors |
+| best-seat-cushions-for-elderly | skip | duplicate of best-seat-cushions-for-seniors |
+| best-lift-recliners-for-seniors | skip | duplicate of best-power-lift-recliners-for-seniors (and best-lift-chairs-for-elderly) |
+| best-toilet-safety-rails-for-seniors | skip | duplicate of best-toilet-safety-rails (round 01) |
+| best-pulse-oximeters-for-seniors | skip | duplicate of best-pulse-oximeters-for-home (round 01) |
+| best-recliners-for-seniors-under-200 | skip | duplicate of best-recliners-under-200 (round 01) |
+| best-raised-toilet-seats-for-bariatric | skip | duplicate of best-heavy-duty-raised-toilet-seats |
+| best-gifts-for-seniors-who-cant-leave-the-house | skip | input has only 2 candidates, neither on-topic (fewer than 4) |
+| best-gifts-for-seniors-who-are-tech-averse | skip | input has 0 candidates |
+| best-pillows-for-seniors-under-25 | skip | input has only 2 candidates (fewer than 4) |
+| best-weighted-blankets-for-seniors | skip | duplicate of best-weighted-blankets (round 01) |
+| best-back-massagers-for-seniors | skip | duplicate of best-back-massagers (round 01) |
+| best-lightweight-vacuums-for-seniors | skip | duplicate of best-lightweight-vacuums (earlier in round 03 list) |
+| best-rollators-under-75 | skip | input has only 2 candidates (fewer than 4) |
+| best-walkers | skip | duplicate of best-walkers-for-seniors (round 01) |
+| best-pill-organizers-for-seniors | skip | duplicate of best-pill-organizers (earlier in round 03 list) |
+| best-walkers-under-50 | skip | input has no walker under the cap (only one rollator over $50, bags and seat covers); fewer than 4 on-topic |
+| best-walkers-under-75 | skip | input is mostly off-topic (books, TV stand, hoodies); only 1 walker under the cap |
+| best-rollators-under-50 | skip | input is rollator bags and seat covers only; no rollator under the cap |
+| best-shower-chairs-under-25 | skip | only 2 candidates under the cap (two near identical folding stools); fewer than 4 |
+| best-grab-bars-under-25 | skip | only 1 candidate under the cap; fewer than 4 |
+| best-grab-bars-under-35 | skip | only 2 candidates under the cap; fewer than 4 |
+| best-raised-toilet-seats-under-25 | skip | no candidate under the cap |
+| best-tablets-under-75 | skip | input has no tablet under the cap (only mounts, cables and pill tablets) |
+| best-compression-socks-under-15 | skip | only 3 candidates under the cap; fewer than 4 |
+| best-foot-massagers-under-25 | skip | only 2 candidates under the cap (a roller and an EMS pad); fewer than 4 |
+| best-foot-massagers-under-35 | skip | only 2 foot massagers under the cap; fewer than 4 |
+| best-mattresses-for-seniors-under-200 | skip | input has 1 mattress under the cap; rest are beds over the cap or accessories |
+| best-pillows-under-15 | skip | input is off topic (pool pillows, pillowcases, bolsters); no bed pillow under the cap |
+| best-raised-toilet-seats-for-after-knee-surgery | skip | duplicate of best-raised-toilet-seats-for-after-hip-replacement (same post surgery raised seat need and candidates) |
+| best-gifts-for-seniors-in-assisted-living | done | 6 products |
+| best-gifts-for-seniors-in-wheelchairs | done | 6 products; stroller cup holder is a loose fit for the topic |
+| best-gifts-for-bedridden-seniors | done | 6 products |
+| best-gifts-for-seniors-with-arthritis | done | 6 products |
+| best-gifts-for-seniors-with-low-vision | done | 6 products |
+| best-gifts-for-seniors-with-hearing-loss | done | 6 products; input was almost only hearing devices |
+| best-gifts-for-seniors-who-live-alone | done | 6 products |
+| best-gifts-for-retired-couples | done | 6 products |
+| best-gifts-for-retirees | done | 6 products |
+| best-gifts-for-widows | done | 6 products |
+| best-gifts-for-widowers | done | 6 products |
+| best-gifts-for-aunts | done | 6 products |
+| best-gifts-for-uncles | done | 6 products; gag items in input dropped |
+| best-gifts-for-mother-in-law | done | 6 products |
+| best-gifts-for-father-in-law | done | 6 products |
+| best-gifts-for-hospice-patients | done | 6 products |
+| best-gifts-for-seniors-after-surgery | done | 6 products; crochet dog is a novelty pick |
+| best-gifts-for-seniors-with-parkinsons | done | 6 products; vibration ball included with caveat, no health claim |
+| best-gifts-for-seniors-who-love-gardening | done | 6 products |
+| best-gifts-for-seniors-who-love-reading | done | 6 products; input had no book lights or magnifiers |
+| best-gifts-for-seniors-who-love-puzzles | done | 6 products |
+| best-gifts-for-seniors-who-love-cooking | done | 6 products |
+| best-gifts-for-seniors-who-love-crafts | done | 5 products |
+| best-gifts-for-seniors-who-love-birds | done | 6 products; no feeders or binoculars in input; trivia and bird themed items |
+| best-gifts-for-seniors-who-love-music | done | 6 products |
+| best-gifts-for-seniors-who-love-tv | done | 6 products |
+| best-gifts-for-seniors-who-love-the-outdoors | done | 5 products; kneeler is a garden item |
+| best-gifts-for-long-distance-grandparents | done | 6 products |
+| best-gifts-for-seniors-with-diabetes | done | 6 products |
+| best-gifts-for-seniors-with-cold-hands | done | 6 products |
+| best-gifts-for-seniors-on-a-budget | done | 6 products |
+| best-canes-for-seniors | done | 6 products |
+| best-medical-alert-systems-for-seniors | done | 6 products |
+| best-walkers-for-seniors-under-100 | done | 6 products; lineup mixes a standard walker with rollators |
+| best-rollators-for-seniors-under-100 | done | 5 products |
+| best-shower-chairs-for-seniors-under-50 | done | 6 products |
+| best-grab-bars-for-seniors-under-50 | done | 6 products; includes a suction balance only handle, flagged in copy |
+| best-raised-toilet-seats-for-seniors-under-50 | done | 6 products |
+| best-bidet-toilet-seats-for-seniors-under-100 | done | 6 products |
+| best-blood-pressure-monitors-for-seniors-under-50 | done | 6 products |
+| best-tablets-for-seniors-under-100 | done | 4 products; input only no name budget Android tablets; listed RAM includes virtual memory |
+| best-heating-pads-for-seniors-under-25 | done | 5 products |
+| best-compression-socks-for-seniors-under-25 | done | 6 products |
+| best-foot-massagers-for-seniors-under-50 | done | 4 products; only 4 distinct under the cap; one sparse listing |
+| best-jar-openers-for-seniors-under-25 | done | 6 products |
+| best-seat-cushions-for-seniors-under-50 | done | 6 products |
+| best-wheelchairs-for-seniors | done | 6 products |
+| best-adaptive-clothing-for-seniors | done | 6 products |
+| best-lumbar-supports-for-seniors | done | 6 products; recliner sets include seat cushions |
+| best-mobility-scooters-for-seniors-under-750 | done | 6 products; one scooter is 4 piece, not folding |
+| best-lift-chairs-for-seniors-under-750 | done | 5 products; mixes 3 power lift recliners with 2 floor lifts; input had only 3 recliners |
+| best-shower-chairs-under-35 | done | 4 products; only 4 under the cap |
+| best-raised-toilet-seats-under-35 | done | 6 products |
+| best-bidet-toilet-seats-under-50 | done | 6 products |
+| best-bidet-toilet-seats-under-75 | done | 6 products |
+| best-blood-pressure-monitors-under-25 | done | 6 products |
+| best-blood-pressure-monitors-under-35 | done | 6 products |
+| best-otc-hearing-aids-for-seniors-under-200 | done | 6 products |
+| best-tablets-under-50 | done | 6 products; all 7 inch no name Android tablets; RAM includes virtual memory |
+| best-heating-pads-under-15 | done | 6 products; one cordless wrap with vibration |
+| best-heating-pads-under-20 | done | 6 products |
+| best-compression-socks-under-20 | done | 6 products |
+| best-jar-openers-under-15 | done | 6 products |
+| best-jar-openers-under-20 | done | 6 products |
+| best-pillows-under-20 | done | 5 products; two picks are the same JOLLYVOGUE fill (set of 2 firm and single) |
+| best-seat-cushions-under-25 | done | 4 products; only 4 real seat cushions under the cap (one car pad); thin car cover dropped |
+| best-seat-cushions-under-35 | done | 4 products; only 4 under the cap |
+| best-walkers-for-arthritis | done | 6 products; no forearm platform walkers in input; picks chosen for easy brakes, grips and weight |
+| best-shower-chairs-for-small-showers | done | 6 products |
+| best-grab-bars-for-toilets | done | 6 products |
+| best-heavy-duty-raised-toilet-seats | done | 6 products; soundfuse and HOMLAND frames share dimensions |
+| best-raised-toilet-seats-for-after-hip-replacement | done | 6 products |
+| best-bidet-toilet-seats-for-arthritis | done | 6 products |
+| best-blood-pressure-monitors-for-large-arms | done | 6 products |
+| best-otc-hearing-aids-for-mild-hearing-loss | done | 6 products |
+| best-otc-hearing-aids-for-moderate-hearing-loss | done | 6 products; Cearvol listing says mild to moderately severe; copy keeps to OTC range |
+| best-otc-hearing-aids-for-small-ears | done | 6 products |
+| best-otc-hearing-aids-for-tv-watching | done | 6 products; top pick and one other are sound amplifiers, labeled as such |

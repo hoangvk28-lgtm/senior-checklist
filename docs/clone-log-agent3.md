@@ -52,3 +52,134 @@ Scope: docs/rounds/round-02-agent3.txt (13 slugs), written by agent B on branch 
 | best-non-electric-bidet-toilet-seats | done | 6 products (bidet attachments LUXE NEO 120 and CLEAR REAR dropped as not seats; duplicate round and size variants dropped) |
 | best-warm-water-bidet-toilet-seats | skip | duplicate of best-electric-bidet-toilet-seats (warm water seats are the heated electric seats that guide covers; same XCQQ S9BL and KEETO B01V candidates, plus Brondell Swash already in best-bidet-toilet-seats) |
 | best-upper-arm-blood-pressure-monitors | skip | duplicate of best-blood-pressure-monitors (round 01 guide is all upper arm models with the same iHealth Track and OMRON Bronze, Iron and Platinum candidates) |
+
+## Round 03
+
+Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3. Duplicate check against docs/rounds/round-03-slugs.txt and guides already in data/guides/. search.mjs not run (no .env.local). For under-N guides every product's listing price in the round 03 inputs is at or below the cap; where a slug's own input was thin, in-budget items were taken from other round 03 inputs (noted per row).
+
+| slug | status | note |
+|---|---|---|
+| best-tablets | skip | duplicate of best-tablets-for-seniors (existing guide) |
+| best-tablets-for-low-vision | skip | input has no tablets (low vision paper, eye vitamins, screen magnifiers) |
+| best-tablets-for-dementia | skip | only 3 tablets in input; rest are prescription drug listings, a dog supplement and a sorting toy |
+| best-tablets-for-simple-use | skip | only 1 tablet (GrandPad, already in best-tablets-for-seniors); rest are cleaning tablets |
+| best-tablets-for-first-time-users | skip | no adult tablets in input (manuals, kids learning toys) |
+| best-jar-openers-for-weak-hands | skip | duplicate of best-jar-openers-for-arthritis (same intent and candidates) |
+| best-jar-openers-for-stuck-lids | skip | duplicate of best-jar-openers-for-seniors (general jar opener intent, same Otstar, OXO and Oleex candidates) |
+| best-jar-openers-for-parkinsons | skip | duplicate of best-jar-openers-for-one-handed-use (tremor needs are met by the same one-handed and electric openers; input holds only the arthritis list) |
+| best-mattresses | skip | duplicate of best-mattresses-for-seniors (existing guide) |
+| best-pillows | skip | duplicate of best-pillows-for-seniors (earlier in round 03 list) |
+| best-pillows-for-neck-pain | skip | duplicate of best-orthopedic-pillows (existing cervical pillow guide with the same Royal Therapy, Mellow and CosBed candidates) |
+| best-seat-cushions | skip | duplicate of best-seat-cushions-for-seniors (earlier in round 03 list) |
+| best-seat-cushions-for-tailbone-pain | skip | duplicate of best-coccyx-cushions-for-tailbone-pain (earlier in round 03 list) |
+| best-canes-for-elderly | skip | duplicate of best-canes-for-seniors |
+| best-medical-alert-systems-for-elderly | skip | duplicate of best-medical-alert-systems-for-seniors |
+| best-reacher-grabbers-for-elderly | skip | duplicate of best-reacher-grabbers-for-seniors (existing guide) |
+| best-bedside-commodes-for-seniors | skip | duplicate of best-bedside-commodes (existing guide) |
+| best-tens-units-for-seniors | skip | duplicate of best-tens-units (earlier in round 03 list) |
+| best-neck-massagers-for-seniors | skip | duplicate of best-neck-massagers (earlier in round 03 list) |
+| best-mobility-scooters-under-300 | skip | only 1 scooter in the input lists at or below the cap |
+| best-mobility-scooters-under-500 | skip | no scooter in the input lists at or below the cap |
+| best-shower-benches-for-seniors-under-50 | skip | in-budget items are shower chairs plus one bamboo stool; that lineup is best-shower-chairs-for-seniors-under-50 (earlier in round 03 list); every transfer bench is over the cap |
+| best-medical-alert-systems-under-75 | skip | duplicate of best-medical-alert-systems-for-seniors-under-100 (identical in-budget pool) |
+| best-fathers-day-gifts-for-grandma | skip | off-topic keyword (Father's Day gifts are not bought for grandmothers) |
+| best-wheelchairs-for-elderly | skip | duplicate of best-wheelchairs-for-seniors |
+| best-transport-wheelchairs-for-elderly | skip | duplicate of best-transport-wheelchairs-for-seniors (existing guide) |
+| best-bed-rails-for-elderly | skip | duplicate of best-bed-rails-for-seniors (existing guide) |
+| best-shower-benches-for-elderly | skip | duplicate of best-shower-benches-for-seniors (existing guide) |
+| best-toilet-safety-rails-for-elderly | skip | duplicate of best-toilet-safety-rails-for-seniors |
+| best-pulse-oximeters-for-elderly | skip | duplicate of best-pulse-oximeters-for-seniors |
+| best-weighted-blankets-for-elderly | skip | duplicate of best-weighted-blankets-for-seniors |
+| best-leg-massagers-for-elderly | skip | duplicate of best-leg-massagers-for-seniors (existing guide) |
+| best-back-massagers-for-elderly | skip | duplicate of best-back-massagers-for-seniors |
+| best-adaptive-clothing-for-elderly | skip | duplicate of best-adaptive-clothing-for-seniors |
+| best-hospital-beds-for-elderly | skip | duplicate of best-hospital-beds-for-seniors (existing guide) |
+| best-lumbar-supports-for-elderly | skip | duplicate of best-lumbar-supports-for-seniors |
+| best-lightweight-vacuums-for-elderly | skip | duplicate of best-lightweight-vacuums-for-seniors |
+| best-patient-lifts-for-seniors | skip | duplicate of best-patient-lifts (existing guide) |
+| best-transfer-benches-for-seniors | skip | duplicate of best-transfer-benches-for-elderly |
+| best-bath-mats-for-seniors | skip | duplicate of best-non-slip-bath-mats |
+| best-wheelchair-cushions-for-seniors | skip | duplicate of best-seat-cushions-for-wheelchairs (existing guide) |
+| best-christmas-gifts-for-elderly | skip | duplicate of best-christmas-gifts-for-seniors |
+| best-birthday-gifts-for-elderly | skip | duplicate of best-birthday-gifts-for-seniors |
+| best-mothers-day-gifts-for-elderly | skip | duplicate of best-mothers-day-gifts-for-seniors |
+| best-fathers-day-gifts-for-elderly | skip | duplicate of best-fathers-day-gifts-for-seniors |
+| best-valentines-day-gifts-for-elderly | skip | duplicate of best-valentines-day-gifts-for-seniors |
+| best-thanksgiving-gifts-for-elderly | skip | duplicate of best-thanksgiving-gifts-for-seniors |
+| best-get-well-gifts-for-elderly | skip | duplicate of best-get-well-gifts-for-seniors |
+| best-sympathy-gifts-for-elderly | skip | duplicate of best-sympathy-gifts-for-seniors |
+| best-housewarming-gifts-for-elderly | skip | duplicate of best-housewarming-gifts-for-seniors |
+| best-easter-gifts-for-elderly | skip | duplicate of best-easter-gifts-for-seniors |
+| best-retirement-gifts-for-elderly | skip | duplicate of best-retirement-gifts-for-seniors |
+| best-anniversary-gifts-for-elderly | skip | duplicate of best-anniversary-gifts-for-seniors |
+| best-grandparents-day-gifts-for-elderly | skip | duplicate of best-grandparents-day-gifts-for-seniors |
+| best-hanukkah-gifts-for-elderly | skip | duplicate of best-hanukkah-gifts-for-seniors |
+| best-new-years-gifts-for-elderly | skip | duplicate of best-new-years-gifts-for-seniors |
+| best-otc-hearing-aids-for-restaurants | done | 6 products (Atom One with dials, Flaygo, TTQ and Auiioes left out: no crowd or restaurant setting stated) |
+| best-tablets-for-video-calls | done | 5 products (Meta Portal dropped: not a tablet; kids tablets, ECOPAD 2MP camera, stand dropped) |
+| best-heating-pads-for-arthritis | done | 6 products (joint wraps, hand warmers, one flat pad; RENPHO already in two heating pad guides left out) |
+| best-heating-pads-for-shoulder-pain | done | 5 products (Comfytemp, iDOO and MISSVIVI already in best-heating-pads-for-neck-pain left out) |
+| best-compression-socks-for-diabetics | done | 5 products (athletic copper and nurse compression packs dropped; BraceAbility kept with note on its inconsistent pressure claim) |
+| best-jar-openers-for-arthritis | done | 6 products (ReneeChef from weak-hands input, Regent pads from parkinsons input; OXO and Otstar listings already in best-jar-openers-for-seniors left out) |
+| best-jar-openers-for-one-handed-use | done | 6 products (electric, two under-cabinet, countertop wedge, two sticky mat sets; Kinsman SoloGrip dropped: no listing data) |
+| best-air-fryers-for-seniors | done | 6 products (dial, window, slim and 6 qt picks; Chefman duplicates of the same design left out) |
+| best-mattresses-for-back-pain | done | 6 hybrids (EGOHOME queen left out: same design as the king already in two mattress guides) |
+| best-mattresses-for-hip-pain | done | 6 products: 4 hybrids (REGOSS and Brezora from side-sleepers input) plus 2 toppers as a budget alternative |
+| best-mattresses-for-side-sleepers | done | 6 mattresses (REGOSS and Brezora used in hip-pain guide left out to avoid repeats) |
+| best-pillows-for-side-sleepers | done | 6 products incl. Contour Legacy knee pillow (Cozyplayer, CosBed and Mellow already in best-orthopedic-pillows left out) |
+| best-seat-cushions-for-long-sitting | done | 5 gel cushions (Cushion Lab, TushGuard foam, OMCOZY, CushZone and SitCushion already in office-chair or sciatica guides left out) |
+| best-cordless-vacuums-for-seniors | done | 6 cordless models (corded Bissell 2033M and Dyson V10 left out) |
+| best-canes-for-seniors-under-50 | done | 6 canes, upper band of budget (HurryCane and KingPavonini dual-handle from canes-for-elderly input; no overlap with canes-under-35 or under-25) |
+| best-canes-under-35 | done | 6 canes pooled from round-03 cane inputs (own input mostly wooden or novelty canes); no overlap with under-50 or under-25 |
+| best-canes-under-25 | done | 6 canes pooled from round-03 cane inputs (own input was off-topic: candy canes, books, props); no overlap with under-35 or under-50 |
+| best-medical-alert-systems-for-seniors-under-100 | done | 6 products by device price: 2 professionally monitored, 2 family-direct cellular, 2 no-fee pagers (ADT, Medical Guardian and CallToU intercom pooled from other medical alert inputs) |
+| best-medical-alert-systems-under-50 | done | 5 no-fee caregiver alert systems (no monitored system exists under the cap; guide says so plainly; listings titled with another brand's name are named by their own brand) |
+| best-reacher-grabbers-for-seniors-under-25 | done | 6 reachers (EZPIK and DMI already in best-reacher-grabbers-for-seniors and over the cap left out) |
+| best-magnifying-glasses-for-seniors | done | 6 handheld magnifiers (2 page, 4 round); no overlap with best-magnifying-glasses-for-coins |
+| best-reading-glasses-for-seniors | done | 6 readers (multi-packs, metal, screen, progressive, high power); JMH magnifier in input left out as off-topic |
+| best-knee-braces-for-seniors | done | 6 supports (3 wraparounds, 2 sleeves, 1 gentle warmer); knee massager left out as off-topic |
+| best-adaptive-utensils-for-seniors | done | 6 picks: wide, weighted, foam, bendable, strapped sets plus foam tubing for own cutlery |
+| best-lift-chairs-under-300 | done | 6 power lift recliners all under the cap when checked (2 pooled from power-lift-recliners and heavy-duty inputs); office chairs and mechanic creepers in input left out as off-topic |
+| best-lift-chairs-under-500 | done | 6 lift recliners under the cap when checked, none shared with under-300 (4 pooled from other lift chair and recliner inputs); office chair and floor lifts in input left out |
+| best-otc-hearing-aids-under-100 | done | 5 rechargeable sets; left out Audien and LAMYOO (already in other hearing aid guides), a set marketed for severe loss, and a near-identical duplicate listing |
+| best-otc-hearing-aids-under-150 | done | 6 sets in varied styles, none shared with under-100 or the existing hearing aid guides (5 pooled from other hearing aid inputs); left out a set marketed for severe loss |
+| best-mattresses-under-100 | done | 5 mattresses (1 full hybrid, 4 thin twins); only these were real mattresses under the cap; a floor futon and a mattress pad in the input left out |
+| best-mattresses-under-150 | done | 5 mattresses (2 hybrids, 3 foam), none shared with under-100 (4 pooled from under-100 and mattresses-for-elderly inputs); truck-bed air mattress, wedges and support pads in input left out |
+| best-recliners-under-100 | done | 4 recliners (only 4 real recliners under the cap); cushions, covers, floor pads and sheepskin in input left out |
+| best-mothers-day-gifts-for-seniors | skip | duplicate of best-gifts-for-elderly-mom |
+| best-fathers-day-gifts-for-seniors | skip | duplicate of best-gifts-for-elderly-dad |
+| best-retirement-gifts-for-seniors | skip | duplicate of best-gifts-for-retirees |
+| best-birthday-gifts-for-grandma | skip | duplicate of best-gifts-for-grandma |
+| best-mothers-day-gifts-for-grandma | skip | duplicate of best-gifts-for-grandma |
+| best-retirement-gifts-for-grandma | skip | duplicate of best-gifts-for-retirees |
+| best-grandparents-day-gifts-for-grandma | skip | duplicate of best-gifts-for-grandma |
+| best-christmas-gifts-for-seniors | done | 6 gifts; a profanity-titled password logbook and a chocolate basket in the input left out |
+| best-birthday-gifts-for-seniors | done | 6 products; ageist memory gag items left out |
+| best-valentines-day-gifts-for-seniors | done | 6 products; non-grip fuzzy socks left out (slip risk) |
+| best-thanksgiving-gifts-for-seniors | done | 6 products; bulk party favors, graduation tumbler and gag snack left out |
+| best-get-well-gifts-for-seniors | done | 6 products; candle left out (fire risk with oxygen), GiftPeak candle flagged |
+| best-sympathy-gifts-for-seniors | done | 6 products; mom-only memorial ornaments and butterfly left out (suit adult children, not a grieving senior) |
+| best-housewarming-gifts-for-seniors | done | 6 products; candles with flame, crystal tree and crochet toast left out; grinder pooled from own input |
+| best-easter-gifts-for-seniors | done | 6 products; back scratcher bulk packs, fidget board and graduation sign left out |
+| best-anniversary-gifts-for-seniors | done | 6 products; 5th/15th anniversary items, stocking stuffers and scented candles left out |
+| best-grandparents-day-gifts-for-seniors | done | 6 products; old folks joke book and wine-themed retirement day clock left out |
+| best-hanukkah-gifts-for-seniors | done | 6 products; Christmas-style ornaments, bulk tumbler sets and candles left out |
+| best-new-years-gifts-for-seniors | done | 6 products; own input mostly graduation and college items (left out); birthday board and calendar clock pooled |
+| best-christmas-gifts-for-grandma | done | 6 products; no overlap with the seniors Christmas guide; necklace (clasp) and 40 oz tumbler left out |
+| best-valentines-day-gifts-for-grandma | done | 6 products; necklaces with roses, ice cream spoon and cutting board left out |
+| best-thanksgiving-gifts-for-grandma | done | 6 products; necklace set, 40 oz tumbler and Christmas wind chimes left out |
+| best-get-well-gifts-for-grandma | done | 6 products; stone bracelet (healing claims) and items already used in the seniors guide left out |
+| best-sympathy-gifts-for-grandma | skip | duplicate of best-sympathy-gifts-for-seniors / best-gifts-for-widows; own input is loss-of-grandma memorials for grandchildren (off-audience) |
+| best-housewarming-gifts-for-grandma | done | 6 products; necklace, healing-stone bracelet, candle set and Mimi towels left out |
+| best-easter-gifts-for-grandma | done | 6 products; cross bracelet (stone energy claims), gift sets with candles, 40 oz tumbler left out |
+| best-anniversary-gifts-for-grandma | done | 5 products; joke candle about grandpa, rose necklaces, cross necklace, keychain and boards already used elsewhere left out |
+| best-bed-rails-for-seniors-under-100 | done | 6 products; includes one fold-down guard rail with care-team caveat |
+| best-toilet-safety-rails-for-seniors-under-50 | done | 5 products; Medical king frame left out (same design as Lianjindun) |
+| best-pulse-oximeters-for-seniors-under-25 | done | 5 products; Zacurate 500 Series left out (same as 500DL) |
+| best-weighted-blankets-for-seniors-under-50 | done | 5 products; Topcee 15 lb left out (same design as L'AGRATY), 20 lb blankets left out as too heavy, heated throw and fleece throw off-topic |
+| best-leg-massagers-for-seniors-under-100 | done | 6 products; 3 pooled from other leg massager inputs (own input had 4 under cap, one a vibration foot plate); maker medical claims not repeated |
+| best-back-massagers-for-seniors-under-50 | done | 6 products; massage gun included only as caregiver-use pick with cautions; Mo Cuishle and second massage gun left out |
+| best-adaptive-clothing-for-seniors-under-50 | done | 6 products; Aylashine bedridden velcro set and duplicate Silverts open-back pieces left out |
+| best-lumbar-supports-for-seniors-under-25 | done | 6 products; 5 pooled from other lumbar inputs (own input had 1 usable pillow plus braces and a heat strap) |
+| best-zero-gravity-chairs-for-seniors-under-100 | done | 6 products; 4 pooled; massage, heated and 2-pack chairs left out, DUMOS left out (same listing as NEWBULIG) |
+| best-lightweight-vacuums-for-seniors-under-100 | done | 6 products, all pooled; own input was bath mats only (off-topic) |
