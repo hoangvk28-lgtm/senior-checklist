@@ -588,6 +588,9 @@ export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, un
   "best-smart-watches-for-women": () => import("./guides/best-smart-watches-for-women"),
   "best-electric-kettles": () => import("./guides/best-electric-kettles"),
   "best-electric-kettles-for-arthritis": () => import("./guides/best-electric-kettles-for-arthritis"),
+  "best-electric-blankets-for-seniors-under-50": () => import("./guides/best-electric-blankets-for-seniors-under-50"),
+  "best-back-braces-for-seniors-under-50": () => import("./guides/best-back-braces-for-seniors-under-50"),
+  "best-recumbent-bikes-for-seniors-under-200": () => import("./guides/best-recumbent-bikes-for-seniors-under-200"),
 };
 
 export const dynamicGuideSlugs: string[] = Object.keys(dynamicGuideLoaders);
