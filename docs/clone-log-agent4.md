@@ -230,3 +230,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-electric-jar-openers-for-one-handed-use | done, 5 products | Besmon, Robotwist, sinmajor taken from sibling inputs; 4 of 5 also in best-electric-jar-openers, angle is one-hand operation |
 | best-electric-jar-openers-for-stuck-lids | skip | duplicate of best-electric-jar-openers (every electric opener targets stuck lids) |
 | best-stand-mixers-for-seniors | done, 6 products | distinct from best-lightweight-stand-mixers (full-size and handling angle); no overlap with that guide; Kitchen in the box color variant and cookbook dropped |
+| best-sock-aids | done, 6 products | type-based angle; no overlap with best-sock-aids-for-seniors; DMI, Sammons Preston 30 in, JFMkaer from sibling inputs; CAidRE B0BX2K78CJ duplicate listing dropped |
