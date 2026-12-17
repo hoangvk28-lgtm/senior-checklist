@@ -165,3 +165,7 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-grandparents-day-gifts-for-seniors | done | 6 products; old folks joke book and wine-themed retirement day clock left out |
 | best-hanukkah-gifts-for-seniors | done | 6 products; Christmas-style ornaments, bulk tumbler sets and candles left out |
 | best-new-years-gifts-for-seniors | done | 6 products; own input mostly graduation and college items (left out); birthday board and calendar clock pooled |
+| best-christmas-gifts-for-grandma | done | 6 products; no overlap with the seniors Christmas guide; necklace (clasp) and 40 oz tumbler left out |
+| best-valentines-day-gifts-for-grandma | done | 6 products; necklaces with roses, ice cream spoon and cutting board left out |
+| best-thanksgiving-gifts-for-grandma | done | 6 products; necklace set, 40 oz tumbler and Christmas wind chimes left out |
+| best-get-well-gifts-for-grandma | done | 6 products; stone bracelet (healing claims) and items already used in the seniors guide left out |
