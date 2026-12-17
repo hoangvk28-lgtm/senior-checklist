@@ -164,3 +164,15 @@
 | best-hand-grip-strengtheners-for-seniors | done | 6 tools, 3 from FitBeast (different types); Logest 50 to 350 lb metal grips excluded |
 | best-pillows-for-seniors | done | 6 pillows by need (adjustable, layered, contour, classic, bed wedge, reading pillow); ASINs used in other pillow guides avoided |
 | best-seat-cushions-for-seniors | done | 5 cushions, booster angle (3 recliner boosters, 2 from HAVARGO); AUVON reused from seat-cushions-for-wheelchairs; C Cushion Lab is a sister listing of an office-chair pick |
+| best-gifts-for-grandma | done | 6 gifts: heated throw, keepsake journal, wearable blanket, photo holder, large print word search, bracelet |
+| best-gifts-for-mom | skip | duplicate of best-gifts-for-elderly-women (existing guide, same audience) |
+| best-gifts-for-dad | skip | duplicate of best-gifts-for-elderly-dad (same audience on this site) |
+| best-gifts-for-70-year-old-woman | skip | duplicate of best-gifts-for-elderly-women |
+| best-gifts-for-80-year-old-woman | skip | duplicate of best-gifts-for-elderly-women |
+| best-gifts-for-90-year-old-woman | skip | duplicate of best-gifts-for-elderly-women |
+| best-gifts-for-70-year-old-man | skip | duplicate of best-gifts-for-elderly-dad |
+| best-gifts-for-80-year-old-man | skip | duplicate of best-gifts-for-elderly-dad |
+| best-gifts-for-90-year-old-man | skip | duplicate of best-gifts-for-elderly-dad |
+| best-gifts-for-great-grandma | skip | duplicate of best-gifts-for-grandma |
+| best-gifts-for-great-grandpa | skip | duplicate of best-gifts-for-grandpa |
+| best-gifts-for-grandpa | done | 6 gifts: slippers, flannel throw, nightstand organizer, trivia book, grippy socks, cap |
