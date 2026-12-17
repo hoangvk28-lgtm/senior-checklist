@@ -1,0 +1,181 @@
+{
+  "guideSlug": "best-robot-vacuums",
+  "categorySlug": "comfort-daily-living",
+  "mainKeyword": "robot vacuums",
+  "guideTitle": "Best Robot Vacuums: Navigation, Self-Emptying Docks and Running Costs Explained (2026)",
+  "metaTitle": "Best Robot Vacuums Compared (2026)",
+  "metaDescription": "Robot vacuums compared by navigation, self-emptying docks, mopping, height under furniture, app or remote control and the parts you will keep buying.",
+  "lastUpdated": "2026-12-17",
+  "readTime": "11 min",
+  "heroImage": "https://m.media-amazon.com/images/I/41WMUOVQ9KL._SL500_.jpg",
+  "expertTake": "For most homes, the iRobot Roomba 105 Vac with AutoEmpty dock is the robot we would choose: LiDAR mapping cleans in an orderly pattern, the dock holds up to 75 days of dirt in a sealed bag, and you can run it by app, voice or the buttons on top. The eufy C10 is the pick for low furniture at 2.85 inches tall. The Tikom L8000 Plus adds mopping and a self-emptying base at a lower cost. If you do not want Wi-Fi or an app at all, the ILIFE V5s runs from a simple remote.",
+  "introParagraphs": [
+    "A robot vacuum is not about raw suction. The numbers on the box, often given in pascals, tell you little about how well a robot actually cleans your home. What matters more is how it finds its way around, how often you have to empty it, whether it fits under your furniture and how much effort it takes to keep running.",
+    "This guide compares robot vacuums on navigation type, self-emptying docks, mopping, height, how you control them and the replacement parts every owner keeps buying. Picks range from a premium vacuum and mop with a washing dock to a simple remote-control robot with no app. The top picks are above and the reviews are below."
+  ],
+  "products": [
+    {
+      "id": "B0DWG1K24K", "rank": 1, "badge": "Best Overall",
+      "name": "iRobot Roomba 105 Vac with AutoEmpty Dock, LiDAR",
+      "amazonUrl": "https://www.amazon.com/dp/B0DWG1K24K?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41WMUOVQ9KL._SL500_.jpg", "price": "",
+      "specs": ["LiDAR navigation", "Up to 75 days self-empty", "App, voice or buttons", "7,000 Pa suction"],
+      "specList": [
+        {"label": "Navigation", "value": "ClearView LiDAR mapping"},
+        {"label": "Dock", "value": "AutoEmpty, bagged, up to 75 days"},
+        {"label": "Suction", "value": "7,000 Pa"},
+        {"label": "Control", "value": "App, Alexa, Siri, Google, onboard buttons"},
+        {"label": "Features", "value": "Room targeting, keep-out zones, spot clean"},
+        {"label": "Wi-Fi", "value": "2.4 GHz"}
+      ],
+      "description": "The Roomba 105 Vac uses LiDAR, a spinning laser that measures the room, to build a map and clean in efficient rows rather than bouncing around. That map lets you send it to one room or block off an area with keep-out zones. The AutoEmpty dock pulls dirt out of the robot into a sealed bag that holds up to 75 days of debris, so you rarely touch dust.\n\nIt vacuums only; it does not mop, unlike the Tikom L8000 Plus. The dock bags are a recurring purchase, and like every robot it works best when cords and socks are picked up first. It needs a 2.4 GHz Wi-Fi network for the app.\n\nYou can start it from the app, by voice assistant or with buttons on the robot, which is useful for household members who do not use smartphones. Check brush and filter condition in the app.",
+      "bestFor": "Most homes that want a reliable, low-effort vacuum.",
+      "pros": ["LiDAR mapping cleans in orderly rows", "Sealed bag dock holds up to 75 days", "App, voice or onboard buttons", "Room targeting and keep-out zones"],
+      "cons": ["No mopping", "Dock bags are an ongoing cost"]
+    },
+    {
+      "id": "B0GD1XTMFN", "rank": 2, "badge": "Best for Low Furniture",
+      "name": "eufy C10 Slim Self-Emptying Robot Vacuum, 2.85 in",
+      "amazonUrl": "https://www.amazon.com/dp/B0GD1XTMFN?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31AtnxMwf2L._SL500_.jpg", "price": "",
+      "specs": ["2.85 in tall", "LiDAR navigation", "3 L bag, about 60 days", "Corner rover arm"],
+      "specList": [
+        {"label": "Height", "value": "2.85 in"},
+        {"label": "Navigation", "value": "LiDAR"},
+        {"label": "Dock", "value": "3 L bag, replace about every 60 days"},
+        {"label": "Suction", "value": "4,000 Pa"},
+        {"label": "Edges", "value": "Extendable side brush for corners"},
+        {"label": "Control", "value": "App, 2.4 GHz, no remote"}
+      ],
+      "description": "Most LiDAR robots have a raised turret that adds height. The eufy C10 is only 2.85 inches tall, so it slides under many beds, sofas and desks where dust collects. Its extendable side brush reaches into corners, and the self-emptying station holds about 60 days of debris.\n\nIts 4,000 Pa suction figure is lower than the Roomba 105, though suction numbers are not directly comparable across brands. It has no mop and no remote, so control is by app only.\n\nThe maker advises picking up cords and socks before a run. Measure the clearance under your furniture before buying any robot.",
+      "bestFor": "Homes with low beds and sofas.",
+      "pros": ["Very slim at 2.85 inches", "LiDAR mapping", "About 60 days between bag changes", "Extendable corner brush"],
+      "cons": ["App only, no remote", "No mopping"]
+    },
+    {
+      "id": "B0FKH1RW65", "rank": 3, "badge": "Best Value Self-Empty and Mop",
+      "name": "Tikom L8000 Plus Self-Emptying Robot Vacuum and Mop",
+      "amazonUrl": "https://www.amazon.com/dp/B0FKH1RW65?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41TiBcXjEaL._SL500_.jpg", "price": "",
+      "specs": ["3 L bag, 90 days", "LiDAR, 5 maps", "Up to 150 min", "Vacuum and mop"],
+      "specList": [
+        {"label": "Dock", "value": "3 L self-empty bag, up to 90 days"},
+        {"label": "Navigation", "value": "360 degree LiDAR, up to 5 floor maps"},
+        {"label": "Suction", "value": "Up to 6,000 Pa, boosts on carpet"},
+        {"label": "Runtime", "value": "Up to 150 min in gentle mode"},
+        {"label": "Mopping", "value": "3 water levels"},
+        {"label": "Control", "value": "App, Alexa"}
+      ],
+      "description": "Tikom combines LiDAR mapping, a self-emptying base that holds up to 90 days of debris and a mop in one robot that costs less than the Roomba 105. It saves up to five floor maps, which suits multi-level homes, and resumes where it left off after recharging.\n\nThe mop is a simple pad, not a self-washing roller like the Roomba Max 875, and you must remove the mop holder or set a no-mop zone so it does not wet rugs. It is a less established brand than iRobot.\n\nNo-go zones, virtual walls and scheduling all run through the app. Rinse the mop pad after each mopping run.",
+      "bestFor": "Hard floor homes that want mopping and self-emptying on a budget.",
+      "pros": ["Self-empty base with up to 90 days capacity", "Mops as well as vacuums", "Saves up to five floor maps", "Long runtime and auto resume"],
+      "cons": ["Mop pad needs manual rinsing", "Must remove the mop holder near carpets"]
+    },
+    {
+      "id": "B0HGVRYS48", "rank": 4, "badge": "Best Premium Vacuum and Mop",
+      "name": "iRobot Roomba Max 875 Robot Vacuum and Mop with AutoWash Dock",
+      "amazonUrl": "https://www.amazon.com/dp/B0HGVRYS48?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31Io7kgDuAL._SL500_.jpg", "price": "",
+      "specs": ["Self-washing roller mop", "Lifts mop on rugs", "Avoids 300+ objects", "90-day self-empty"],
+      "specList": [
+        {"label": "Mop", "value": "PowerSpin Max roller, 140 F water"},
+        {"label": "Dock", "value": "Washes roller at 176 F, dries at 131 F, 90-day bag"},
+        {"label": "Carpet", "value": "DriLift raises mop and shields roller"},
+        {"label": "Navigation", "value": "Dual line LiDAR, AI avoids 300+ objects"},
+        {"label": "Thresholds", "value": "Climbs 3.5 cm"},
+        {"label": "Suction", "value": "35,000 Pa"}
+      ],
+      "description": "The Roomba Max 875 automates nearly everything. The dock empties dust into a bag for up to 90 days, washes the roller mop with hot water and dries it with warm air, so you do not handle dirty mop pads. On rugs the mop lifts and a shield covers it, and AI vision recognizes and avoids over 300 common objects.\n\nIt is by far the most expensive robot here, and the dock is large and needs water tanks filled and emptied. For homes with mostly carpet, the mop features add little over the Roomba 105.\n\nThe dock's hot wash and dry cycle reduces odor. Plan space for the dock with clearance around it.",
+      "bestFor": "Mixed floors where you want mopping without touching pads.",
+      "pros": ["Dock washes and dries the mop", "Mop lifts and shields on rugs", "Avoids over 300 object types", "90-day dust bag"],
+      "cons": ["Most expensive pick", "Large dock with water tanks to manage"]
+    },
+    {
+      "id": "B0CVJ3K8FF", "rank": 5, "badge": "Best Budget Combo",
+      "name": "iRobot Roomba Combo Essential Y0140 Vacuum and Mop",
+      "amazonUrl": "https://www.amazon.com/dp/B0CVJ3K8FF?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41KBeCf+itL._SL500_.jpg", "price": "",
+      "specs": ["Cleans in neat rows", "Up to 120 min", "Washable mop pad", "App scheduling"],
+      "specList": [
+        {"label": "Cleaning", "value": "4-stage, vacuums and mops in one pass"},
+        {"label": "Navigation", "value": "Smart navigation in rows, cliff sensors"},
+        {"label": "Runtime", "value": "Up to 120 min, auto recharge"},
+        {"label": "Mop", "value": "Microfiber pad, about 30 uses, 3 water levels"},
+        {"label": "Dock", "value": "Charging only, bagless bin"}
+      ],
+      "description": "The Combo Essential is iRobot's entry vacuum and mop. It cleans in neat rows rather than random bouncing and mops at the same time with a pump that keeps the pad evenly damp. The app offers schedules and a map report of where it cleaned.\n\nThere is no self-emptying dock, so you empty the small bin by hand after most runs, unlike the Roomba 105. It does not use LiDAR, so it lacks room-by-room mapping.\n\nThe mop pad is washable for about 30 uses. It recharges itself and is low enough to reach under many sofas.",
+      "bestFor": "Smaller homes that want vacuum and mop on a budget.",
+      "pros": ["Vacuums and mops in one pass", "Orderly row cleaning", "App schedules and clean reports", "Trusted brand at a low cost"],
+      "cons": ["Bin must be emptied by hand", "No LiDAR room mapping"]
+    },
+    {
+      "id": "B087C2BSB7", "rank": 6, "badge": "Best No-App Robot",
+      "name": "ILIFE V5s Remote-Control Robot Vacuum, 2.99 in Slim",
+      "amazonUrl": "https://www.amazon.com/dp/B087C2BSB7?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/419WOx3jK1L._SL500_.jpg", "price": "",
+      "specs": ["Remote control only", "No Wi-Fi needed", "2.99 in tall", "Up to 120 min"],
+      "specList": [
+        {"label": "Control", "value": "Remote and onboard buttons, no Wi-Fi or app"},
+        {"label": "Navigation", "value": "Gyroscope with obstacle and drop sensors"},
+        {"label": "Height", "value": "2.99 in"},
+        {"label": "Bin", "value": "300 mL"},
+        {"label": "Runtime", "value": "Up to 120 min"},
+        {"label": "Brush", "value": "Brushless suction port, dual side brushes"}
+      ],
+      "description": "The ILIFE V5s skips Wi-Fi and apps entirely: you control it with a remote or the buttons on top. For people who do not want another app or account, that simplicity is the appeal. Gyroscope navigation follows organized paths, and the brushless suction port avoids hair wrapping around a roller.\n\nIt has the smallest bin here at 300 mL and no self-emptying dock, so it needs emptying after each run. Gyroscope navigation cannot map rooms or set zones the way LiDAR robots can, and it is best on hard floors.\n\nAt 2.99 inches it fits under many beds. It returns to its charger on its own when the battery runs low.",
+      "bestFor": "People who want a simple robot without an app.",
+      "pros": ["No app, account or Wi-Fi needed", "Simple remote control", "Slim 2.99 inch body", "No roller for hair to wrap"],
+      "cons": ["Small 300 mL bin needs frequent emptying", "No mapping or zones"]
+    }
+  ],
+  "buyingCriteria": [
+    {"criterion": "Navigation type", "explanation": "LiDAR robots like the Roomba 105, eufy C10 and Tikom map rooms and clean in rows. Gyroscope robots like the ILIFE cover the floor but cannot target rooms."},
+    {"criterion": "Self-emptying dock", "explanation": "Docks remove most contact with dust. The Tikom and Roomba Max 875 hold up to 90 days; the ILIFE and Combo Essential need emptying by hand."},
+    {"criterion": "Height", "explanation": "Measure under furniture. The eufy C10 is 2.85 inches; the ILIFE is 2.99 inches."},
+    {"criterion": "Mopping", "explanation": "Simple pads, like on the Tikom, need rinsing. The Roomba Max 875 dock washes its own roller."},
+    {"criterion": "Control", "explanation": "Apps add scheduling and zones. The ILIFE uses a remote; the Roomba 105 also has buttons and voice."},
+    {"criterion": "Running costs", "explanation": "Brushes, filters, dock bags and mop pads are recurring purchases. Docks add bag costs."}
+  ],
+  "specDecoder": [
+    {"spec": "Pa suction", "meaning": "Air pressure the fan creates.", "watchFor": "Not comparable across brands."},
+    {"spec": "LiDAR", "meaning": "Laser mapping.", "watchFor": "Adds a turret on some models."},
+    {"spec": "Self-empty capacity", "meaning": "Days of dirt the dock bag holds.", "watchFor": "Varies with home size and pets."},
+    {"spec": "2.4 GHz Wi-Fi", "meaning": "Network band required.", "watchFor": "Most robots do not use 5 GHz."},
+    {"spec": "Threshold climb", "meaning": "Height of door sills it can cross.", "watchFor": "The Roomba Max 875 lists 3.5 cm."}
+  ],
+  "howWeEvaluated": [
+    {"title": "Navigation", "description": "We favored LiDAR mapping for orderly cleaning."},
+    {"title": "Hands-off time", "description": "Our team credited self-emptying docks."},
+    {"title": "Fit", "description": "We compared heights under furniture."},
+    {"title": "Control options", "description": "We noted app, voice, button and remote control."},
+    {"title": "Ongoing upkeep", "description": "We weighed bags, pads and brushes."}
+  ],
+  "howToChoose": [
+    {"subheading": "By Home Type", "table": {"headers": ["Home", "Pick", "Why"], "rows": [["Most homes", "Roomba 105", "LiDAR and dock"], ["Low furniture", "eufy C10", "2.85 in"], ["Hard floors", "Tikom L8000 Plus", "Mops"], ["Mixed floors", "Roomba Max 875", "Lifts mop"], ["No app", "ILIFE V5s", "Remote"]]}},
+    {"subheading": "By Budget", "table": {"headers": ["Tier", "Pick"], "rows": [["Lowest", "ILIFE V5s"], ["Low", "Roomba Combo Essential"], ["Mid", "Tikom, Roomba 105, eufy C10"], ["Premium", "Roomba Max 875"]]}},
+    {"subheading": "Self-Empty Dock vs Charging Dock", "cards": [{"label": "Self-empty", "text": "Weeks without emptying. Roomba 105, eufy C10, Tikom, Roomba Max 875."}, {"label": "Charging only", "text": "Empty after runs. Roomba Combo Essential, ILIFE V5s."}], "note": "Choose self-empty for allergies or limited bending."},
+    {"subheading": "By Control Preference", "table": {"headers": ["Preference", "Pick"], "rows": [["App and voice", "Roomba 105"], ["App only", "eufy C10"], ["Remote", "ILIFE V5s"]]}},
+    {"subheading": "For Pet Hair Specifically", "cards": [{"label": "Look for", "text": "Tangle-resistant brushes, self-empty dock."}, {"label": "In this comparison", "text": "Roomba Max 875 and ILIFE V5s."}]},
+    {"subheading": "When to Spend More", "cards": [{"label": "Spend more if", "text": "You want mopping without touching pads: Roomba Max 875."}, {"label": "Save if", "text": "A small home with hard floors: Roomba Combo Essential."}]}
+  ],
+  "maintenance": [
+    {"task": "Clear the brushes", "interval": "Weekly", "why": "Hair wraps reduce pickup."},
+    {"task": "Clean or replace the filter", "interval": "Per app or monthly", "why": "Clogged filters cut suction."},
+    {"task": "Replace dock bags", "interval": "As indicated", "why": "Full bags stop emptying."},
+    {"task": "Wipe sensors", "interval": "Monthly", "why": "Dirty sensors cause bumping and missed areas."},
+    {"task": "Rinse mop pads", "interval": "After mopping", "why": "Prevents odor."}
+  ],
+  "faq": [
+    {"q": "Is higher suction better?", "a": "Not necessarily. Navigation and brush design matter more."},
+    {"q": "Do I need a self-emptying dock?", "a": "It saves effort and dust contact, but adds bag costs."},
+    {"q": "Do robot vacuums need Wi-Fi?", "a": "Most app robots need 2.4 GHz Wi-Fi; the ILIFE V5s does not."},
+    {"q": "Should I pick up before it runs?", "a": "Yes, cords and socks cause jams."},
+    {"q": "Can it go up stairs?", "a": "No. Cliff sensors stop it falling; carry it between floors."},
+    {"q": "How long do they last?", "a": "Several years with regular brush, filter and battery care."}
+  ],
+  "relatedGuides": [
+    {"title": "Best Robot Vacuums for Seniors (2026)", "href": "/guide/best-robot-vacuums-for-seniors"},
+    {"title": "Best Robot Vacuums for Limited Mobility (2026)", "href": "/guide/best-robot-vacuums-for-limited-mobility"},
+    {"title": "Best Robot Vacuums for Pet Hair (2026)", "href": "/guide/best-robot-vacuums-for-pet-hair"}
+  ]
+}
