@@ -140,3 +140,8 @@
 | best-sewing-machines-for-elderly | done | 6 products; hand-held machines and SE700 embroidery left out |
 | best-paraffin-wax-baths-for-arthritis | done | 6 products; no treatment claims, safety note for neuropathy/diabetes |
 | best-mattress-toppers-for-arthritis | done | 6 products; pool split with memory-foam-mattress-toppers to avoid overlap |
+| best-with-alarm-automatic-pill-dispensers | done | 6 products; includes non-locking Med-Q reminder box (flagged as not locking) |
+| best-all-terrain-knee-scooters | skip | overlaps best-knee-scooters (Vive and both BlessReach all-terrain models already there); pool left only KneeRover, SUCCU and BlessReach color variants |
+| best-walker-trays-for-seniors | done | 6 products; standard folding walker trays, Drive 10125 left out (listing capacity looked wrong) |
+| best-balance-boards-for-seniors | done | 6 products; rocker boards first, roller/7-in-1 boards excluded as unsafe for seniors |
+| best-button-hooks-for-seniors | done | 6 products; similar tools, PINGARA listing shows no zipper pull |
