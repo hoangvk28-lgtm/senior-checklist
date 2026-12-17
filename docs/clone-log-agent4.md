@@ -27,3 +27,5 @@
 | best-air-purifiers-for-elderly | 6 | 40 | 157 | done |
 | best-air-purifiers | 6 | 38 | 158 | done |
 | best-air-purifiers-for-small-rooms | 6 | 36 | 154 | done |
+| best-stair-lifts-for-home | 6 | 32 | 159 | done |
+| best-transfer-benches-for-bathtubs | 6 | 36 | 148 | done |
