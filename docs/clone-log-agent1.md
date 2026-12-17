@@ -87,3 +87,6 @@
 | best-lightweight-vacuums-for-hardwood-floors | done | 6 products; HFFLH dropped (near-identical listing to Meskos); Bissell 2033M also appears in best-lightweight-vacuums as 2033 (same machine, kept for hard-floor intent) |
 | best-stick-lightweight-vacuums | done | 6 products; Shark Rocket Pro DLX left out (Rocket models already in sibling guides); no-name 50 kPa cordless sticks dropped |
 | best-upright-lightweight-vacuums | done | 6 products; Bissell CleanView Compact left for best-lightweight-vacuums; Shark NV356E and NV352 are colour/variant listings of the Navigator (NV360 kept); Airspeed NEU10AE5 is the blue listing of the NEU10AE4 in the general guide |
+| best-with-fall-detection-medical-alert-systems-for-seniors | done | 6 products; 911 Help Now and AtsCares left out (already in best-medical-alert-systems-with-no-monthly-fee, 911 Help Now lists no fall detection); PRNBRH caregiver pager and duplicate SecuLife/ADT listings dropped |
+| best-sock-aids-for-seniors | done | 6 products; duplicate CAidRE listings and Jellas/DILSIA shell aids (thin specs) dropped |
+| best-long-handled-shoe-horns-for-seniors | done | 6 products; OFITMAGIC and HOUNDSBAY left out (near-identical 31.5 in steel and short 2-pack listings); Vive listing title says plastic but details say stainless, noted in text |
