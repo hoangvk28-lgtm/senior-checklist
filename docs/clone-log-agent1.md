@@ -176,3 +176,5 @@
 | best-gifts-for-great-grandma | skip | duplicate of best-gifts-for-grandma |
 | best-gifts-for-great-grandpa | skip | duplicate of best-gifts-for-grandpa |
 | best-gifts-for-grandpa | done | 6 gifts: slippers, flannel throw, nightstand organizer, trivia book, grippy socks, cap |
+| best-gifts-for-elderly-dad | done | 6 gifts: car assist handle, long shoe horn, cordless heat wrap, life story journal, nostalgia trivia book, large print word search |
+| best-gifts-for-60-year-old-woman | done | 6 gifts: 60th gift set, poncho, wearable blanket, solar chime, fun socks, funny notebook; milestone angle, not frailty |
