@@ -278,3 +278,80 @@ Scope: 88 slugs in docs/rounds/round-04-agent3.txt. Branch claude/round04-agent3
 | best-radios-for-seniors | done | 6 products, 2 web searches (re-run); dropped near-duplicate DreamSky and BAIJIALI portables |
 | best-tricycles-for-seniors | done | 6 products, 2 web searches (re-run); one e-trike kept (Jasion); other e-trikes and duplicate color listings dropped |
 | best-sunglasses-for-seniors | done | 6 products, 2 web searches (re-run); dropped fashion frames and multi-pack duplicates |
+
+## Round 05
+
+Agent 3, branch claude/round05-agent3. 22 of 79 slugs written (2 web searches each), all audit ok. Writing stopped at best-bedside-commodes-for-seniors because the shared web search budget for this turn ran out; the remaining 57 slugs need a follow-up run with fresh search budget.
+
+| slug | status | notes |
+|---|---|---|
+| best-back-massagers-for-seniors | done | 5 products, 2 web searches, 3260 words |
+| best-jar-openers-for-parkinsons | done | 6 products, 2 web searches, 2636 words |
+| best-jar-openers-for-stuck-lids | done | 6 products, 2 web searches, 2605 words |
+| best-jar-openers-for-weak-hands | done | 6 products, 2 web searches, 2653 words |
+| best-lightweight-vacuums-for-seniors | done | 6 products, 2 web searches, 3514 words |
+| best-mattresses | done | 6 products, 2 web searches, 2704 words |
+| best-pill-organizers-for-large-print | done | 5 products, 2 web searches, 2696 words |
+| best-pill-organizers-for-seniors | done | 5 products, 2 web searches, 2868 words |
+| best-pill-organizers-for-weekly-use | done | 6 products, 2 web searches, 3008 words |
+| best-pillows | done | 6 products, 2 web searches, 2605 words |
+| best-pillows-for-neck-pain | done | 6 products, 2 web searches, 2623 words |
+| best-pulse-oximeters-for-seniors | done | 6 products, 2 web searches, 4354 words |
+| best-raised-toilet-seats-for-after-knee-surgery | done | 5 products, 2 web searches, 2786 words |
+| best-raised-toilet-seats-for-bariatric | done | 5 products, 2 web searches, 2985 words |
+| best-reacher-grabbers | done | 6 products, 2 web searches, 3544 words |
+| best-reacher-grabbers-for-elderly | done | 5 products, 2 web searches, 3596 words |
+| best-reacher-grabbers-for-kitchens | done | 6 products, 2 web searches, 3633 words |
+| best-seat-cushions | done | 6 products, 2 web searches, 2602 words |
+| best-seat-cushions-for-tailbone-pain | done | 6 products, 2 web searches, 2612 words |
+| best-tablets | done | 6 products, 2 web searches, 2950 words |
+| best-walkers | done | 5 products, 2 web searches, 3154 words |
+| best-weighted-blankets-for-seniors | done | 5 products, 2 web searches, 3600 words |
+
+Note: several guides (pillows, seat cushions, jar openers, mattresses) are about 2,600 to 2,700 words, under the 2,900 to 3,100 brief target.
+
+## Round 05 batch 2 (2026-12-17)
+
+Batch file: /home/claude/r5-lists/batch2-agent3.txt (32 slugs). All 32 written, none skipped. Exactly 2 WebSearch calls per slug (64 total). Products come only from the input data; no Amazon search was run. Every guide built with build-guide.mjs and passed audit. Registries were not touched (register scripts not run).
+
+| slug | status | notes |
+|---|---|---|
+| best-bedside-commodes-for-seniors | done | 6 products, 2 web searches, 3771 words, metaTitle 36, metaDescription 148 |
+| best-tens-units-for-seniors | done | 6 products, 2 web searches, 3273 words, metaTitle 34, metaDescription 149 |
+| best-neck-massagers-for-seniors | done | 6 products, 2 web searches, 3100 words, metaTitle 38, metaDescription 153 |
+| best-mothers-day-gifts-for-seniors | done | 6 products, 2 web searches, 3099 words, metaTitle 34, metaDescription 149 |
+| best-fathers-day-gifts-for-seniors | done | 6 products, 2 web searches, 3071 words, metaTitle 33, metaDescription 146 |
+| best-retirement-gifts-for-seniors | done | 6 products, 2 web searches, 2841 words, metaTitle 36, metaDescription 156 |
+| best-birthday-gifts-for-grandma | done | 6 products, 2 web searches, 2749 words, metaTitle 41, metaDescription 154 |
+| best-mothers-day-gifts-for-grandma | done | 6 products, 2 web searches, 2726 words, metaTitle 37, metaDescription 151 |
+| best-sympathy-gifts-for-grandma | done | 6 products, 2 web searches, 2848 words, metaTitle 36, metaDescription 154 |
+| best-retirement-gifts-for-grandma | done | 6 products, 2 web searches, 2646 words, metaTitle 35, metaDescription 146 |
+| best-grandparents-day-gifts-for-grandma | done | 6 products, 2 web searches, 3308 words, metaTitle 41, metaDescription 149 |
+| best-transport-wheelchairs-for-elderly | done | 6 products, 2 web searches, 3187 words, metaTitle 40, metaDescription 154 |
+| best-bed-rails-for-elderly | done | 6 products, 2 web searches, 3183 words, metaTitle 35, metaDescription 158 |
+| best-shower-benches-for-elderly | done | 6 products, 2 web searches, 3003 words, metaTitle 40, metaDescription 157 |
+| best-leg-massagers-for-elderly | done | 6 products, 2 web searches, 2889 words, metaTitle 40, metaDescription 153 |
+| best-hospital-beds-for-elderly | done | 6 products, 2 web searches, 3025 words, metaTitle 40, metaDescription 155 |
+| best-patient-lifts-for-seniors | done | 6 products, 2 web searches, 2986 words, metaTitle 40, metaDescription 158 |
+| best-bath-mats-for-seniors | done | 6 products, 2 web searches, 2774 words, metaTitle 40, metaDescription 153 |
+| best-wheelchair-cushions-for-seniors | done | 6 products, 2 web searches, 2711 words, metaTitle 38, metaDescription 160 |
+| best-medical-alert-systems-for-living-alone | done | 6 products, 2 web searches, 3065 words, metaTitle 38, metaDescription 156 |
+| best-medical-alert-systems-for-home | done | 6 products, 2 web searches, 2869 words, metaTitle 37, metaDescription 157 |
+| best-transport-wheelchairs-for-travel | done | 6 products, 2 web searches, 2650 words, metaTitle 35, metaDescription 160 |
+| best-bed-rails | done | 6 products, 2 web searches, 2806 words, metaTitle 40, metaDescription 158 |
+| best-bed-rails-for-adults | done | 6 products, 2 web searches, 2652 words, metaTitle 27, metaDescription 158 |
+| best-shower-benches | done | 6 products, 2 web searches, 2565 words, metaTitle 38, metaDescription 157 |
+| best-shower-benches-for-bariatric | done | 6 products, 2 web searches, 2587 words, metaTitle 31, metaDescription 157 |
+| best-toilet-safety-rails-for-bariatric | done | 5 products, 2 web searches, 2572 words, metaTitle 36, metaDescription 155 |
+| best-automatic-pill-dispensers-for-seniors | done | 6 products, 2 web searches, 2693 words, metaTitle 44, metaDescription 152 |
+| best-back-braces-for-seniors | done | 6 products, 2 web searches, 2574 words, metaTitle 30, metaDescription 160 |
+| best-leg-massagers | done | 6 products, 2 web searches, 2552 words, metaTitle 33, metaDescription 157 |
+| best-leg-massagers-for-swollen-legs | done | 6 products, 2 web searches, 2648 words, metaTitle 37, metaDescription 156 |
+| best-back-massagers-for-chairs | done | 6 products, 2 web searches, 3444 words, metaTitle 37, metaDescription 158 |
+
+Notes:
+- best-bedside-commodes-for-seniors keeps the preset lineup: #1 Medline Microban 3-in-1 B09YMZ1DR5, then B0H1MB2GTX, B003DQKF3K, B0H4QHXR7S, B0GVNTZHD3, B0G1YGBQ8G.
+- best-toilet-safety-rails-for-bariatric has 5 products (within the 4 to 7 range).
+- best-back-massagers-for-chairs: sibling best-massage-cushions covers vibration cushions, so this guide leads with strap-on shiatsu units (#1 Snailax shiatsu chair pad B076HWNCP5), with no sibling products.
+- best-leg-massagers-for-swollen-legs: no sibling products; sibling best-leg-massagers-for-circulation is linked in relatedGuides.
+- Several guides are 2,550 to 2,700 words, which is above the 2,500 minimum but under the brief target of 2,900 to 3,100.
