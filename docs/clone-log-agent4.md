@@ -238,3 +238,6 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-long-handled-shoe-horns | done, 6 products | length and material angle; no overlap with best-long-handled-shoe-horns-for-seniors |
 | best-long-handled-shoe-horns-for-arthritis | done, 5 products | handle comfort angle; no overlap with seniors or generic shoe horn guides |
 | best-long-handled-shoe-horns-for-after-hip-replacement | done, 5 products | JFMkaer also in best-dressing-aids-for-seniors; JJDPARTS, Velette, Fanwer 33.5, MarginZen unused elsewhere |
+| best-long-handled-shoe-horns-for-back-pain | done, 5 products | TriPro also in seniors guide, Phantawell also in sock aids for back pain; only 1 web search succeeded, shared search budget ran out |
+| best-long-handled-shoe-horns-for-limited-mobility | skip | duplicate of best-long-handled-shoe-horns-for-seniors (existing guide, same intent and product pool) |
+| best-house-shoes-for-seniors | skip | duplicate of best-non-slip-slippers-for-seniors (line 4 of round-04-slugs.txt) |
