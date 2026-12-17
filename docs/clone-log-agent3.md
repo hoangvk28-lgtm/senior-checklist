@@ -253,28 +253,28 @@ Scope: 88 slugs in docs/rounds/round-04-agent3.txt. Branch claude/round04-agent3
 | best-back-braces-for-posture | done | 6 products |
 | best-air-purifiers-for-bedrooms | done | 6 products |
 | best-air-purifiers-for-allergies | done | 6 products |
-| best-gps-trackers-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-hearing-amplifiers-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-tv-listening-devices-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-amplified-phones-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-digital-photo-frames-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-diabetic-socks-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-orthopedic-insoles-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-space-heaters-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-single-serve-coffee-makers-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-rice-cookers-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-slow-cookers-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-electric-pressure-cookers-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-induction-cooktops-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-lightweight-cookware-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-food-choppers-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-blenders-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-toasters-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-step-stools-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-lightweight-garden-tools-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-video-doorbells-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-home-security-cameras-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-smart-locks-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-radios-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-tricycles-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
-| best-sunglasses-for-seniors | not done | shared web search budget exhausted before 2 searches were done |
+| best-gps-trackers-for-seniors | done | 6 products, 2 web searches (re-run) |
+| best-hearing-amplifiers-for-seniors | done | 6 products, 2 web searches (re-run); dropped Reizen (no data), OTC hearing aids, duplicate IROGER |
+| best-tv-listening-devices-for-seniors | done | 6 products, 2 web searches (re-run); dropped duplicate TV Ears 11741 and weaker listings |
+| best-amplified-phones-for-seniors | done | 6 products, 2 web searches (re-run); categorySlug comfort-daily-living per input; dropped KX-TGU433W (+12 dB only), accessory handset, duplicate multi-handset listings |
+| best-digital-photo-frames-for-seniors | done | 6 products, 2 web searches (re-run) |
+| best-diabetic-socks-for-seniors | done | 6 products, 2 web searches (re-run); distinct from best-compression-socks-for-diabetics, no shared products |
+| best-orthopedic-insoles-for-seniors | done | 5 products, 2 web searches (re-run); dropped heel and supination wedges and generic inserts |
+| best-space-heaters-for-seniors | done | 6 products, 2 web searches (re-run) |
+| best-single-serve-coffee-makers-for-seniors | done | 6 products, 2 web searches (re-run) |
+| best-rice-cookers-for-seniors | done | 6 products, 2 web searches (re-run) |
+| best-slow-cookers-for-seniors | done | 6 products, 2 web searches (re-run); dropped cookbooks and oversize models |
+| best-electric-pressure-cookers-for-seniors | done | 6 products, 2 web searches (re-run); dropped canners, commercial model and duplicate colors |
+| best-induction-cooktops-for-seniors | done | 6 products, 2 web searches (re-run); dropped built-in 30 inch cooktops and lesser-documented portables |
+| best-lightweight-cookware-for-seniors | done | 6 products, 2 web searches (re-run); dropped heavy-gauge T-Fal and tri-ply HexClad sets |
+| best-food-choppers-for-seniors | done | 6 products, 2 web searches (re-run); dropped Ninja Express Chop (conflicting capacity data) and lesser listings |
+| best-blenders-for-seniors | done | 6 products, 2 web searches (re-run); dropped Oster (sparse data) and Ninja BL610 (near-duplicate of BR201) |
+| best-toasters-for-seniors | done | 6 products, 2 web searches (re-run); dropped duplicate Hamilton Beach and BLACK+DECKER listings |
+| best-step-stools-for-seniors | done | 6 products, 2 web searches (re-run); categorySlug easy-kitchen per input; dropped handle-less platform stool and 4-step ladder |
+| best-lightweight-garden-tools-for-seniors | done | 6 products, 2 web searches (re-run); kneelers dropped (existing garden kneeler guide), reacher dropped, steel/wood set dropped |
+| best-video-doorbells-for-seniors | done | 6 products, 2 web searches (re-run); dropped push-to-talk TKMARS and near-duplicate monitor kits |
+| best-home-security-cameras-for-seniors | done | 6 products, 2 web searches (re-run); dropped Anona 4K 2-packs and generic 2-pack |
+| best-smart-locks-for-seniors | done | 6 products, 2 web searches (re-run); dropped eufy C32 (interior doors only) and duplicate Philips deadbolt |
+| best-radios-for-seniors | done | 6 products, 2 web searches (re-run); dropped near-duplicate DreamSky and BAIJIALI portables |
+| best-tricycles-for-seniors | done | 6 products, 2 web searches (re-run); one e-trike kept (Jasion); other e-trikes and duplicate color listings dropped |
+| best-sunglasses-for-seniors | done | 6 products, 2 web searches (re-run); dropped fashion frames and multi-pack duplicates |
