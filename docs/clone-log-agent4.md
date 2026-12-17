@@ -255,3 +255,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-travel-pillows-for-seniors | done, 6 products | 2 searches |
 | best-luggage-for-seniors | done, 6 products | 2 searches |
 | best-emergency-kits-for-seniors | done, 6 products | 2 searches; mixed kit types (go-bag, fridge info packets, first aid); excluded books and the medical alert system |
+| best-portable-power-stations-for-seniors | done, 6 products | 2 searches |
