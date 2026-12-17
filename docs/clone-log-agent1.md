@@ -148,3 +148,6 @@
 | best-outdoor-rocking-chairs-for-seniors | done | 6 products; 4 HDPE porch rockers plus 2 portable folding rockers; papasan rockers left out |
 | best-memory-foam-mattress-toppers | done | 6 products; separate pool from toppers-for-arthritis |
 | best-bidet-attachments | done | 6 products; attachments only, no overlap with bidet seat guides |
+| best-incontinence-pads-for-beds | done | 6 products; 4 disposable, 2 washable |
+| best-massage-cushions | done | 6 products; avoided ASINs in back-massagers and massage-chairs-for-arthritis |
+| best-dressing-aids-for-limited-mobility | done | 6 products; avoided sock aids used in sock-aids guide |
