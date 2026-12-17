@@ -260,3 +260,5 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-knee-scooters-for-after-foot-surgery | done, 6 products | 2 searches; Vive and BlessReach 350 lb reused from existing best-knee-scooters; Aojin borrowed from broken-ankles input |
 | best-knee-scooters-for-broken-ankles | skipped | duplicate of best-knee-scooters-for-after-foot-surgery (same non-weight-bearing use and same product pool; remaining inputs are duplicate BlessReach listings) (0 searches) |
 | best-smart-watches | done, 6 products | 2 searches; no overlap with existing best-smart-watches-for-seniors |
+| best-smart-watches-for-low-vision | done, 5 products | 2 searches; includes talking and large-print watches |
+| best-smart-watches-for-large-screens | skipped | duplicate of best-smart-watches-for-low-vision (0 searches) |
