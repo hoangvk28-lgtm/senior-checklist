@@ -219,3 +219,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-floor-lamps-for-seniors | done, 6 products | magnifier floor lamps are a different product; EDISHINE, Yikuneng, VrimNowit, USTO, ROTTOGOON and Ambimall similar to picks |
 | best-reading-lamps-for-seniors | done, 6 products | general reading lamp guide, distinct from best-full-spectrum-reading-lamps-for-seniors; Brightech and Wio-Mio left out because already in the floor lamps guide; magnifier lamps are a different product |
 | best-posture-correctors-for-seniors | skip | duplicate of best-back-braces-for-posture |
+| best-foot-spas-for-seniors | done, 6 products | ionic detox machine dropped for unproven claims; Tiqollu, MODILIC, FOFOJOY, ACCOPURO and LZHYWEI similar to picks |
