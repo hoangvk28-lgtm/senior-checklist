@@ -181,3 +181,91 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-microwaves-for-seniors | done, 6 products | COMFEE two-step child lock models and Toshiba 0.9 left out; Chefman 0.7 duplicates the 1.1 pick; Nostalgia retro and BLACK+DECKER 1.1 similar; Toshiba stainless 1.2 is a color variant |
 | best-toaster-ovens-for-seniors | done, 6 products | Air fryer combos (Hamilton Beach 31403J, BLACK+DECKER 6-slice) left out as off-topic for a simple oven; Breville LCD more complex; Hamilton Beach 31401 and BLACK+DECKER convection similar; Elite 2-slice too small |
 | best-air-fryers-for-small-kitchens | done, 5 products | OLIXIS, Chefman 2 qt, bella slim (both colors) and DUMOS are in the under-50 air fryer guide; Chefman 4 qt without window duplicates the pick; Cosori 6 qt, Chefman XL oven, Emeril and Gourmia French door ovens too large |
+
+## Round 04 (agent 4)
+| slug | status | notes |
+|---|---|---|
+| best-wheelchair-ramps-under-100 | done, 5 products | Only 5 ramps under the cap; KOLOTOOL, Ruedamann 4 ft, VEVOR 7 ft and VNN 6 ft over the cap |
+| best-wheelchair-ramps-under-150 | done, 5 products | KOLOTOOL, Ruedamann 4 ft, VEVOR, VNN 5 ft and 6 ft, Hipicute 10 ft over the cap; heavy overlap with the under-100 lineup, HYUNAN 4 ft leads here |
+| best-patient-lifts-under-300 | skip | Only one lift under the cap (PERLECARE stand aid, used in the under-500 guide) plus a sling accessory; search.mjs unavailable (no .env.local) |
+| best-patient-lifts-under-500 | done, 6 products | Own input had one lift under the cap; the other five come from the under-300 input (same Amazon data pull). ProTraverce second listing duplicate; Proactive Onyx no specs; slings are accessories |
+| best-night-lights-for-elderly | skip | duplicate of best-night-lights-for-seniors |
+| best-night-lights-for-seniors-under-25 | done, 6 products | GE motion light left to the motion-sensor guide; L LOHAS 0.3 W 2-pack similar to the dimmable pick; Uigos similar to Sujeet; Cravonel egg lamp is a nursery lamp; RainBowl and ToiLight 2-pack duplicate the ToiLight pick |
+| best-motion-sensor-lights-for-elderly | skip | duplicate of best-motion-sensor-lights-for-seniors |
+| best-motion-sensor-lights-for-seniors-under-25 | done, 6 products | EZVALO 6-pack, AVEVA and EZVALO 4-pack over the cap; STAR-SPANGLED cool white is a color variant; GE single 20 lm light similar to the 2-pack pick; ToiLight in the night-light guide |
+| best-flip-phones-for-elderly | skip | duplicate of best-flip-phones-for-seniors |
+| best-flip-phones-for-seniors-under-50 | skip | Only 3 flip phones under the cap across all inputs (Jitterbug Flip3, TCL Flip 3 Tracfone, renewed My Flip 2); search.mjs unavailable |
+| best-humidifiers-for-elderly | skip | duplicate of best-humidifiers-for-seniors |
+| best-humidifiers-for-seniors-under-50 | done, 6 products | Own input had none under the cap; lineup taken from the humidifiers-for-elderly input (same data pull). DREO 3 L listings duplicate each other; DREO 4 L and BREEZOME similar; Vicks warm steam vaporizer similar to the warm mist pick |
+| best-electric-can-openers-for-elderly | skip | duplicate of best-electric-can-openers-for-seniors |
+| best-electric-can-openers-for-seniors-under-25 | done, 6 products | Elitra, Cuisinart CCO-55, Kitchen Mama, Canslab and KORSKR over the cap; Hamilton Beach, Cuisinart CCO-50, Zoomsnail and MUELLER taken from other can-opener inputs (same data pull); Amazon Basics already in the main electric guide; ARCWEISSO and Muwanna similar to the handheld picks |
+| best-coffee-makers-for-elderly | skip | duplicate of best-coffee-makers-for-seniors |
+| best-coffee-makers-for-seniors-under-50 | done, 6 products | Cuisinart DCC-3200, Keurig K-Express and SYBO urn over the cap; BLACK+DECKER single-serve listing has mismatched carafe features; second Elite single-serve listing duplicate (already in main guide) |
+| best-slip-on-shoes-for-elderly | skip | duplicate of best-slip-on-shoes-for-seniors |
+| best-slip-on-shoes-for-seniors-under-50 | done, 6 products | Scurtain already in the walking-shoes under-50 guide; JOLLYPETAL listings duplicate each other and are thin; TIANYUQI similar to YHOON |
+| best-mattress-toppers-for-elderly | skip | duplicate of best-mattress-toppers-for-seniors |
+| best-mattress-toppers-for-seniors-under-50 | done, 6 products | Vive hospital overlay, Milcabe, NightHug, Biteany and DOWNCOOL over the cap; GRUSIGN and BEDLORE similar to the bamboo pad |
+| best-raised-garden-beds-for-elderly | skip | duplicate of best-raised-garden-beds-for-seniors |
+| best-raised-garden-beds-for-seniors-under-50 | done, 6 products | VIREO, Progard and Keter taken from the seniors and elderly inputs; Garden Elements brown is a duplicate listing; Backyard Expressions, Pure Garden, LEETOLLA and GYMHILL over the cap |
+| best-pickleball-paddles-for-elderly | skip | duplicate of best-pickleball-paddles-for-seniors |
+| best-pickleball-paddles-for-seniors-under-25 | skip | only 3 distinct paddles under the cap across all inputs (BAGAIL, AOPOUL, SVICX); search.mjs needs .env.local, which is absent |
+| best-white-noise-machines-for-elderly | skip | duplicate of best-white-noise-machines-for-seniors |
+| best-white-noise-machines-for-seniors-under-25 | done, 6 products | Color Noise night light model, SoundMe plug-in and BrownNoise similar to picks; YONSEN timer tops out at 60 minutes |
+| best-gait-belts-for-seniors | done, 6 products | general gait belt guide, distinct from best-with-handles-gait-belts; KkaFFe plastic buckles, Winteriew, DAOLONG and Enapiroml similar basic belts; MIHEQIKQI 10 pack is for facilities |
+| best-resistance-bands-for-seniors | done, 6 products | book listing dropped; Relaxgiant similar to Gemscream; lianjindun, Ogurey, Renoj and zhiamz similar generic sets; COFOF and RitFit similar to WHATAFIT |
+| best-bidet-attachments-for-seniors | done, 6 products | senior angle distinct from generic best-bidet-attachments; CLEAR REAR and WATERLACE similar to BIGCOW; LUXE NEO 185 similar to NEO 185 Plus; blue NEO 120 duplicate listing |
+| best-incontinence-pads-for-seniors | done, 6 products | focused on wearable pads to stay distinct from best-incontinence-pads-for-beds, plus one washable bed pad; Because 2nd listing is a larger pack; disposable underpads (Wowflash, MILDPLUS, Inspire, Curera, MED PRIDE, Stack Man, Brosive) belong to the beds guide |
+| best-smartphones-for-seniors | done, 6 products | smartphone only, distinct from best-senior-cell-phones; artfone and Easyfone are basic or flip phones; Tracfone A16 is a carrier-locked duplicate; POZZI, Huidun, Blackview and TalkCeLL similar budget phones; screen magnifier is an accessory |
+| best-floor-lamps-for-seniors | done, 6 products | magnifier floor lamps are a different product; EDISHINE, Yikuneng, VrimNowit, USTO, ROTTOGOON and Ambimall similar to picks |
+| best-reading-lamps-for-seniors | done, 6 products | general reading lamp guide, distinct from best-full-spectrum-reading-lamps-for-seniors; Brightech and Wio-Mio left out because already in the floor lamps guide; magnifier lamps are a different product |
+| best-posture-correctors-for-seniors | skip | duplicate of best-back-braces-for-posture |
+| best-foot-spas-for-seniors | done, 6 products | ionic detox machine dropped for unproven claims; Tiqollu, MODILIC, FOFOJOY, ACCOPURO and LZHYWEI similar to picks |
+| best-hand-massagers | done, 6 products | general guide; lineup kept apart from the carpal tunnel, neuropathy and arthritis guides; Burrki, COMFIER and ALLJOY finger stretch already in the arthritis guide; VqVozSua and ALLJOY used in the condition guides |
+| best-hand-massagers-for-carpal-tunnel | done, 5 products | Burrki already in the arthritis guide; CINCOM in the general guide; second VqVozSua listing is a duplicate |
+| best-hand-massagers-for-neuropathy | done, 5 products | VqVozSua, Arace and BothLin used in sibling guides; ALLJOY finger stretch and COMFIER already in the arthritis guide |
+| best-hand-massagers-for-home | skip | duplicate of best-hand-massagers |
+| best-massage-cushions-for-seniors | done, 6 products | senior angle distinct from best-massage-cushions; CILI, COMFIER and comrelax 8-motor already in that guide; Snailax shiatsu similar to Mynt; second KNONNETD listing similar |
+| best-electric-jar-openers-for-arthritis | done, 5 products | avoided picks in best-electric-jar-openers; Robotwist skipped (in 2 guides); Humutan B0HJ5DYM4J duplicate listing dropped |
+| best-electric-jar-openers-for-weak-hands | skip | duplicate of best-electric-jar-openers-for-arthritis (same products and intent, listings target both) |
+| best-electric-jar-openers-for-one-handed-use | done, 5 products | Besmon, Robotwist, sinmajor taken from sibling inputs; 4 of 5 also in best-electric-jar-openers, angle is one-hand operation |
+| best-electric-jar-openers-for-stuck-lids | skip | duplicate of best-electric-jar-openers (every electric opener targets stuck lids) |
+| best-stand-mixers-for-seniors | done, 6 products | distinct from best-lightweight-stand-mixers (full-size and handling angle); no overlap with that guide; Kitchen in the box color variant and cookbook dropped |
+| best-sock-aids | done, 6 products | type-based angle; no overlap with best-sock-aids-for-seniors; DMI, Sammons Preston 30 in, JFMkaer from sibling inputs; CAidRE B0BX2K78CJ duplicate listing dropped |
+| best-sock-aids-for-after-hip-replacement | done, 5 products | kits plus one standalone aid; Phantawell 6PC dropped as near-identical to Nourislif |
+| best-sock-aids-for-after-knee-surgery | done, 5 products | Easy Sock Ox also in best-sock-aids-for-seniors (reused for remover angle); AHIER from back-pain input |
+| best-sock-aids-for-back-pain | done, 5 products | no overlap with best-sock-aids-for-seniors |
+| best-dressing-aids-for-seniors | done, 5 products | one aid per task; no overlap with best-dressing-aids-for-limited-mobility; DMI button hook and CAidRE kit from sibling inputs |
+| best-long-handled-shoe-horns | done, 6 products | length and material angle; no overlap with best-long-handled-shoe-horns-for-seniors |
+| best-long-handled-shoe-horns-for-arthritis | done, 5 products | handle comfort angle; no overlap with seniors or generic shoe horn guides |
+| best-long-handled-shoe-horns-for-after-hip-replacement | done, 5 products | JFMkaer also in best-dressing-aids-for-seniors; JJDPARTS, Velette, Fanwer 33.5, MarginZen unused elsewhere |
+| best-long-handled-shoe-horns-for-back-pain | done, 5 products | TriPro also in seniors guide, Phantawell also in sock aids for back pain; 2 web searches (1 first pass + 1 rerun); rerun added a loosen-laces tip and softened the length claim |
+| best-long-handled-shoe-horns-for-limited-mobility | skip | duplicate of best-long-handled-shoe-horns-for-seniors (existing guide, same intent and product pool) |
+| best-house-shoes-for-seniors | skip | duplicate of best-non-slip-slippers-for-seniors (line 4 of round-04-slugs.txt) |
+| best-leg-elevation-pillows-for-seniors | done, 5 products | senior and post-surgery angle; no overlap with best-wedge-leg-elevation-pillows; KingPavonini B0BWF6V8Y2 near-duplicate dropped; 2 web searches (1 first pass + 1 rerun); rerun added slight knee bend and a heart/circulation check note |
+| best-body-pillows-for-seniors | done, 6 products | 2 web searches (both in rerun); dementia FAQ no longer says usually safe, asks the care team first |
+| best-cooling-pillows-for-hot-sleepers | skip | duplicate of best-pillows-for-cooling (existing guide) |
+| best-cooling-pillows-for-night-sweats | done, 5 products | no overlap with existing cooling pillow guides; pillowcase and gel pad dropped as accessories; 2 web searches (1 first pass + 1 rerun); rerun clarified that gel and cool-touch fabric warm with body heat |
+| best-cooling-pillows-for-menopause | skip | duplicate of best-cooling-pillows-for-night-sweats (line 326, same intent) |
+| best-heated-seat-cushions-for-seniors | done, 6 products | 2 searches; Snailax skipped (already in 2 guides) |
+| best-lightweight-irons-for-seniors | done, 6 products | 2 searches; golf iron sets in input excluded; weights not published by makers |
+| best-garden-kneelers | done, 6 products | 2 searches; products not used in existing best-garden-kneelers-for-seniors; TITIUNCLE listing has conflicting capacity, lower used |
+| best-garden-kneelers-for-gardening | skipped | duplicate of best-garden-kneelers (0 searches) |
+| best-garden-kneelers-for-arthritis | done, 6 products | 2 searches; no overlap with best-garden-kneelers or the existing -for-seniors guide |
+| best-garden-kneelers-for-knee-pain | done, 6 products | 2 searches; VEVOR 11in listing has conflicting capacity, lower used |
+| best-travel-pillows-for-seniors | done, 6 products | 2 searches |
+| best-luggage-for-seniors | done, 6 products | 2 searches |
+| best-emergency-kits-for-seniors | done, 6 products | 2 searches; mixed kit types (go-bag, fridge info packets, first aid); excluded books and the medical alert system |
+| best-portable-power-stations-for-seniors | done, 6 products | 2 searches |
+| best-eye-masks-for-seniors | done, 6 products | 2 searches; input categorySlug was health-monitoring, used comfort-daily-living to match best-weighted-eye-masks; YFONG skipped (in existing weighted guide) |
+| best-knee-scooters-for-after-foot-surgery | done, 6 products | 2 searches; Vive and BlessReach 350 lb reused from existing best-knee-scooters; Aojin borrowed from broken-ankles input |
+| best-knee-scooters-for-broken-ankles | skipped | duplicate of best-knee-scooters-for-after-foot-surgery (same non-weight-bearing use and same product pool; remaining inputs are duplicate BlessReach listings) (0 searches) |
+| best-smart-watches | done, 6 products | 2 searches; no overlap with existing best-smart-watches-for-seniors |
+| best-smart-watches-for-low-vision | done, 5 products | 2 searches; includes talking and large-print watches |
+| best-smart-watches-for-large-screens | skipped | duplicate of best-smart-watches-for-low-vision (0 searches) |
+| best-smart-watches-for-fall-detection | done, 6 products | 2 searches; Seculife borrowed from dementia input; CoCo is a color variant of the model in existing smart-watches-for-seniors |
+| best-smart-watches-for-dementia | skipped | 0 searches; duplicate of best-smart-watches-for-fall-detection (same on-topic pool: Fajocru, Seculife, CoCo, Audar) |
+| best-smart-watches-for-heart-rate | done, 6 products | 2 searches; BP readings flagged as estimates (FDA warning on unauthorized BP devices) |
+| best-smart-watches-for-gps-tracking | skipped | 0 searches; input mostly kids' 4G watches, fewer than 4 on-topic senior products; senior GPS models covered in fall-detection |
+| best-smart-watches-for-women | done, 6 products | 2 searches; Apple Watch SE 3 Midnight borrowed from best-smart-watches input (color variant of model in smart-watches-for-seniors); duplicate aeac 1.85 in listing dropped |
+| best-electric-kettles | done, 5 products | 2 searches; avoided all models in existing best-electric-kettles-for-seniors; Breville, Chefman 1.8L and Amazon Basics 1L left for -for-arthritis; Chefman listing says 5 and 7 presets, flagged |
+| best-electric-kettles-for-arthritis | done, 5 products | 2 searches; Breville and Amazon Basics 1L borrowed from best-electric-kettles input; no overlap with -for-seniors or best-electric-kettles; makers list no weights |
