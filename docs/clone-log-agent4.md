@@ -237,3 +237,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-dressing-aids-for-seniors | done, 5 products | one aid per task; no overlap with best-dressing-aids-for-limited-mobility; DMI button hook and CAidRE kit from sibling inputs |
 | best-long-handled-shoe-horns | done, 6 products | length and material angle; no overlap with best-long-handled-shoe-horns-for-seniors |
 | best-long-handled-shoe-horns-for-arthritis | done, 5 products | handle comfort angle; no overlap with seniors or generic shoe horn guides |
+| best-long-handled-shoe-horns-for-after-hip-replacement | done, 5 products | JFMkaer also in best-dressing-aids-for-seniors; JJDPARTS, Velette, Fanwer 33.5, MarginZen unused elsewhere |
