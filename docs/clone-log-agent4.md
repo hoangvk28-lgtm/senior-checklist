@@ -135,3 +135,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-pill-organizers-for-weekly-use | skip | duplicate of best-pill-organizers (a weekly 7-day box is the standard pill organizer) |
 | best-air-fryers | skip | duplicate of best-air-fryers-for-seniors |
 | best-air-fryers-for-one-person | skip | duplicate of best-air-fryers-for-small-kitchens (same small-basket fryers) |
+| best-reacher-grabbers-for-kitchens | skip | duplicate of best-reacher-grabbers-for-high-shelves (kitchen reaching is the upper-cabinet task; same candidate pool) |
