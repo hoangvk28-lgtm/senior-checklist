@@ -145,3 +145,6 @@
 | best-walker-trays-for-seniors | done | 6 products; standard folding walker trays, Drive 10125 left out (listing capacity looked wrong) |
 | best-balance-boards-for-seniors | done | 6 products; rocker boards first, roller/7-in-1 boards excluded as unsafe for seniors |
 | best-button-hooks-for-seniors | done | 6 products; similar tools, PINGARA listing shows no zipper pull |
+| best-outdoor-rocking-chairs-for-seniors | done | 6 products; 4 HDPE porch rockers plus 2 portable folding rockers; papasan rockers left out |
+| best-memory-foam-mattress-toppers | done | 6 products; separate pool from toppers-for-arthritis |
+| best-bidet-attachments | done | 6 products; attachments only, no overlap with bidet seat guides |
