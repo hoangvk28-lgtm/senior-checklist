@@ -246,3 +246,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-cooling-pillows-for-hot-sleepers | skip | duplicate of best-pillows-for-cooling (existing guide) |
 | best-cooling-pillows-for-night-sweats | done, 5 products | no overlap with existing cooling pillow guides; pillowcase and gel pad dropped as accessories; 1 web search (budget ran out) |
 | best-cooling-pillows-for-menopause | skip | duplicate of best-cooling-pillows-for-night-sweats (line 326, same intent) |
+| best-heated-seat-cushions-for-seniors | done, 6 products | 2 searches; Snailax skipped (already in 2 guides) |
