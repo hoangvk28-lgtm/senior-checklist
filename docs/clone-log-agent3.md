@@ -156,3 +156,7 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-christmas-gifts-for-seniors | done | 6 gifts; a profanity-titled password logbook and a chocolate basket in the input left out |
 | best-birthday-gifts-for-seniors | done | 6 products; ageist memory gag items left out |
 | best-valentines-day-gifts-for-seniors | done | 6 products; non-grip fuzzy socks left out (slip risk) |
+| best-thanksgiving-gifts-for-seniors | done | 6 products; bulk party favors, graduation tumbler and gag snack left out |
+| best-get-well-gifts-for-seniors | done | 6 products; candle left out (fire risk with oxygen), GiftPeak candle flagged |
+| best-sympathy-gifts-for-seniors | done | 6 products; mom-only memorial ornaments and butterfly left out (suit adult children, not a grieving senior) |
+| best-housewarming-gifts-for-seniors | done | 6 products; candles with flame, crystal tree and crochet toast left out; grinder pooled from own input |
