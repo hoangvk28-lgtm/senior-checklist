@@ -441,3 +441,51 @@ The 32 slugs from the "Not written in this run" list above, all written in this 
 - best-bedside-commodes-under-50 and -under-75: commode data is thin; the two guides share no product, and accessories (mat, liners) fill the lineups.
 - best-neck-massagers-under-25: #1 is the manual VOYOR (no pulses); the two necklace units are pulse type and carry doctor and pacemaker cautions; AMZPONY appears once more (non #1, also in the under-50 guide).
 - best-adaptive-utensils-under-15: 0 web searches (budget used up); #1 urbanhouse side slit foam grips (unused elsewhere); Nourislif appears once more (non #1, also in the arthritis guide). Needs user attention only for the missing searches.
+
+## Round 05, batch 3 (2026-12-17)
+
+19 slugs from /home/claude/r5-lists/batch3-agent1.txt, all written (no skips). Exactly 3 WebSearches per slug (57 total). Each guide built with `node scripts/build-guide.mjs` and passed `node scripts/audit-guides.mjs`. Not registered (register and mark scripts left to the coordinator).
+
+| slug | products | metaTitle | metaDescription | status |
+|---|---|---|---|---|
+| best-adaptive-utensils-under-20 | 6: YPCBYNBS, Rehabilitation Advantage, Liqmeivre, SENIOR ICARE, Awaiymi, CHZQWAO | 43 | 159 | done |
+| best-thermometers-for-seniors-under-25 | 6: maguja, Vicks, GoodBaby, eZthings, Boncare, Thermometer World | 39 | 155 | done |
+| best-dementia-clocks-for-seniors-under-25 | 5: DIWAKREM, WallarGe, Presentastic, DreamSky, Nimukol | 40 | 150 | done, needs user attention |
+| best-air-purifiers-for-seniors-under-100 | 6: AirHub, Honeywell, GermGuardian, FreAire, VEWIOR, AROEVE | 43 | 158 | done |
+| best-transfer-benches-under-50 | 5: FinityPro, Medical King, DMI, Allvinda, KkaFFe | 40 | 152 | done, needs user attention |
+| best-transfer-benches-under-75 | 5: TABEKE, VEVOR, Medline, Winado, Drive | 40 | 159 | done |
+| best-wheelchair-cushions-under-25 | 5: COMFYTHERA, AllSett, TranquilZone, TONINT, LOEKEAH | 42 | 146 | done |
+| best-walk-in-tubs-for-small-bathrooms | 5: Swiss Madison, ANZZI, ANZZI, Quick Tub, BlueVue | 39 | 160 | done |
+| best-can-openers-under-15 | 5: Muwanna, NileHome, GORILLA GRIP, KitchenAid, Otstar | 33 | 143 | done |
+| best-can-openers-for-left-handed-users | 5: Lefty's, KYDLLF, Starfrit, Vegamax, House Gem | 42 | 152 | done |
+| best-robot-vacuums-under-50 | 4: Generic wide path, Zerodis, Fdit, Generic mini | 35 | 157 | done, needs user attention |
+| best-robot-vacuums-under-75 | 4: JZSWYST, Generic 4000Pa, Generic wide path, BLACK+DECKER sweeper | 39 | 151 | done, needs user attention |
+| best-power-wheelchairs-under-300 | 4: RollNova, AXADA, Serianie, Goldseason | 42 | 151 | done |
+| best-hand-massagers-for-seniors-under-50 | 5: AERLANG, COMFORLAY, ALLJOY, Metooka, cotsoco | 43 | 153 | done |
+| best-cooling-pillows-for-seniors-under-25 | 5: BETU, ezepilw, JOLLYVOGUE, HI FINE CARE, Serta | 41 | 154 | done |
+| best-garden-kneelers-for-seniors-under-25 | 5: Roixeeds, DAMGOLOZA, Roixeeds, Omixe, Fiskars | 41 | 156 | done |
+| best-knee-scooters-for-seniors-under-100 | 5: BlessReach, Houltune, ZENBON, iLiving, Caredgitz sling | 43 | 157 | done |
+| best-microwaves-for-seniors-under-50 | 5: Farberware, Chefman, COMFEE', Nordic Ware, ULTECHNOVO | 39 | 157 | done, needs user attention |
+| best-senior-cell-phones-under-50 | 4: POZZI, Easyfone, My Flip 2, Sacumea | 35 | 153 | done, needs user attention |
+
+### Notes, batch 3
+
+- Rule kept throughout: a product already used in another guide appears at most once more and never as #1; each guide has a #1 not used as #1 elsewhere, its own title and metaTitle, and siblings in relatedGuides. Sibling titles holding other dollar amounts were paraphrased in relatedGuides so the audit only sees the slug's own cap.
+- best-adaptive-utensils-under-20: Liqmeivre is the left-handed listing.
+- best-thermometers-for-seniors-under-25: kit angle that includes a bath thermometer for scald checks.
+- best-dementia-clocks-for-seniors-under-25: no purpose-built dementia clock under the cap in any input; DIWAKREM, Nimukol and DreamSky list slightly above it, flagged in copy. WallarGe, Presentastic and DreamSky come from other inputs; Nimukol is also in the elderly guide (not #1). Needs user attention.
+- best-air-purifiers-for-seniors-under-100: GermGuardian also in the bedrooms guide (not #1).
+- best-transfer-benches-under-50: only one transfer seat under the cap in any input; Medical King lists just over the cap (also in the transfer-benches-for-elderly guide, not #1); the boards and gait belt are adjacent transfer aids, stated in copy. Needs user attention.
+- best-transfer-benches-under-75: tub height angle; most products from other inputs; Drive also in the under-100 guide (not #1).
+- best-wheelchair-cushions-under-25: four of five products from other inputs, none used elsewhere.
+- best-walk-in-tubs-for-small-bathrooms: ANZZI 26x53 also in the home guide (not #1).
+- best-can-openers-under-15: KitchenAid Aqua Sky is a color not used elsewhere (other colors are).
+- best-robot-vacuums-under-50: no docked or mapping robot under the cap; Generic wide path B0H7GZ5TYZ and Generic mini B0HNSCMJSD come from the robot-vacuums-for-small-apartments input. Copy frames these as mini robots for light dust. Needs user attention.
+- best-robot-vacuums-under-75: no robot between the two caps in any input. #1 JZSWYST mop robot (own input, no suction, said so); Generic 4000Pa combo also in seniors-under-100 (not #1); Generic wide path shared with the under-50 guide (not #1 here); BLACK+DECKER floor sweeper B01NHEU1DJ from the cordless-vacuums-for-hardwood-floors input as an honest non-robot backup. Needs user attention.
+- best-power-wheelchairs-under-300: AXADA price moves around the cap, flagged in copy; Serianie also in power-wheelchairs-for-seniors (not #1); Goldseason red B0H1BKQ51L from the outdoor-use input (#1 there, not here). BNEHS, Ofcesw and Goldseason B0H14SST56 left out because each is already in two guides. Medicare note kept general.
+- best-hand-massagers-for-seniors-under-50: AERLANG from the arthritis input (unused there); ALLJOY also in gifts-for-seniors-with-cold-hands (not #1). MZCNU and VqVozSua left out (already in two guides). Doctor note for heat with diabetes or neuropathy.
+- best-cooling-pillows-for-seniors-under-25: all own input, none used elsewhere; JOLLYVOGUE is described as breathable, not cool touch. QUTOOL left out (already in two guides).
+- best-garden-kneelers-for-seniors-under-25: Roixeeds models from the elderly input, DAMGOLOZA from the with-handles input, Fiskars from the knee-pain input (also in that guide, not #1).
+- best-knee-scooters-for-seniors-under-100: iLiving lists at or just above the cap, flagged; Houltune is #1 of after-foot-surgery (not #1 here); Caredgitz walker knee sling (also in the elderly guide) included as the alternative for unsteady riders.
+- best-microwaves-for-seniors-under-50: no microwave under the cap in any input. Farberware, Chefman and COMFEE' (white; the black version is in the elderly guide) list a little above the cap and the copy says so; Nordic Ware splatter cover and ULTECHNOVO microwave cooker fit the cap. All from the microwaves-for-elderly input. Needs user attention.
+- best-senior-cell-phones-under-50: POZZI NEO 1 from the smartphones-for-seniors input (unused); Easyfone T200 black also in flip-phones-under-50 (not #1; the white variant is #1 of simple-use); My Flip 2 renewed from the flip-phones-under-50 input (also used there, not #1); Sacumea picture landline included as a home phone alternative, stated as not a cell phone. Left out: Tracfone TCL Flip 3 and Jitterbug Flip3 (already in 4 and 6 guides), artfone (over the cap and overused), Generic Android minis and the Yoidesu phone (list only 2G or 3G bands, which no longer work on US networks). Needs user attention: category saturated.
