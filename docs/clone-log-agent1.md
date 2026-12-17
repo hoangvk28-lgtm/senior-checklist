@@ -154,3 +154,6 @@
 | best-heated-seat-cushions-for-cars | skip | pool has 6 non-heated cushions and heated pads whose data never states a 12V car plug; only 1 (USB, car charger) confirmed for car use |
 | best-orthopedic-diabetic-shoes | done | 6 shoes; 3 of 6 are thin zero drop barefoot style, guide flags podiatrist check |
 | best-full-spectrum-reading-lamps-for-seniors | done | 6 lamps; light therapy lamps excluded; two Lavish Home lamps share a frame (LED vs PL-27W bulb) |
+| best-sit-to-stand-aids-for-elderly | done | 4 rolling stand assist lifts + 2 couch/freestanding handles |
+| best-with-handles-gait-belts | done | 5 belts + 1 vest; Medical king (unverified 500 lb claim) and handle-less COW&COW excluded |
+| best-lightweight-stand-mixers | done | 6 compact and 2-in-1 mixers; full-size KitchenAid, commercial and 6+ qt mixers excluded; only Kitchen in the Box publishes weight |
