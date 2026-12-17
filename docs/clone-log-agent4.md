@@ -266,3 +266,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-smart-watches-for-dementia | skipped | 0 searches; duplicate of best-smart-watches-for-fall-detection (same on-topic pool: Fajocru, Seculife, CoCo, Audar) |
 | best-smart-watches-for-heart-rate | done, 6 products | 2 searches; BP readings flagged as estimates (FDA warning on unauthorized BP devices) |
 | best-smart-watches-for-gps-tracking | skipped | 0 searches; input mostly kids' 4G watches, fewer than 4 on-topic senior products; senior GPS models covered in fall-detection |
+| best-smart-watches-for-women | done, 6 products | 2 searches; Apple Watch SE 3 Midnight borrowed from best-smart-watches input (color variant of model in smart-watches-for-seniors); duplicate aeac 1.85 in listing dropped |
