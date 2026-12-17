@@ -221,3 +221,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-posture-correctors-for-seniors | skip | duplicate of best-back-braces-for-posture |
 | best-foot-spas-for-seniors | done, 6 products | ionic detox machine dropped for unproven claims; Tiqollu, MODILIC, FOFOJOY, ACCOPURO and LZHYWEI similar to picks |
 | best-hand-massagers | done, 6 products | general guide; lineup kept apart from the carpal tunnel, neuropathy and arthritis guides; Burrki, COMFIER and ALLJOY finger stretch already in the arthritis guide; VqVozSua and ALLJOY used in the condition guides |
+| best-hand-massagers-for-carpal-tunnel | done, 5 products | Burrki already in the arthritis guide; CINCOM in the general guide; second VqVozSua listing is a duplicate |
