@@ -472,33 +472,33 @@
     "headers": [
      "Model",
      "Fold type",
-     "Hand effort"
+     "What it takes"
     ],
     "rows": [
      [
       "Saker",
       "One-hand fold",
-      "Low"
+      "Maker says one hand"
      ],
      [
       "TomCare",
       "Spring locks both sides",
-      "Moderate"
+      "Press both locks"
      ],
      [
       "Byhagern",
       "Spring-loaded legs",
-      "Moderate"
+      "Press to fold legs"
      ],
      [
       "Aimerla K5",
       "Snap-lock",
-      "Low to moderate"
+      "Snap shut in seat mode"
      ],
      [
       "BESTHLS",
       "Snap fold",
-      "Low to moderate"
+      "Snap open and closed"
      ]
     ]
    }
