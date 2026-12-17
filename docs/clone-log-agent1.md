@@ -45,3 +45,45 @@
 | best-electric-mobility-scooters-for-seniors | skip | duplicate of best-mobility-scooters |
 | best-all-terrain-mobility-scooters-for-seniors | skip | duplicate of best-mobility-scooters-for-outdoor-use |
 | best-easy-on-compression-socks-for-seniors | done | 5 products; sock aids dropped (accessories, two RMS aids say not for compression socks); cerpite and Doctor's Select left out (already in best-compression-socks-for-seniors); Iambamboo dropped (no easy-on design); Copper Fit states no mmHg level, noted in copy |
+
+## Round 03
+
+| slug | status | note |
+|---|---|---|
+| best-air-purifiers-for-seniors | done | 6 products; AIRTOK, AIUZLK, MOOKA, ECOSELF, VOOPNU, FULMINARE left out (no verified CADR or vague coverage claims) |
+| best-hospital-beds-for-home-care | skip | duplicate of best-hospital-beds-for-seniors (round 01/02) |
+| best-zero-gravity-chairs | skip | duplicate of best-zero-gravity-chairs-for-patios (same outdoor lounger intent) |
+| best-zero-gravity-chairs-for-outdoor-use | skip | duplicate of best-zero-gravity-chairs-for-patios |
+| best-power-lift-recliners-for-seniors | skip | duplicate of best-lift-chairs-for-elderly |
+| best-assist-bed-rails-for-seniors | skip | duplicate of best-bed-rails-for-seniors |
+| best-power-wheelchairs | skip | duplicate of best-power-wheelchairs-for-seniors |
+| best-lightweight-transport-wheelchairs | skip | duplicate of best-transport-wheelchairs-for-seniors |
+| best-power-lift-recliners | skip | duplicate of best-lift-chairs-for-elderly |
+| best-assist-bed-rails | skip | duplicate of best-bed-rails-for-seniors |
+| best-oversized-zero-gravity-chairs | skip | duplicate of best-heavy-duty-zero-gravity-chairs |
+| best-wheelchair-ramps | skip | duplicate of best-wheelchair-ramps-for-home |
+| best-transfer-benches | skip | duplicate of best-transfer-benches-for-elderly |
+| best-walk-in-tubs | skip | duplicate of best-walk-in-tubs-for-seniors |
+| best-coccyx-cushions-for-tailbone-pain | skip | duplicate of best-coccyx-cushions |
+| best-bed-alarms-for-fall-prevention | skip | duplicate of best-bed-alarms-for-seniors |
+| best-sock-aids-for-arthritis | skip | duplicate of best-sock-aids-for-seniors |
+| best-folding-wheelchair-ramps | skip | duplicate of best-portable-wheelchair-ramps |
+| best-electric-patient-lifts | skip | duplicate of best-patient-lifts (lineup already mostly electric) |
+| best-with-handles-garden-kneelers | skip | duplicate of best-garden-kneelers-for-seniors |
+| best-steerable-knee-scooters | skip | duplicate of best-knee-scooters |
+| best-transfer-boards-for-wheelchair-users | skip | duplicate of best-transfer-boards-for-seniors |
+| best-button-hooks-for-arthritis | skip | duplicate of best-button-hooks-for-seniors |
+| best-heated-massage-cushions | skip | duplicate of best-massage-cushions |
+| best-bidet-toilet-seats-for-seniors | skip | duplicate of best-bidet-toilet-seats |
+| best-blood-pressure-monitors-for-seniors | skip | duplicate of best-blood-pressure-monitors |
+| best-heating-pads-for-seniors | skip | duplicate of best-heating-pads |
+| best-gifts-for-elderly-mom | skip | duplicate of best-gifts-for-elderly-women |
+| best-gifts-for-elderly-men | skip | duplicate of best-gifts-for-elderly-dad |
+| best-gifts-for-seniors-with-alzheimers | skip | duplicate of best-gifts-for-seniors-with-dementia |
+| best-hospital-beds-for-bariatric | done | 5 products; HaiyoHBED left out (already in best-hospital-beds-for-seniors); second Medacure (7 in low base, same frame) mentioned in copy; mattresses dropped (accessories) |
+| best-heavy-duty-zero-gravity-chairs | done | 5 products; Suteck B0DHZL96B8 and PHI VILLA 2-pack left out (already in patio guide); Sweetcrispy and Amazon Basics dropped (no heavy-duty rating) |
+| best-indoor-zero-gravity-chairs | done | 5 products; outdoor-only loungers (DUMOS, VINGLI, Sweetcrispy, ZENPETIO) left out as off-topic for indoor use |
+| best-lightweight-vacuums | done | 6 products; no-name cordless sticks with unverifiable kPa claims dropped; Bissell 2033M is the same machine as 2033 (one kept) |
+| best-lightweight-vacuums-for-hardwood-floors | done | 6 products; HFFLH dropped (near-identical listing to Meskos); Bissell 2033M also appears in best-lightweight-vacuums as 2033 (same machine, kept for hard-floor intent) |
+| best-stick-lightweight-vacuums | done | 6 products; Shark Rocket Pro DLX left out (Rocket models already in sibling guides); no-name 50 kPa cordless sticks dropped |
+| best-upright-lightweight-vacuums | done | 6 products; Bissell CleanView Compact left for best-lightweight-vacuums; Shark NV356E and NV352 are colour/variant listings of the Navigator (NV360 kept); Airspeed NEU10AE5 is the blue listing of the NEU10AE4 in the general guide |
