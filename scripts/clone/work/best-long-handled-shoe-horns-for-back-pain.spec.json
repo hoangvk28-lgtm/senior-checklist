@@ -261,7 +261,7 @@
  "buyingCriteria": [
   {
    "criterion": "Stand-up length",
-   "explanation": "31 inches or more, like the OFITMAGIC or Geelin, lets most people stand tall."
+   "explanation": "31 inches or more, like the OFITMAGIC or Geelin, suits standing use for most adults. Shorter users can go shorter."
   },
   {
    "criterion": "Rigidity",
@@ -516,7 +516,7 @@
   },
   {
    "q": "What shoes help back pain?",
-   "a": "Slip-ons with a firm heel cup are easiest. Ask your therapist."
+   "a": "Slip-ons with a firm heel cup are easiest. Loosen laces or straps first so the heel slides in without force. Ask your therapist."
   }
  ],
  "relatedGuides": [],

@@ -288,7 +288,7 @@
   {
    "spec": "Above heart level",
    "meaning": "Feet higher than the chest when lying.",
-   "watchFor": "Ask your doctor how high."
+   "watchFor": "Ask your doctor first, especially with heart or circulation problems."
   },
   {
    "spec": "High-density foam",
@@ -496,7 +496,7 @@
  "faq": [
   {
    "q": "How high should I elevate my legs?",
-   "a": "Usually so the feet are above heart level when lying down. Ask your doctor for your own target."
+   "a": "Usually so the feet are above heart level when lying down, with a slight bend at the knee rather than a locked-straight leg. Ask your doctor for your own target."
   },
   {
    "q": "Can I sleep with it all night?",

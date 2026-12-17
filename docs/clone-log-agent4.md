@@ -238,13 +238,13 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-long-handled-shoe-horns | done, 6 products | length and material angle; no overlap with best-long-handled-shoe-horns-for-seniors |
 | best-long-handled-shoe-horns-for-arthritis | done, 5 products | handle comfort angle; no overlap with seniors or generic shoe horn guides |
 | best-long-handled-shoe-horns-for-after-hip-replacement | done, 5 products | JFMkaer also in best-dressing-aids-for-seniors; JJDPARTS, Velette, Fanwer 33.5, MarginZen unused elsewhere |
-| best-long-handled-shoe-horns-for-back-pain | done, 5 products | TriPro also in seniors guide, Phantawell also in sock aids for back pain; only 1 web search succeeded, shared search budget ran out |
+| best-long-handled-shoe-horns-for-back-pain | done, 5 products | TriPro also in seniors guide, Phantawell also in sock aids for back pain; 2 web searches (1 first pass + 1 rerun); rerun added a loosen-laces tip and softened the length claim |
 | best-long-handled-shoe-horns-for-limited-mobility | skip | duplicate of best-long-handled-shoe-horns-for-seniors (existing guide, same intent and product pool) |
 | best-house-shoes-for-seniors | skip | duplicate of best-non-slip-slippers-for-seniors (line 4 of round-04-slugs.txt) |
-| best-leg-elevation-pillows-for-seniors | done, 5 products | senior and post-surgery angle; no overlap with best-wedge-leg-elevation-pillows; KingPavonini B0BWF6V8Y2 near-duplicate dropped; 1 web search (budget ran out) |
-| best-body-pillows-for-seniors | done, 6 products | 0 web searches: shared search budget used up |
+| best-leg-elevation-pillows-for-seniors | done, 5 products | senior and post-surgery angle; no overlap with best-wedge-leg-elevation-pillows; KingPavonini B0BWF6V8Y2 near-duplicate dropped; 2 web searches (1 first pass + 1 rerun); rerun added slight knee bend and a heart/circulation check note |
+| best-body-pillows-for-seniors | done, 6 products | 2 web searches (both in rerun); dementia FAQ no longer says usually safe, asks the care team first |
 | best-cooling-pillows-for-hot-sleepers | skip | duplicate of best-pillows-for-cooling (existing guide) |
-| best-cooling-pillows-for-night-sweats | done, 5 products | no overlap with existing cooling pillow guides; pillowcase and gel pad dropped as accessories; 1 web search (budget ran out) |
+| best-cooling-pillows-for-night-sweats | done, 5 products | no overlap with existing cooling pillow guides; pillowcase and gel pad dropped as accessories; 2 web searches (1 first pass + 1 rerun); rerun clarified that gel and cool-touch fabric warm with body heat |
 | best-cooling-pillows-for-menopause | skip | duplicate of best-cooling-pillows-for-night-sweats (line 326, same intent) |
 | best-heated-seat-cushions-for-seniors | done, 6 products | 2 searches; Snailax skipped (already in 2 guides) |
 | best-lightweight-irons-for-seniors | done, 6 products | 2 searches; golf iron sets in input excluded; weights not published by makers |
