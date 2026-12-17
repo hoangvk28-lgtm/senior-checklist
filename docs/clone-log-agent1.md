@@ -129,3 +129,7 @@
 | best-senior-cell-phones | done | 6 phones; Galaxy A16 (Tracfone) is a mainstream smartphone included for comparison |
 | best-dementia-clocks | done | 6 clocks; SSYA 11.5 used (7 in variant B07Y3F84PP already in gifts guide) |
 | best-shiatsu-neck-massagers | done | 5 massagers; Zyllion and Nekteck skipped (in back-massagers guide) |
+| best-heated-neck-massagers | done | 5 massagers; Lenmen heat-only wrap left out (not a massager) |
+| best-bed-alarms-for-seniors | done | 6 systems; listing regulatory and response-time claims left out |
+| best-electric-jar-openers | done | 6 openers; KITCHENMUH skipped (in jar-openers guide) |
+| best-cooling-pillows-for-neck-pain | done | 6 contour pillows; two VJASD models (different heights); cooling is cover-based, stated honestly |
