@@ -1,0 +1,248 @@
+{
+  "guideSlug": "best-air-purifiers-for-bedrooms",
+  "categorySlug": "comfort-daily-living",
+  "mainKeyword": "air purifiers for bedrooms",
+  "guideTitle": "Best Air Purifiers for Bedrooms (2026)",
+  "metaTitle": "Air Purifiers for Bedrooms (2026)",
+  "metaDescription": "Bedroom air purifiers compared on verified CADR for your room size, sleep-mode noise, displays that turn off at night, sensors and filter upkeep.",
+  "lastUpdated": "2026-12-17",
+  "readTime": "11 min",
+  "heroImage": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
+  "expertTake": "Our top air purifier for bedrooms is the Levoit Core 300-P, because its AHAM-verified CADR of 143 CFM for smoke cleans a 222 square foot bedroom 4.8 times an hour and its filter stays HEPA-grade even in quiet sleep mode. For light sleepers, the Levoit Eleva 300X runs at 20 dB and dims its display automatically with a light sensor. For a large primary bedroom, the Levoit Vital 200S-P covers 388 square feet at the same rate. Skip a purifier whose display or night light cannot be switched off; light in the bedroom can disturb sleep as much as noise.",
+  "introParagraphs": [
+    "The bedroom is where an air purifier earns its keep, since most people spend about a third of the day breathing that air. For older adults who wake easily, the best bedroom purifier is not the strongest one, but the one that cleans the room well on a quiet setting, keeps its lights off at night and is easy to look after.",
+    "We compared bedroom air purifiers on AHAM-verified clean air delivery rate and air changes for typical bedroom sizes, sleep-mode noise, display and light control, sensors and auto modes, and filter upkeep. Our top picks come first, followed by a closer look at each model, a spec decoder and placement tips. Anyone with a lung or heart condition should ask their doctor how to use a purifier as part of their care."
+  ],
+  "products": [
+    {
+      "id": "B07VVK39F7",
+      "rank": 1,
+      "badge": "Best Overall",
+      "name": "Levoit Core 300-P True HEPA Air Purifier",
+      "amazonUrl": "https://www.amazon.com/dp/B07VVK39F7?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/419EDCYNm+L._SL500_.jpg",
+      "price": "",
+      "specs": ["AHAM CADR 143 CFM", "4.8 ACH in 222 ft²", "HEPA-grade in sleep mode", "56W motor"],
+      "specList": [
+        {"label": "Certification", "value": "AHAM Verifide"},
+        {"label": "CADR", "value": "143 CFM smoke, 153 dust, 167 pollen"},
+        {"label": "Room", "value": "4.8 ACH in 222 ft²; 1 ACH in 1,073 ft²"},
+        {"label": "Filter", "value": "HEPA-grade in sleep mode (IEST RP C001.7)"},
+        {"label": "Motor", "value": "56W high-torque"},
+        {"label": "Modes", "value": "Quiet sleep mode"}
+      ],
+      "description": "The Levoit Core 300-P suits most bedrooms. Its AHAM-verified CADR of 143 CFM for smoke, 153 for dust and 167 for pollen cleans a 222 square foot room 4.8 times an hour, enough for allergy-level cleaning in a typical bedroom. Levoit notes the filter performs at HEPA grade even in sleep mode, so quiet nights do not mean poor filtering.\n\nIt has no air quality sensor, so it runs at the speed you choose. Compared with the Eleva 300X, it is simpler with fewer features. Use genuine Levoit filters, which the maker says fit best.\n\nPlace it a few feet from the bed, off to the side, so it does not blow directly on the sleeper.",
+      "bestFor": "Typical bedrooms around 220 square feet.",
+      "pros": ["AHAM-verified CADR for a full bedroom", "HEPA-grade filtering in sleep mode", "Simple controls", "Compact footprint"],
+      "cons": ["No air quality sensor", "Use brand filters for best fit"]
+    },
+    {
+      "id": "B0GWLVKN9T",
+      "rank": 2,
+      "badge": "Best for Light Sleepers",
+      "name": "Levoit Eleva 300X Next-Gen Air Purifier",
+      "amazonUrl": "https://www.amazon.com/dp/B0GWLVKN9T?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41kAF9zwyhL._SL500_.jpg",
+      "price": "",
+      "specs": ["20 dB sleep mode", "Light sensor dims display", "PM1.0/2.5/10 sensor", "2-year main filter"],
+      "specList": [
+        {"label": "Certification", "value": "AHAM Verifide, ENERGY STAR 3.0"},
+        {"label": "Room", "value": "Cleans 250 ft² in 12.5 minutes"},
+        {"label": "Noise", "value": "20 dB sleep mode"},
+        {"label": "Display", "value": "Light sensor dims and turns it off"},
+        {"label": "Sensor", "value": "PM1.0, PM2.5 and PM10, auto mode"},
+        {"label": "Filters", "value": "Sealed HEPA, separate carbon, main filter up to 2 years"}
+      ],
+      "description": "The Levoit Eleva 300X is built around sleep. It runs at 20 dB in sleep mode, and a light sensor dims and then turns off the display when the room goes dark, so there is no glow by the bed. A 3-in-1 sensor tracks PM1.0, PM2.5 and PM10, and auto mode adjusts the fan.\n\nThe HEPA filter is fully sealed to stop unfiltered air leaking past it, and the HEPA and carbon filters are replaced separately, with the main filter lasting up to 2 years. It cleans 250 square feet in 12.5 minutes and is ENERGY STAR 3.0 certified at 7.5W average use.\n\nIt costs more than the Core 300-P, but saves on filters over time.",
+      "bestFor": "Light sleepers who need a dark, quiet bedroom.",
+      "pros": ["Display turns off automatically in the dark", "Very quiet 20 dB sleep mode", "Three-size particle sensor with auto mode", "Long-life separate filters"],
+      "cons": ["Higher upfront cost", "Full display shutoff setting is in the app"]
+    },
+    {
+      "id": "B0BGPF71Q6",
+      "rank": 3,
+      "badge": "Best for Large Bedrooms",
+      "name": "Levoit Vital 200S-P Smart Air Purifier",
+      "amazonUrl": "https://www.amazon.com/dp/B0BGPF71Q6?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/510mgrRPPIL._SL500_.jpg",
+      "price": "",
+      "specs": ["AHAM CADR 250 CFM", "4.8 ACH in 388 ft²", "27 dB", "Washable pre-filter"],
+      "specList": [
+        {"label": "Certification", "value": "AHAM Verifide, ozone-free"},
+        {"label": "CADR", "value": "250 CFM smoke, 254 dust, 289 pollen"},
+        {"label": "Room", "value": "4.8 ACH in 388 ft²; 3 ACH in 625 ft²"},
+        {"label": "Noise", "value": "27 dB"},
+        {"label": "Sensor", "value": "Infrared dust sensor, 4 color indicator"},
+        {"label": "Filters", "value": "Main filter up to 12 months, washable pre-filter, 250 g carbon"}
+      ],
+      "description": "The Levoit Vital 200S-P has the most power here, with an AHAM-verified CADR of 250 CFM for smoke. It cleans a 388 square foot room 4.8 times an hour, making it the right pick for a large primary bedroom or a bedroom that opens onto a sitting area.\n\nAn infrared dust sensor shows air quality with 4 color indicators, and Smart Auto Mode lets you choose room size before adjusting fan speed. A thick 250 gram carbon layer handles pet odors, and the pre-filter can be vacuumed or washed. At 27 dB, it is a little louder than the Eleva on its lowest setting.\n\nIt is oversized for a small bedroom; choose the Core 300-P there instead.",
+      "bestFor": "Large primary bedrooms and suites.",
+      "pros": ["Highest verified CADR here", "Cleans large bedrooms thoroughly", "Washable pre-filter", "Thick carbon for odors"],
+      "cons": ["Bigger and pricier", "Overkill for small rooms"]
+    },
+    {
+      "id": "B0H699TJC3",
+      "rank": 4,
+      "badge": "Best Value with Sensor",
+      "name": "DREO 338 Air Purifier with PM2.5 Monitor",
+      "amazonUrl": "https://www.amazon.com/dp/B0H699TJC3?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/3153CRlUAHL._SL500_.jpg",
+      "price": "",
+      "specs": ["AHAM CADR 115 CFM", "4.8 ACH in 178 ft²", "PM2.5 auto mode", "Sleep mode"],
+      "specList": [
+        {"label": "Certification", "value": "AHAM Verified, CADR 115 CFM"},
+        {"label": "Room", "value": "4.8 ACH in 178 ft²"},
+        {"label": "Sensor", "value": "PM2.5 with LED AQI display"},
+        {"label": "Modes", "value": "Auto, turbo, sleep, 4 speeds"},
+        {"label": "Filter", "value": "Pre-filter, high-efficiency, carbon"},
+        {"label": "Size", "value": "14 in tall"}
+      ],
+      "description": "The DREO 338 gives a smaller bedroom a sensor and auto mode at a lower cost than the Levoit sensor models. Its AHAM-verified CADR of 115 CFM refreshes a 178 square foot room 4.8 times an hour, and the PM2.5 sensor raises the fan when particles rise.\n\nSleep mode quiets the fan for night, and the 14 inch body fits beside a nightstand. Compared with the Core 300-P, it adds automation but suits a slightly smaller room. Its sleep mode turns off the display lights, which helps in a dark bedroom.\n\nSet auto mode by day and sleep mode at bedtime.",
+      "bestFor": "Smaller bedrooms that want automatic control.",
+      "pros": ["AHAM-verified performance", "Sensor with auto mode", "Compact size", "Lower cost than Levoit sensor models"],
+      "cons": ["One-year warranty", "Sized for smaller rooms"]
+    },
+    {
+      "id": "B004VGIGVY",
+      "rank": 5,
+      "badge": "Best Tower",
+      "name": "GermGuardian 22 in Tower True HEPA Air Purifier",
+      "amazonUrl": "https://www.amazon.com/dp/B004VGIGVY?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31sm19bWmKL._SL500_.jpg",
+      "price": "",
+      "specs": ["22 in tower", "AHAM Verifide", "Optional UV-C", "Zero ozone verified"],
+      "specList": [
+        {"label": "Design", "value": "22 in tower"},
+        {"label": "Room", "value": "153 ft² in 12.5 min; 743 ft² in 1 hour"},
+        {"label": "Filters", "value": "True HEPA, activated carbon"},
+        {"label": "UV-C", "value": "Optional, independently verified zero ozone"},
+        {"label": "Noise", "value": "3 speeds, from 40 dB"},
+        {"label": "Upkeep", "value": "HEPA 6 months, carbon 3 months, UV-C bulb 10 months"}
+      ],
+      "description": "The GermGuardian tower stands 22 inches tall, so its controls sit higher than tabletop units and it fits in a narrow corner beside a dresser. It cleans 153 square feet in 12.5 minutes and is AHAM Verifide, with a true HEPA filter and an activated carbon layer.\n\nAn optional UV-C light can be switched on, and the unit is independently verified zero ozone. Its lowest speed is about 40 dB, louder than the Levoit models, which some sleepers like as white noise. Filter upkeep has three parts: HEPA every 6 months, carbon every 3 months and the UV-C bulb every 10 months.\n\nWrite replacement dates on the filters with a marker so they are easy to track.",
+      "bestFor": "Narrow spaces and sleepers who like white noise.",
+      "pros": ["Tall tower with higher controls", "AHAM Verifide", "Zero ozone verified", "Fits narrow corners"],
+      "cons": ["Louder 40 dB low speed", "Three parts to replace"]
+    },
+    {
+      "id": "B09GTRVJQM",
+      "rank": 6,
+      "badge": "Best Bedside",
+      "name": "Levoit Core Mini-P Small Air Purifier",
+      "amazonUrl": "https://www.amazon.com/dp/B09GTRVJQM?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41ODC2Uu41L._SL500_.jpg",
+      "price": "",
+      "specs": ["AHAM Verifide", "4.8 ACH in 53 ft²", "Auto-off display", "Compact"],
+      "specList": [
+        {"label": "Certification", "value": "AHAM Verifide"},
+        {"label": "CADR", "value": "34 CFM smoke, 39 dust, 44 pollen"},
+        {"label": "Room", "value": "4.8 ACH in 53 ft²; 1 ACH in 257 ft²"},
+        {"label": "Filters", "value": "Pre-filter and main filter"},
+        {"label": "Display", "value": "Auto-off"},
+        {"label": "Use", "value": "Nightstand, small rooms"}
+      ],
+      "description": "The Levoit Core Mini-P is a nightstand purifier for the air right around the bed. Its AHAM-verified CADR of 34 to 44 CFM gives 4.8 air changes per hour in 53 square feet, so it cleans the sleeper's breathing zone rather than the whole room.\n\nThe display turns itself off, and it is small enough for a crowded nightstand. It is the lowest-cost pick here. For a whole bedroom, step up to the Core 300-P.\n\nPoint it toward the pillow area from a foot or two away.",
+      "bestFor": "Cleaning the air right around the bed.",
+      "pros": ["Fits on a nightstand", "AHAM Verifide", "Display turns off", "Lowest cost here"],
+      "cons": ["Cleans only a small area", "Small filter needs regular changes"]
+    }
+  ],
+  "buyingCriteria": [
+    {"criterion": "Match CADR to the room", "explanation": "Aim for about 4 to 5 air changes per hour. The Core 300-P does 4.8 in 222 square feet; the Vital 200S-P 4.8 in 388; the DREO 338 4.8 in 178."},
+    {"criterion": "Sleep-mode noise", "explanation": "The Eleva 300X lists 20 dB; the Vital 200S-P 27 dB; the GermGuardian starts near 40 dB."},
+    {"criterion": "Light at night", "explanation": "The Eleva 300X dims and turns off its display with a light sensor; the Core Mini-P display turns off."},
+    {"criterion": "Filtering at low speed", "explanation": "The Core 300-P stays HEPA-grade in sleep mode; the Eleva's sealed HEPA prevents air bypass."},
+    {"criterion": "Sensor and auto mode", "explanation": "The Eleva 300X, Vital 200S-P and DREO 338 adjust themselves to air quality."},
+    {"criterion": "Filter upkeep", "explanation": "The Eleva's main filter lasts up to 2 years; the GermGuardian has three parts to replace."}
+  ],
+  "specDecoder": [
+    {"spec": "CADR", "meaning": "Clean air delivery rate in cubic feet per minute.", "watchFor": "AHAM Verifide numbers are tested."},
+    {"spec": "4.8 ACH", "meaning": "Room air filtered 4.8 times an hour, a common allergy target.", "watchFor": "Use this room size, not the 1 ACH size."},
+    {"spec": "dB", "meaning": "Noise level. 20 to 30 dB is very quiet.", "watchFor": "Low-speed noise matters most for sleep."},
+    {"spec": "Sealed HEPA", "meaning": "Prevents air leaking around the filter.", "watchFor": "Leaks reduce real-world cleaning."},
+    {"spec": "UV-C", "meaning": "Ultraviolet light aimed at germs on the filter.", "watchFor": "Choose zero-ozone verified models."}
+  ],
+  "howWeEvaluated": [
+    {"title": "Room fit", "description": "We matched verified CADR to common bedroom sizes."},
+    {"title": "Sleep comfort", "description": "We compared low-speed noise and display lighting."},
+    {"title": "Filtration", "description": "We checked HEPA grade, sealing and carbon."},
+    {"title": "Automation", "description": "We noted sensors and auto modes."},
+    {"title": "Upkeep", "description": "We compared filter life and parts to replace."}
+  ],
+  "howToChoose": [
+    {
+      "subheading": "By Bedroom Size",
+      "table": {
+        "headers": ["Bedroom", "Pick", "Why"],
+        "rows": [
+          ["Breathing zone only", "Levoit Core Mini-P", "Nightstand size"],
+          ["About 180 ft²", "DREO 338", "4.8 ACH"],
+          ["About 220 to 250 ft²", "Levoit Core 300-P or Eleva 300X", "4.8 ACH"],
+          ["About 390 ft²", "Levoit Vital 200S-P", "4.8 ACH"]
+        ]
+      }
+    },
+    {
+      "subheading": "By Budget",
+      "table": {
+        "headers": ["Tier", "Pick", "What you get"],
+        "rows": [
+          ["Lower", "Levoit Core Mini-P", "Bedside"],
+          ["Lower", "DREO 338", "Sensor, auto"],
+          ["Mid", "GermGuardian or Core 300-P", "Tower or verified CADR"],
+          ["Upper", "Eleva 300X", "Quietest, dark display"],
+          ["Upper", "Vital 200S-P", "Large room"]
+        ]
+      }
+    },
+    {
+      "subheading": "Quiet Hum vs White Noise",
+      "cards": [
+        {"label": "Near silent", "text": "The Eleva 300X at 20 dB suits people who need quiet."},
+        {"label": "White noise", "text": "The GermGuardian's 40 dB low speed masks household sounds."}
+      ],
+      "note": "Run a purifier on low for a few nights before deciding."
+    },
+    {
+      "subheading": "By Night Light Control",
+      "table": {
+        "headers": ["Control", "Pick", "Notes"],
+        "rows": [
+          ["Auto dims and turns off", "Eleva 300X", "Light sensor"],
+          ["Auto-off display", "Core Mini-P", "Simple"],
+          ["Lights off in sleep mode", "DREO 338", "Manual switch to sleep"]
+        ]
+      }
+    },
+    {
+      "subheading": "For Seniors Who Wake Easily Specifically",
+      "cards": [
+        {"label": "Look for", "text": "20 to 27 dB sleep mode and a display that goes dark."},
+        {"label": "In this comparison", "text": "The Eleva 300X combines 20 dB with a light sensor that turns the display off."}
+      ]
+    },
+    {
+      "subheading": "When to Spend More",
+      "cards": [
+        {"label": "Spend more if", "text": "You want long filter life, a dark display or a large bedroom covered."},
+        {"label": "Save if", "text": "A typical bedroom: the Core 300-P covers it with verified CADR."}
+      ]
+    }
+  ],
+  "maintenance": [
+    {"task": "Replace filters on schedule", "interval": "As the maker advises", "why": "Clogged filters move less air. The GermGuardian lists 3, 6 and 10 month parts."},
+    {"task": "Vacuum the pre-filter", "interval": "Every 2 to 4 weeks", "why": "Dust and hair block intake."},
+    {"task": "Place to the side of the bed", "interval": "At setup", "why": "Avoids a draft on the sleeper while keeping it close."},
+    {"task": "Keep away from walls and curtains", "interval": "Always", "why": "Blocked vents reduce cleaning."},
+    {"task": "Close the bedroom door at night", "interval": "Nightly", "why": "A closed room lets the purifier keep up."}
+  ],
+  "faq": [
+    {"q": "What size air purifier does a bedroom need?", "a": "One rated for about 4 to 5 air changes per hour in your room, such as 222 square feet for the Core 300-P."},
+    {"q": "Can an air purifier run all night?", "a": "Yes, on sleep mode. Most use little electricity."},
+    {"q": "Which is quietest?", "a": "The Levoit Eleva 300X lists 20 dB in sleep mode."},
+    {"q": "Where should it go in the bedroom?", "a": "A few feet from the bed, to the side, with space around it."},
+    {"q": "Do display lights matter?", "a": "Yes for light sleepers. The Eleva 300X turns its display off automatically."},
+    {"q": "Is UV-C safe?", "a": "Choose models verified zero ozone, like the GermGuardian, and follow bulb replacement guidance."}
+  ],
+  "relatedGuides": []
+}

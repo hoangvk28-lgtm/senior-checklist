@@ -1,0 +1,247 @@
+{
+  "guideSlug": "best-senior-cell-phones-for-low-vision",
+  "categorySlug": "comfort-daily-living",
+  "mainKeyword": "senior cell phones for low vision",
+  "guideTitle": "Best Senior Cell Phones for Low Vision (2026)",
+  "metaTitle": "Senior Cell Phones for Low Vision (2026)",
+  "metaDescription": "Senior cell phones for low vision compared on screen size, high-contrast displays, backlit raised keys, picture buttons and spoken features.",
+  "lastUpdated": "2026-12-17",
+  "readTime": "12 min",
+  "heroImage": "https://m.media-amazon.com/images/I/41C2eXcvNvL._SL500_.jpg",
+  "expertTake": "Our top senior cell phone for low vision is the Lively Jitterbug Smart5, because its 6.75 inch screen and simplified menu leave room for very large text, and voice calling means the user does not have to find small icons. For someone who wants buttons to feel rather than a touchscreen, the Jitterbug Flip3 pairs big keys with a high-contrast screen. The artfone G6 adds a 1.8 inch outer screen and a spoken time feature. Skip touchscreens entirely if the user has little usable vision; tactile keys are easier to learn by feel.",
+  "introParagraphs": [
+    "Vision changes from cataracts, glaucoma or macular degeneration make small screens and tiny keys hard to use. The phones that help most either give text a lot of room on a big screen, or give the user buttons they can find by touch, with backlighting and high contrast to make each key stand out. Spoken features, such as a phone that announces the time, help fill gaps.",
+    "We compared senior phones on screen size and contrast, key size and backlighting, picture or speed-dial buttons, voice features, ease of use and which network each phone needs. Our top picks come first, followed by a closer look at each phone, a spec decoder and setup tips. A low vision specialist or eye doctor can also suggest settings and tools that match the person's specific vision."
+  ],
+  "products": [
+    {
+      "id": "B0H4NWMP6S",
+      "rank": 1,
+      "badge": "Best Overall",
+      "name": "Lively Jitterbug Smart5 Smartphone for Seniors",
+      "amazonUrl": "https://www.amazon.com/dp/B0H4NWMP6S?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41C2eXcvNvL._SL500_.jpg",
+      "price": "",
+      "specs": ["6.75 in screen", "Simplified menu", "Voice calling", "Lively service only"],
+      "specList": [
+        {"label": "Type", "value": "Simplified smartphone"},
+        {"label": "Screen", "value": "6.75 in"},
+        {"label": "Menu", "value": "Simplified, easy to navigate"},
+        {"label": "Voice", "value": "Voice calling"},
+        {"label": "Help", "value": "Urgent Response button, 24/7 Lively team"},
+        {"label": "Service", "value": "Lively plans only, SIM preinstalled"}
+      ],
+      "description": "The Jitterbug Smart5 gives large text the most room. Its 6.75 inch screen and simplified menu mean fewer, bigger items on each page, and voice calling lets the user say a name instead of hunting for a small contact. For a parent with moderate vision loss who still wants photos and video calls, it is the easiest smartphone to read.\n\nA touchscreen has no keys to feel, so it suits people with some usable vision rather than very low vision. It only works with Lively service. Compared with the BLU K2, it is simpler and has a support team, while the K2 has a slightly larger screen and runs standard Android.\n\nSet text to its largest size and increase contrast during setup. Ask the Lively team for help if needed.",
+      "bestFor": "Moderate vision loss and users who want a smartphone.",
+      "pros": ["Large 6.75 inch screen for big text", "Simplified menu shows fewer, bigger items", "Voice calling avoids small icons", "Support team helps with settings"],
+      "cons": ["No physical keys to feel", "Works only with Lively service"]
+    },
+    {
+      "id": "B0H4P4GH5Z",
+      "rank": 2,
+      "badge": "Best Flip for Low Vision",
+      "name": "Lively Jitterbug Flip3 Cell Phone for Seniors",
+      "amazonUrl": "https://www.amazon.com/dp/B0H4P4GH5Z?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41H15CysonL._SL500_.jpg",
+      "price": "",
+      "specs": ["High-contrast screen", "Big buttons", "Voice services", "Help button"],
+      "specList": [
+        {"label": "Type", "value": "Flip phone"},
+        {"label": "Screen", "value": "High-contrast"},
+        {"label": "Keypad", "value": "Big buttons, one-touch speed dial"},
+        {"label": "Voice", "value": "Easy voice services"},
+        {"label": "Help", "value": "Help button to 24/7 Lively team"},
+        {"label": "Service", "value": "Lively plans only"}
+      ],
+      "description": "The Jitterbug Flip3 suits users who want physical keys. Big buttons can be found by touch, the high-contrast screen makes text stand out and one-touch speed dial reaches key contacts without reading a list. A help button on the keypad connects to Lively's team, who can also help with settings.\n\nIt does not have an outer screen, so caller ID needs the phone opened. It works only with Lively service and is not for use outside the US. Compared with the artfone G6, it has fewer extras but includes the support line.\n\nPut tactile bump dots on the speed dial keys used most, and save numbers before giving it to the user.",
+      "bestFor": "Low vision users who prefer big keys they can feel.",
+      "pros": ["Big buttons are easy to find by touch", "High-contrast screen", "One-touch speed dial", "Help button reaches a 24/7 team"],
+      "cons": ["No outer screen for caller ID", "Works only with Lively service"]
+    },
+    {
+      "id": "B0HK3WKS5G",
+      "rank": 3,
+      "badge": "Best Dual-Screen Flip",
+      "name": "artfone G6 4G Dual-Screen Flip Phone for Seniors",
+      "amazonUrl": "https://www.amazon.com/dp/B0HK3WKS5G?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41XcO8jOW1L._SL500_.jpg",
+      "price": "",
+      "specs": ["2.4 in + 1.8 in screens", "21 backlit keys", "Spoken time", "Photo contacts"],
+      "specList": [
+        {"label": "Type", "value": "Unlocked 4G flip phone"},
+        {"label": "Screens", "value": "2.4 in inner, 1.8 in outer"},
+        {"label": "Keypad", "value": "21 oversized backlit buttons"},
+        {"label": "Voice", "value": "Holds volume up 3 seconds to announce time"},
+        {"label": "Extras", "value": "Photo contacts, flashlight button, SOS"},
+        {"label": "Network", "value": "T-Mobile and its virtual operators only"}
+      ],
+      "description": "The artfone G6 packs several low-vision helpers into a flip. The 1.8 inch outer screen is large for a flip phone and shows the time, caller ID and texts without opening it. Inside, 21 oversized backlit keys light up for dim rooms, and holding volume up for 3 seconds has the phone speak the current time.\n\nPhotos can be assigned to contacts so callers are easier to recognize, and a slide switch on the side turns on a flashlight. It works only on T-Mobile and its virtual operators. Compared with the Flip3, it has more features but no help line.\n\nThe SOS button on the back dials up to five preset contacts. The charging dock makes charging easy without finding a small port.",
+      "bestFor": "Users who want caller ID without opening the phone.",
+      "pros": ["Large 1.8 inch outer screen", "21 oversized backlit keys", "Spoken time on a long press", "Flashlight button and charging dock"],
+      "cons": ["T-Mobile network only", "More menus than the simplest phones"]
+    },
+    {
+      "id": "B0G31397KR",
+      "rank": 4,
+      "badge": "Biggest Screen",
+      "name": "BLU K2 Unlocked Smartphone with 6.88 in Display",
+      "amazonUrl": "https://www.amazon.com/dp/B0G31397KR?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41fTFkpqnqL._SL500_.jpg",
+      "price": "",
+      "specs": ["6.88 in display", "Android 15", "5,000mAh battery", "HAC support"],
+      "specList": [
+        {"label": "Type", "value": "Unlocked Android smartphone"},
+        {"label": "Screen", "value": "6.88 in HD+"},
+        {"label": "Software", "value": "Android 15"},
+        {"label": "Battery", "value": "5,000mAh"},
+        {"label": "Security", "value": "Fingerprint unlock"},
+        {"label": "Network", "value": "T-Mobile, Metro PCS, Mint; not AT&T or Verizon"}
+      ],
+      "description": "The BLU K2 has the largest screen here at 6.88 inches, and because it runs standard Android 15, it includes Android's built-in magnification, font and display size settings and screen reader. For a tech-comfortable senior with low vision, that combination offers more tools than a simplified phone.\n\nIt is not simplified, so setup takes more work, and there is no help line. It works on T-Mobile, Metro PCS and Mint but not AT&T, Cricket or Verizon, and no SIM is included. Fingerprint unlock avoids typing a passcode on a small keypad.\n\nTurn on large display size, large fonts and magnification during setup, and remove apps the person will not use.",
+      "bestFor": "Tech-comfortable seniors who want Android's vision tools.",
+      "pros": ["Largest screen in this roundup", "Android accessibility tools built in", "5,000mAh battery lasts all day", "Fingerprint unlock avoids typing codes"],
+      "cons": ["Not simplified for seniors", "No AT&T or Verizon support"]
+    },
+    {
+      "id": "B07T35YVJQ",
+      "rank": 5,
+      "badge": "Best Picture-Button Phone",
+      "name": "Easyfone T6 4G Picture Button Cell Phone for Seniors",
+      "amazonUrl": "https://www.amazon.com/dp/B07T35YVJQ?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41u2ddPy3fL._SL500_.jpg",
+      "price": "",
+      "specs": ["4 picture buttons", "Minimal menus", "SOS loop dialing", "Charging dock"],
+      "specList": [
+        {"label": "Type", "value": "Unlocked 4G picture-button phone"},
+        {"label": "Calling", "value": "4 large picture buttons"},
+        {"label": "Interface", "value": "Minimalist UI focused on calling"},
+        {"label": "Battery", "value": "1050mAh with charging dock"},
+        {"label": "Safety", "value": "SOS dials contacts in a loop until answered"},
+        {"label": "Network", "value": "T-Mobile, SpeedTalk, Tello; SIM included"}
+      ],
+      "description": "The Easyfone T6 avoids reading altogether for its main job. Four large picture buttons call family with one press, so a user with poor vision recognizes faces or colors instead of names on a screen. Menus are minimal and focused on calling.\n\nIt only has four main contacts and a small 1050mAh battery, so it is a calling phone, not a texting phone. It works with T-Mobile, SpeedTalk and Tello but not AT&T, Cricket or Verizon. It is also HAC compatible, useful when hearing and vision both decline.\n\nUse large, high-contrast photos or bold colored labels on each button for users who cannot make out faces.",
+      "bestFor": "Severe vision loss and users who call a few people.",
+      "pros": ["Picture buttons need no reading", "Minimal menus", "SOS dials until someone answers", "Charging dock included"],
+      "cons": ["Only four main contacts", "Not for AT&T or Verizon"]
+    },
+    {
+      "id": "B0HDCL8LB8",
+      "rank": 6,
+      "badge": "Best Bar Phone",
+      "name": "artfone C1+ 4G Big Button Phone with SOS and Dock",
+      "amazonUrl": "https://www.amazon.com/dp/B0HDCL8LB8?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41hyVy3p6cL._SL500_.jpg",
+      "price": "",
+      "specs": ["21 raised backlit keys", "Voice time", "No internet", "1800mAh battery"],
+      "specList": [
+        {"label": "Type", "value": "Unlocked 4G bar phone"},
+        {"label": "Screen", "value": "1.8 in color LCD, large fonts"},
+        {"label": "Keypad", "value": "21 raised backlit buttons"},
+        {"label": "Voice", "value": "Voice time feature"},
+        {"label": "Battery", "value": "1800mAh, 7 to 8 hours talk per maker"},
+        {"label": "Network", "value": "T-Mobile and its virtual operators only"}
+      ],
+      "description": "The artfone C1+ is built around its keypad: 21 raised, backlit buttons with green and red call keys that can be found by touch. A voice time feature speaks the time, and there is no internet, so there are no menus to get lost in.\n\nThe 1.8 inch screen is small, so it suits users who rely on touch and memory rather than reading. It works only on T-Mobile and its virtual operators. The 1800mAh battery is rated by the maker at 7 to 8 hours of talk.\n\nThe charging dock helps because the phone simply drops in. Add speed dial numbers for the most-called people.",
+      "bestFor": "Users who rely on touch more than reading.",
+      "pros": ["Raised backlit keys easy to feel", "Voice time feature", "No internet to confuse", "Charging dock included"],
+      "cons": ["Small 1.8 inch screen", "T-Mobile network only"]
+    }
+  ],
+  "buyingCriteria": [
+    {"criterion": "Screen size or tactile keys", "explanation": "With usable vision, a big screen like the 6.75 inch Smart5 or 6.88 inch BLU K2 helps most. With very low vision, physical keys like the Flip3 or artfone C1+ are easier to learn by feel."},
+    {"criterion": "Contrast and backlighting", "explanation": "High contrast and lit keys matter more than resolution. The Flip3 has a high-contrast screen; the artfone G6 and C1+ have backlit keys."},
+    {"criterion": "Caller ID without reading small text", "explanation": "The artfone G6 has a 1.8 inch outer screen. Picture buttons on the Easyfone T6 let users call by face."},
+    {"criterion": "Spoken features", "explanation": "The artfone G6 and C1+ announce the time. Voice calling on the Smart5 avoids finding contacts on screen."},
+    {"criterion": "Accessibility settings", "explanation": "Standard Android on the BLU K2 includes magnification and a screen reader. Simplified phones rely on large fonts instead."},
+    {"criterion": "Carrier fit", "explanation": "Jitterbug phones need Lively. The artfone, Easyfone and BLU phones run on T-Mobile's network, not Verizon or AT&T."}
+  ],
+  "specDecoder": [
+    {"spec": "High-contrast screen", "meaning": "Text and background differ strongly, making letters easier to see.", "watchFor": "Contrast helps more than resolution for low vision."},
+    {"spec": "Backlit keys", "meaning": "Keys light up so they are visible in dim rooms.", "watchFor": "Raised keys also help users find them by touch."},
+    {"spec": "Outer screen", "meaning": "A display on the closed flip that shows caller ID and time.", "watchFor": "Bigger outer screens are easier to read."},
+    {"spec": "Magnification", "meaning": "Built-in smartphone zoom for any part of the screen.", "watchFor": "Simplified phones may not include full magnification."},
+    {"spec": "Screen size", "meaning": "Measured diagonally. Bigger screens hold larger text.", "watchFor": "Bigger phones are heavier to hold."}
+  ],
+  "howWeEvaluated": [
+    {"title": "Readability", "description": "We compared screen sizes, contrast and font options."},
+    {"title": "Touch use", "description": "We judged key size, raised keys and backlighting."},
+    {"title": "Spoken and picture features", "description": "We noted time announcements, voice calling and picture buttons."},
+    {"title": "Safety", "description": "We compared SOS buttons and help lines."},
+    {"title": "Carrier clarity", "description": "We checked which network each phone needs."}
+  ],
+  "howToChoose": [
+    {
+      "subheading": "By Vision Level",
+      "table": {
+        "headers": ["Vision", "Pick", "Why"],
+        "rows": [
+          ["Mild loss", "Jitterbug Smart5", "Big screen, simple menu"],
+          ["Moderate loss", "Jitterbug Flip3", "High contrast, big keys"],
+          ["Severe loss", "Easyfone T6", "Picture buttons"],
+          ["Reads little, feels keys", "artfone C1+", "Raised backlit keys"]
+        ]
+      }
+    },
+    {
+      "subheading": "By Budget",
+      "table": {
+        "headers": ["Tier", "Pick", "What you get"],
+        "rows": [
+          ["Lower", "Jitterbug Flip3", "High-contrast flip"],
+          ["Lower", "artfone C1+", "Raised keys, voice time"],
+          ["Mid", "artfone G6", "Dual screens, spoken time"],
+          ["Mid", "Jitterbug Smart5", "6.75 in smartphone"],
+          ["Upper", "BLU K2", "6.88 in Android"]
+        ]
+      }
+    },
+    {
+      "subheading": "Big Screen vs Tactile Keys",
+      "cards": [
+        {"label": "Big screen", "text": "Best with usable central vision. The Smart5 and BLU K2 hold very large text."},
+        {"label": "Tactile keys", "text": "Best when reading is hard. The Flip3, artfone G6 and C1+ have keys to feel."}
+      ],
+      "note": "Try enlarging text on a borrowed phone first to see whether reading is still comfortable."
+    },
+    {
+      "subheading": "By Carrier",
+      "table": {
+        "headers": ["Carrier", "Pick", "Notes"],
+        "rows": [
+          ["Lively", "Smart5 or Flip3", "Lively plans only"],
+          ["T-Mobile network", "artfone, Easyfone or BLU", "Not Verizon or AT&T"]
+        ]
+      }
+    },
+    {
+      "subheading": "For Macular Degeneration Specifically",
+      "cards": [
+        {"label": "Look for", "text": "Large high-contrast text, raised keys and spoken features that rely less on central vision."},
+        {"label": "In this comparison", "text": "The Flip3 and artfone G6 combine contrast and keys; the Easyfone T6 uses pictures."}
+      ]
+    },
+    {
+      "subheading": "When to Spend More",
+      "cards": [
+        {"label": "Spend more if", "text": "The user needs a full screen reader or magnifier; the BLU K2 runs standard Android."},
+        {"label": "Save if", "text": "Calls are enough: the Flip3 or artfone C1+ cover the basics."}
+      ]
+    }
+  ],
+  "maintenance": [
+    {"task": "Set largest fonts and contrast", "interval": "At setup and after updates", "why": "Updates can reset display settings."},
+    {"task": "Add tactile dots to key buttons", "interval": "At setup", "why": "Helps find speed dial and call keys by touch."},
+    {"task": "Clean the screen", "interval": "Weekly", "why": "Smudges reduce contrast. Use a soft dry cloth."},
+    {"task": "Charge on the dock nightly", "interval": "Daily", "why": "A dock avoids hunting for the charging port."},
+    {"task": "Review vision needs", "interval": "Yearly", "why": "Vision changes. An eye doctor or low vision specialist can suggest new settings."}
+  ],
+  "faq": [
+    {"q": "Is a flip phone or smartphone better for low vision?", "a": "With usable vision, a large-screen smartphone holds big text. With very low vision, physical keys are easier to learn by feel."},
+    {"q": "Which phone has the biggest screen here?", "a": "The BLU K2 at 6.88 inches, followed by the Jitterbug Smart5 at 6.75 inches."},
+    {"q": "Can a basic phone speak the time?", "a": "Yes. The artfone G6 announces the time on a long press of volume up, and the artfone C1+ has a voice time feature."},
+    {"q": "What are picture-button phones?", "a": "Phones like the Easyfone T6 with buttons that hold a photo of each contact, so the user calls by face."},
+    {"q": "Do these phones work on Verizon?", "a": "The unlocked artfone, Easyfone and BLU phones run on T-Mobile's network, not Verizon or AT&T. Jitterbugs use Lively."},
+    {"q": "Should I ask an eye doctor?", "a": "Yes. A low vision specialist can recommend settings and tools that match the person's vision."}
+  ],
+  "relatedGuides": []
+}

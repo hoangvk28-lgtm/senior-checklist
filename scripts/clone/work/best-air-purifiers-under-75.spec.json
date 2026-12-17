@@ -1,0 +1,248 @@
+{
+  "guideSlug": "best-air-purifiers-under-75",
+  "categorySlug": "comfort-daily-living",
+  "mainKeyword": "air purifiers under 75",
+  "guideTitle": "Best Air Purifiers Under $75 (2026)",
+  "metaTitle": "Air Purifiers Under $75 (2026)",
+  "metaDescription": "Air purifiers under $75 compared on AHAM-verified CADR, PM2.5 sensors and auto mode, honest room sizes, sleep noise and washable pre-filters.",
+  "lastUpdated": "2026-12-17",
+  "readTime": "11 min",
+  "heroImage": "https://m.media-amazon.com/images/I/31LAdi-TBsL._SL500_.jpg",
+  "expertTake": "Our top air purifier under $75 is the DREO 539, because it pairs an AHAM-verified CADR of 158 CFM with a PM2.5 sensor and auto mode, so it speeds up on its own when smoke or dust rises and cleans a 245 square foot room nearly five times an hour. The smaller DREO 338 offers the same sensor in a 178 square foot size. The Levoit Core 200S-P is the verified pick for a small bedroom. Skip models that promise 2,000 square feet; at this price, plan on one bedroom or a small living room.",
+  "introParagraphs": [
+    "Stepping up to about $75 buys two things that matter for older adults: more verified airflow, so a full-size bedroom actually gets cleaned, and an air quality sensor with an auto mode, so the purifier speeds up on its own during cooking, wildfire smoke or allergy season without anyone needing to press buttons.",
+    "We compared air purifiers under $75 on AHAM-verified clean air delivery rate, air changes per hour, PM2.5 sensors and auto modes, sleep-mode noise, filter design and ease of upkeep. Our top picks come first, followed by a closer look at each model, a spec decoder and upkeep tips. People with asthma, COPD or heart conditions should ask their doctor how to use a purifier during smoke events and high pollen days."
+  ],
+  "products": [
+    {
+      "id": "B0H691WC3S",
+      "rank": 1,
+      "badge": "Best Overall",
+      "name": "DREO 539 Air Purifier with PM2.5 Monitor",
+      "amazonUrl": "https://www.amazon.com/dp/B0H691WC3S?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31LAdi-TBsL._SL500_.jpg",
+      "price": "",
+      "specs": ["AHAM CADR 158 CFM", "4.8 ACH in 245 ft²", "PM2.5 sensor, auto mode", "4 speeds + turbo"],
+      "specList": [
+        {"label": "Certification", "value": "AHAM Verified, CADR 158 CFM"},
+        {"label": "Room", "value": "4.8 ACH in 245 ft²; 1 ACH in 1,176 ft²"},
+        {"label": "Sensor", "value": "PM2.5, AQI 1 to 999 on LED screen"},
+        {"label": "Modes", "value": "Auto, turbo, sleep, 4 speeds"},
+        {"label": "Filter", "value": "3-in-1: pre-filter, high-efficiency, carbon"},
+        {"label": "Airflow", "value": "360° spiral intake"}
+      ],
+      "description": "The DREO 539 has the strongest verified performance here: an AHAM-verified CADR of 158 CFM, enough to refresh a 245 square foot room every 12.4 minutes. Its PM2.5 sensor shows air quality from 1 to 999 on the screen, and auto mode raises the fan when particles rise, so it handles burnt toast or wildfire smoke without anyone adjusting it.\n\nThe 3-in-1 filter combines a pre-filter, high-efficiency layer and activated carbon for particles and odors. DREO is clear that the 1,176 square foot figure is at one air change per hour. Compared with the DREO 338, it cleans a larger room.\n\nSet it to auto and leave it running; switch to sleep mode at night if the fan noise bothers anyone.",
+      "bestFor": "Full-size bedrooms and small living rooms.",
+      "pros": ["Highest verified CADR here", "PM2.5 sensor with auto mode", "Clear air quality readout", "Honest room size figures"],
+      "cons": ["Larger than budget models", "Display may need dimming at night"]
+    },
+    {
+      "id": "B0H699TJC3",
+      "rank": 2,
+      "badge": "Best Mid-Size",
+      "name": "DREO 338 Air Purifier with PM2.5 Monitor",
+      "amazonUrl": "https://www.amazon.com/dp/B0H699TJC3?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/3153CRlUAHL._SL500_.jpg",
+      "price": "",
+      "specs": ["AHAM CADR 115 CFM", "4.8 ACH in 178 ft²", "PM2.5 sensor, auto mode", "Scent diffuser"],
+      "specList": [
+        {"label": "Certification", "value": "AHAM Verified, CADR 115 CFM"},
+        {"label": "Room", "value": "4.8 ACH in 178 ft²; 1 ACH in 856 ft²"},
+        {"label": "Sensor", "value": "PM2.5 with LED AQI display"},
+        {"label": "Modes", "value": "Auto, turbo, sleep, 4 speeds"},
+        {"label": "Filter", "value": "3-in-1: pre-filter, high-efficiency, carbon"},
+        {"label": "Size", "value": "14 in tall"}
+      ],
+      "description": "The DREO 338 brings the same PM2.5 sensor and auto mode as the 539 in a smaller 14 inch body. Its AHAM-verified CADR of 115 CFM refreshes a 178 square foot room every 12.4 minutes, a good match for a typical bedroom.\n\nThe 3-in-1 filter handles dust, pollen, smoke and household odors, and turbo mode clears the air quickly after cooking. DREO lists 856 square feet at one air change per hour. Compared with the Levoit Core 200S-P, it adds a sensor and auto mode.\n\nPlace it on the floor near the bed with clear space around the intake.",
+      "bestFor": "Bedrooms around 180 square feet with automatic control.",
+      "pros": ["AHAM-verified CADR", "Sensor and auto mode", "Compact 14 inch size", "Turbo for quick cleaning"],
+      "cons": ["Smaller rooms than the 539", "Scent diffuser not needed by everyone"]
+    },
+    {
+      "id": "B08FJ678YK",
+      "rank": 3,
+      "badge": "Best Small Bedroom",
+      "name": "Levoit Core 200S-P Smart Air Purifier",
+      "amazonUrl": "https://www.amazon.com/dp/B08FJ678YK?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41ezUHfn5wL._SL500_.jpg",
+      "price": "",
+      "specs": ["AHAM Verifide", "4.8 ACH in 140 ft²", "3-in-1 filter", "App filter tracking"],
+      "specList": [
+        {"label": "Certification", "value": "AHAM Verifide"},
+        {"label": "Room", "value": "4.8 air changes per hour in 140 ft²"},
+        {"label": "Filter", "value": "Nylon pre-filter, main filter, activated carbon"},
+        {"label": "Efficiency", "value": "Main filter removes 99.97% of fine particles"},
+        {"label": "Smart", "value": "In-app filter life monitoring"},
+        {"label": "Modes", "value": "Sleep mode, timer"}
+      ],
+      "description": "The Levoit Core 200S-P is a compact, AHAM Verifide purifier sized for a 140 square foot bedroom at 4.8 air changes per hour. Its 3-in-1 filter adds a nylon pre-filter and activated carbon to the main filter, which removes 99.97% of fine particles.\n\nAn app tracks filter life, useful when a family member helps manage the purifier from afar. It has no PM2.5 sensor, so it does not adjust itself. Compared with the DREO 338, it is simpler and smaller but lacks auto mode.\n\nUse genuine Levoit filters for best performance, and run it on sleep mode at night.",
+      "bestFor": "Smaller bedrooms and family-managed filter tracking.",
+      "pros": ["AHAM Verifide performance", "Compact and light", "App tracks filter life", "Quiet sleep mode"],
+      "cons": ["No air quality sensor", "Sized for small rooms"]
+    },
+    {
+      "id": "B0CXJ97TV1",
+      "rank": 4,
+      "badge": "Best Washable Pre-Filter",
+      "name": "MOOKA KJ190H Air Purifier with PM2.5 Monitor",
+      "amazonUrl": "https://www.amazon.com/dp/B0CXJ97TV1?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/513g5N3vvpL._SL500_.jpg",
+      "price": "",
+      "specs": ["PM2.5 sensor, auto mode", "Washable pre-filter", "Front and side intakes", "Sleep mode"],
+      "specList": [
+        {"label": "Sensor", "value": "PM2.5 with digital AQI display"},
+        {"label": "Modes", "value": "Auto, quiet sleep"},
+        {"label": "Filter", "value": "3-stage with washable pre-filter"},
+        {"label": "Intake", "value": "Large front plus dual-side inlets"},
+        {"label": "Use", "value": "Pets, smoke, pollen, dust"},
+        {"label": "Max claim", "value": "2,200 ft²"}
+      ],
+      "description": "The MOOKA KJ190H pairs a PM2.5 sensor and auto mode with a washable pre-filter that can be rinsed to catch pet hair and dust, which helps the main filter last longer. Large front and dual-side intakes pull air from several directions.\n\nAuto mode ramps up when it detects smoke or odors, useful during wildfire season. The 2,200 square foot claim is not backed by a verified CADR, so treat it as a living room or large bedroom unit. Compared with the DREO 539, it has a washable pre-filter but no AHAM verification.\n\nRinse the pre-filter every few weeks and let it dry fully before reinstalling.",
+      "bestFor": "Homes with pets that shed.",
+      "pros": ["Washable pre-filter saves on filters", "Sensor with auto mode", "Multi-side air intake", "Quiet sleep mode"],
+      "cons": ["No verified CADR", "Coverage claim is inflated"]
+    },
+    {
+      "id": "B0GZVVKS8B",
+      "rank": 5,
+      "badge": "Easiest Air Quality Readout",
+      "name": "ECOSELF HEPA Air Purifier with PM2.5 Display",
+      "amazonUrl": "https://www.amazon.com/dp/B0GZVVKS8B?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41kWSA8q+aL._SL500_.jpg",
+      "price": "",
+      "specs": ["PM2.5 display", "4-color indicator", "Smart auto mode", "20 dB sleep"],
+      "specList": [
+        {"label": "Sensor", "value": "PM2.5 with real-time readings"},
+        {"label": "Indicator", "value": "4-color air quality light"},
+        {"label": "Modes", "value": "Smart auto, 20 dB sleep"},
+        {"label": "Filter", "value": "Pre-filter, HEPA, activated carbon"},
+        {"label": "Airflow", "value": "360° intake, top outlet"},
+        {"label": "Max claim", "value": "1,800 ft²"}
+      ],
+      "description": "The ECOSELF makes air quality easy to read at a glance: a 4-color indicator light changes with the PM2.5 reading, so an older adult can see whether the air is clean without interpreting numbers. Smart auto mode adjusts fan speed from the sensor.\n\nSleep mode runs at a listed 20 dB, and the 3-stage filter includes activated carbon for cooking and pet smells. The 1,800 square foot claim has no verified CADR behind it. Compared with the MOOKA, it offers a simpler color readout.\n\nPlace it where the color light is visible from the person's chair.",
+      "bestFor": "Users who want a simple color-coded air readout.",
+      "pros": ["4-color air quality light", "Smart auto mode", "Quiet 20 dB sleep mode", "360° intake"],
+      "cons": ["No verified CADR", "Coverage claim is inflated"]
+    },
+    {
+      "id": "B09QZDKQLF",
+      "rank": 6,
+      "badge": "Best for Two Rooms",
+      "name": "AIRTOK H13 True HEPA Air Purifier, 2 Pack",
+      "amazonUrl": "https://www.amazon.com/dp/B09QZDKQLF?tag=seniorchecklist-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41EaD92N16L._SL500_.jpg",
+      "price": "",
+      "specs": ["2 units", "H13 filter", "2/4/8 hr timer", "Night light"],
+      "specList": [
+        {"label": "Units", "value": "2 purifiers"},
+        {"label": "Filter", "value": "4-in-1 with pre-filter, carbon, H13"},
+        {"label": "Motor", "value": "DC brushless, 10W rated"},
+        {"label": "Settings", "value": "3 fan speeds, 2/4/8 hour timer"},
+        {"label": "Noise", "value": "Near 25 dB low, under 50 dB high"},
+        {"label": "Extras", "value": "Night light, fragrance sponge"}
+      ],
+      "description": "The AIRTOK 2-pack puts a small H13 purifier in two rooms, such as a bedroom and a home office, for the price of one mid-size unit. Each uses a 4-in-1 filter with a pre-filter, activated carbon and an H13 layer, and a 10W DC brushless motor keeps energy use low.\n\nEach unit is small, so it cleans a nearby area rather than a whole room. A 2, 4 or 8 hour timer and a night light that can be turned off suit bedside use. The power adapter ships inside the base, which can confuse first-time setup.\n\nTwist off the bottom cover to find the adapter, and place each unit near where the person spends the most time.",
+      "bestFor": "Covering a bedroom and a second room on one budget.",
+      "pros": ["Two purifiers in one box", "H13 filtration", "Low-energy DC motor", "Simple timer"],
+      "cons": ["Each unit is small", "Adapter hidden in the base"]
+    }
+  ],
+  "buyingCriteria": [
+    {"criterion": "Verified CADR", "explanation": "AHAM verification means the airflow was independently tested. The DREO 539 lists 158 CFM, the DREO 338 115 CFM; the Levoit Core 200S-P is AHAM Verifide."},
+    {"criterion": "Air changes for your room", "explanation": "For allergies, aim for about 4 to 5 air changes per hour. The DREO 539 does 4.8 in 245 square feet; the Levoit 4.8 in 140."},
+    {"criterion": "PM2.5 sensor and auto mode", "explanation": "Sensors let the purifier respond on its own. The DREO models, MOOKA and ECOSELF have them."},
+    {"criterion": "Easy readout", "explanation": "The ECOSELF's 4-color light is simplest; the DREO shows AQI numbers."},
+    {"criterion": "Filter upkeep", "explanation": "The MOOKA's washable pre-filter extends filter life; the Levoit app tracks filter life."},
+    {"criterion": "Sleep noise", "explanation": "The ECOSELF lists 20 dB in sleep mode; all picks have a quiet setting."}
+  ],
+  "specDecoder": [
+    {"spec": "CADR", "meaning": "Clean air delivery rate in cubic feet per minute.", "watchFor": "Look for AHAM verification."},
+    {"spec": "ACH", "meaning": "Air changes per hour in a given room.", "watchFor": "Room size claims at 1 ACH are too low for allergies."},
+    {"spec": "PM2.5 sensor", "meaning": "Detects fine particles like smoke and dust.", "watchFor": "Sensors do not detect all gases."},
+    {"spec": "Auto mode", "meaning": "Adjusts fan speed to the sensor reading.", "watchFor": "May run loud during cooking."},
+    {"spec": "Washable pre-filter", "meaning": "A rinseable outer screen for hair and lint.", "watchFor": "Dry fully before reinstalling."}
+  ],
+  "howWeEvaluated": [
+    {"title": "Verified performance", "description": "We favored AHAM-verified CADR and stated air changes."},
+    {"title": "Automation", "description": "We compared sensors, auto modes and displays."},
+    {"title": "Noise", "description": "We noted listed sleep-mode levels."},
+    {"title": "Upkeep", "description": "We checked filters, pre-filters and tracking."},
+    {"title": "Ease of use", "description": "We judged readouts and controls for older adults."}
+  ],
+  "howToChoose": [
+    {
+      "subheading": "By Room Size",
+      "table": {
+        "headers": ["Room", "Pick", "Why"],
+        "rows": [
+          ["About 140 ft²", "Levoit Core 200S-P", "4.8 ACH verified"],
+          ["About 180 ft²", "DREO 338", "4.8 ACH verified"],
+          ["About 245 ft²", "DREO 539", "4.8 ACH verified"],
+          ["Two small rooms", "AIRTOK 2-pack", "Two units"]
+        ]
+      }
+    },
+    {
+      "subheading": "By Budget",
+      "table": {
+        "headers": ["Tier", "Pick", "What you get"],
+        "rows": [
+          ["Lower", "Levoit Core 200S-P", "AHAM, app"],
+          ["Lower", "DREO 338", "AHAM, sensor"],
+          ["Mid", "DREO 539", "Highest CADR"],
+          ["Mid", "AIRTOK or ECOSELF", "Two units or color readout"],
+          ["Top of range", "MOOKA KJ190H", "Washable pre-filter"]
+        ]
+      }
+    },
+    {
+      "subheading": "Auto Mode vs Manual",
+      "cards": [
+        {"label": "Auto mode", "text": "Adjusts itself to smoke and dust. Best for people who will not change settings."},
+        {"label": "Manual", "text": "Simpler and quieter. The Levoit Core 200S-P and AIRTOK run at set speeds."}
+      ],
+      "note": "For wildfire areas, a sensor with auto mode is worth having."
+    },
+    {
+      "subheading": "By Readout",
+      "table": {
+        "headers": ["Readout", "Pick", "Notes"],
+        "rows": [
+          ["Color light", "ECOSELF", "4 colors"],
+          ["AQI number", "DREO 539 or 338", "1 to 999"],
+          ["App only", "Levoit", "Filter life"]
+        ]
+      }
+    },
+    {
+      "subheading": "For Wildfire Smoke Specifically",
+      "cards": [
+        {"label": "Look for", "text": "Verified CADR for your room, a PM2.5 sensor and a carbon layer."},
+        {"label": "In this comparison", "text": "The DREO 539 combines the highest verified CADR with auto mode."}
+      ]
+    },
+    {
+      "subheading": "When to Spend More",
+      "cards": [
+        {"label": "Spend more if", "text": "You need to clean an open-plan space or several rooms with verified CADR."},
+        {"label": "Save if", "text": "One small bedroom is enough: the Levoit Core 200S-P."}
+      ]
+    }
+  ],
+  "maintenance": [
+    {"task": "Replace the main filter", "interval": "As the maker or indicator advises", "why": "Clogged filters reduce CADR."},
+    {"task": "Clean the pre-filter", "interval": "Every 2 to 4 weeks", "why": "Hair and lint block airflow. Rinse washable ones and dry fully."},
+    {"task": "Wipe the PM2.5 sensor vent", "interval": "Monthly", "why": "Dust on the sensor can give false readings."},
+    {"task": "Keep clear space around it", "interval": "Always", "why": "Walls and furniture block intake."},
+    {"task": "Close windows during smoke", "interval": "Smoke events", "why": "A purifier cannot keep up with open windows."}
+  ],
+  "faq": [
+    {"q": "What room size should I trust?", "a": "Use the size at 4 to 5 air changes per hour, such as 245 square feet for the DREO 539."},
+    {"q": "Is an air quality sensor worth it?", "a": "Yes for wildfire areas or cooking smells. It lets the purifier respond without anyone adjusting it."},
+    {"q": "What is AHAM verification?", "a": "Independent testing of a purifier's clean air delivery rate."},
+    {"q": "Can I run it all night?", "a": "Yes, in sleep mode. Turn the display off if light bothers the sleeper."},
+    {"q": "Is a 2-pack better than one bigger purifier?", "a": "Two small units suit two rooms; one bigger unit cleans one larger room better."},
+    {"q": "Should someone with COPD use an air purifier?", "a": "Many find it helpful. Ask a doctor how it fits their care plan."}
+  ],
+  "relatedGuides": []
+}
