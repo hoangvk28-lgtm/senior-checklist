@@ -177,3 +177,6 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-toilet-safety-rails-for-seniors-under-50 | done | 5 products; Medical king frame left out (same design as Lianjindun) |
 | best-pulse-oximeters-for-seniors-under-25 | done | 5 products; Zacurate 500 Series left out (same as 500DL) |
 | best-weighted-blankets-for-seniors-under-50 | done | 5 products; Topcee 15 lb left out (same design as L'AGRATY), 20 lb blankets left out as too heavy, heated throw and fleece throw off-topic |
+| best-leg-massagers-for-seniors-under-100 | done | 6 products; 3 pooled from other leg massager inputs (own input had 4 under cap, one a vibration foot plate); maker medical claims not repeated |
+| best-back-massagers-for-seniors-under-50 | done | 6 products; massage gun included only as caregiver-use pick with cautions; Mo Cuishle and second massage gun left out |
+| best-adaptive-clothing-for-seniors-under-50 | done | 6 products; Aylashine bedridden velcro set and duplicate Silverts open-back pieces left out |
