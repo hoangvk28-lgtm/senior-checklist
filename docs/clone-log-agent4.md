@@ -181,3 +181,19 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-microwaves-for-seniors | done, 6 products | COMFEE two-step child lock models and Toshiba 0.9 left out; Chefman 0.7 duplicates the 1.1 pick; Nostalgia retro and BLACK+DECKER 1.1 similar; Toshiba stainless 1.2 is a color variant |
 | best-toaster-ovens-for-seniors | done, 6 products | Air fryer combos (Hamilton Beach 31403J, BLACK+DECKER 6-slice) left out as off-topic for a simple oven; Breville LCD more complex; Hamilton Beach 31401 and BLACK+DECKER convection similar; Elite 2-slice too small |
 | best-air-fryers-for-small-kitchens | done, 5 products | OLIXIS, Chefman 2 qt, bella slim (both colors) and DUMOS are in the under-50 air fryer guide; Chefman 4 qt without window duplicates the pick; Cosori 6 qt, Chefman XL oven, Emeril and Gourmia French door ovens too large |
+
+## Round 04 (agent 4)
+| slug | status | notes |
+|---|---|---|
+| best-wheelchair-ramps-under-100 | done, 5 products | Only 5 ramps under the cap; KOLOTOOL, Ruedamann 4 ft, VEVOR 7 ft and VNN 6 ft over the cap |
+| best-wheelchair-ramps-under-150 | done, 5 products | KOLOTOOL, Ruedamann 4 ft, VEVOR, VNN 5 ft and 6 ft, Hipicute 10 ft over the cap; heavy overlap with the under-100 lineup, HYUNAN 4 ft leads here |
+| best-patient-lifts-under-300 | skip | Only one lift under the cap (PERLECARE stand aid, used in the under-500 guide) plus a sling accessory; search.mjs unavailable (no .env.local) |
+| best-patient-lifts-under-500 | done, 6 products | Own input had one lift under the cap; the other five come from the under-300 input (same Amazon data pull). ProTraverce second listing duplicate; Proactive Onyx no specs; slings are accessories |
+| best-night-lights-for-elderly | skip | duplicate of best-night-lights-for-seniors |
+| best-night-lights-for-seniors-under-25 | done, 6 products | GE motion light left to the motion-sensor guide; L LOHAS 0.3 W 2-pack similar to the dimmable pick; Uigos similar to Sujeet; Cravonel egg lamp is a nursery lamp; RainBowl and ToiLight 2-pack duplicate the ToiLight pick |
+| best-motion-sensor-lights-for-elderly | skip | duplicate of best-motion-sensor-lights-for-seniors |
+| best-motion-sensor-lights-for-seniors-under-25 | done, 6 products | EZVALO 6-pack, AVEVA and EZVALO 4-pack over the cap; STAR-SPANGLED cool white is a color variant; GE single 20 lm light similar to the 2-pack pick; ToiLight in the night-light guide |
+| best-flip-phones-for-elderly | skip | duplicate of best-flip-phones-for-seniors |
+| best-flip-phones-for-seniors-under-50 | skip | Only 3 flip phones under the cap across all inputs (Jitterbug Flip3, TCL Flip 3 Tracfone, renewed My Flip 2); search.mjs unavailable |
+| best-humidifiers-for-elderly | skip | duplicate of best-humidifiers-for-seniors |
+| best-humidifiers-for-seniors-under-50 | done, 6 products | Own input had none under the cap; lineup taken from the humidifiers-for-elderly input (same data pull). DREO 3 L listings duplicate each other; DREO 4 L and BREEZOME similar; Vicks warm steam vaporizer similar to the warm mist pick |
