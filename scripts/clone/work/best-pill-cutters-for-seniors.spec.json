@@ -22,7 +22,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B08FKCJS76?tag=seniorchecklist-20",
       "imageUrl": "https://m.media-amazon.com/images/I/310r2B+JPbL._SL500_.jpg",
       "price": "",
-      "specs": ["Twin blades, top and bottom", "Centering device", "Large to tiny pills", "Covered blades"],
+      "specs": ["Twin blades", "Centering device", "Large to tiny pills", "Covered blades"],
       "specList": [
         {"label": "Blades", "value": "Two angled stainless steel, top and bottom"},
         {"label": "Centering", "value": "Built-in centering device"},
@@ -52,7 +52,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0DJNY5XQH?tag=seniorchecklist-20",
       "imageUrl": "https://m.media-amazon.com/images/I/312tE3OA1PL._SL500_.jpg",
       "price": "",
-      "specs": ["Auto centering linkage", "Aluminum handle", "Blade guard", "Silicone anti-crush strips"],
+      "specs": ["Auto centering linkage", "Aluminum handle", "Blade guard", "Anti-crush silicone"],
       "specList": [
         {"label": "Body", "value": "Aviation aluminum alloy"},
         {"label": "Blade", "value": "Curved stainless steel"},

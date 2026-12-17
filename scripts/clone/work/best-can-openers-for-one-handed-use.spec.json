@@ -52,7 +52,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0GR55M7PT?tag=seniorchecklist-20",
       "imageUrl": "https://m.media-amazon.com/images/I/413eWmXOmDL._SL500_.jpg",
       "price": "",
-      "specs": ["One press, start to finish", "120+ cans per charge", "Replaceable blade", "Round and square cans"],
+      "specs": ["One press does it all", "120+ cans per charge", "Replaceable blade", "Round and square cans"],
       "specList": [
         {"label": "Operation", "value": "One press, runs start to finish"},
         {"label": "Speed", "value": "About 8 to 10 seconds per can, per maker"},

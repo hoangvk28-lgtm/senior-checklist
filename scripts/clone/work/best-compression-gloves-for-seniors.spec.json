@@ -142,7 +142,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0DMWVMSLZ?tag=seniorchecklist-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41E1lf+56lL._SL500_.jpg",
       "price": "",
-      "specs": ["Silicone palm and fingers", "Cotton blend knit", "HSA/FSA eligible", "Unisex sizing"],
+      "specs": ["Silicone palm, fingers", "Cotton blend knit", "HSA/FSA eligible", "Unisex sizing"],
       "specList": [
         {"label": "Sizes", "value": "Small/Medium or Large/X-Large"},
         {"label": "Fabric", "value": "Breathable cotton blend knit"},

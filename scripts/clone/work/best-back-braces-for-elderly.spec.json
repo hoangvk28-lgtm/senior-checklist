@@ -173,7 +173,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0C1BVQFT9?tag=seniorchecklist-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41caequKqEL._SL500_.jpg",
       "price": "",
-      "specs": ["Shoulder and waist straps", "Removable support strip", "Mesh back", "Storage pocket"],
+      "specs": ["Shoulder, waist straps", "Removable support strip", "Mesh back", "Storage pocket"],
       "specList": [
         {"label": "Coverage", "value": "Shoulders, chest, back and waist"},
         {"label": "Support", "value": "Removable high-elastic support strip"},

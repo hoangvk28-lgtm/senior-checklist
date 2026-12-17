@@ -22,7 +22,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0HTDWLHJK?tag=seniorchecklist-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41COJVhOvVL._SL500_.jpg",
       "price": "",
-      "specs": ["450 lb capacity", "Up to 120 lifts per charge", "Base 23.6 to 41.3 in", "4 in low base"],
+      "specs": ["450 lb capacity", "120 lifts a charge", "Base 23.6 to 41.3 in", "4 in low base"],
       "specList": [
         {"label": "Type", "value": "Electric full-body sling lift"},
         {"label": "Capacity", "value": "450 lb"},
@@ -53,14 +53,14 @@
       "amazonUrl": "https://www.amazon.com/dp/B0HL8B67QY?tag=seniorchecklist-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41R5wpLRYRL._SL500_.jpg",
       "price": "",
-      "specs": ["500 lb capacity", "3 mm steel tubing", "Lift 41.3 to 71.6 in", "Up to 50 lifts per charge"],
+      "specs": ["500 lb capacity", "3 mm steel tubing", "Lift 41.3 to 71.6 in", "50 lifts a charge"],
       "specList": [
         {"label": "Type", "value": "Electric full-body sling lift"},
         {"label": "Capacity", "value": "500 lb"},
         {"label": "Frame", "value": "3 mm thick steel tubing, anti-tilt design"},
         {"label": "Lift range", "value": "41.3 to 71.6 in"},
         {"label": "Base width", "value": "24 to 37.4 in, overall length 44.6 in"},
-        {"label": "Battery", "value": "Up to 50 lifts per charge"}
+        {"label": "Battery", "value": "50 lifts a charge"}
       ],
       "description": "DAHAIY builds this lift around 3 mm thick steel tubing and an anti-tilt design, and rates it at 500 lb, the highest capacity among the sling lifts here. The boom height runs from 41.3 to 71.6 inches, a wide range that helps lift someone clear of a tall hospital bed or deep recliner. It comes with a breathable sling that allows the seated angle to be adjusted for toileting and repositioning.\n\nIts base adjusts from 24 to 37.4 inches with an overall length of 44.6 inches, a little narrower when open than the Toptople's 41.3 inches, which matters around wide power recliners. The trade-off is battery life: DAHAIY rates it for up to 50 lifts per charge against the Toptople's 120, so plan on charging every day or two in heavy use. It is the most expensive pick in this guide.\n\nCheck the sling is rated for the person's weight, not just the lift; a 500 lb frame does not make a smaller sling safe. Keep casters clean of hair and lint, which makes heavy lifts harder to steer.",
       "bestFor": "Larger seniors or caregivers who want the highest rated frame under $750.",
@@ -83,7 +83,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0FNCVJSHK?tag=seniorchecklist-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41wLAhFpgGL._SL500_.jpg",
       "price": "",
-      "specs": ["400 lb capacity", "For 60 to 70% weight bearing", "Knee pads 19.9 to 21.5 in", "Dual-lock casters"],
+      "specs": ["400 lb capacity", "60 to 70% weight bearing", "Adjustable knee pads", "Dual-lock casters"],
       "specList": [
         {"label": "Type", "value": "Manual sit-to-stand transfer aid"},
         {"label": "Capacity", "value": "400 lb"},
@@ -114,7 +114,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0HGMC9YFW?tag=seniorchecklist-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41ZSxrc3uSL._SL500_.jpg",
       "price": "",
-      "specs": ["Full-body and stand assist", "450 lb rated in specs", "Base 23.6 to 41.3 in", "360 degree sling bar"],
+      "specs": ["Full-body, stand assist", "450 lb rated in specs", "Base 23.6 to 41.3 in", "360 degree sling bar"],
       "specList": [
         {"label": "Type", "value": "Electric lift with full-body transfer, stand and walking assist"},
         {"label": "Capacity", "value": "450 lb in feature specs (title says 500 lb)"},
