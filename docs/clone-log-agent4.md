@@ -256,3 +256,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-luggage-for-seniors | done, 6 products | 2 searches |
 | best-emergency-kits-for-seniors | done, 6 products | 2 searches; mixed kit types (go-bag, fridge info packets, first aid); excluded books and the medical alert system |
 | best-portable-power-stations-for-seniors | done, 6 products | 2 searches |
+| best-eye-masks-for-seniors | done, 6 products | 2 searches; input categorySlug was health-monitoring, used comfort-daily-living to match best-weighted-eye-masks; YFONG skipped (in existing weighted guide) |
