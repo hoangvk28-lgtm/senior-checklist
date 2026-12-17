@@ -180,3 +180,100 @@
 | best-gifts-for-60-year-old-woman | done | 6 gifts: 60th gift set, poncho, wearable blanket, solar chime, fun socks, funny notebook; milestone angle, not frailty |
 | best-gifts-for-seniors-with-dementia | done | 6 gifts: Memoryboard, day clock, conversation cards, large piece puzzles, water painting, coloring book; health claims omitted |
 | best-gifts-for-seniors-who-have-everything | done | 6 gifts: reacher, electric grinders, jar opener set (reused from jar openers guide), slipper socks, back scratcher, toilet night light |
+
+## Round 04
+
+Web search budget (200 calls shared by all agents) ran out after 36 guides; the last 14 slugs are pending, not skipped, and can be written in a later run.
+
+| slug | status | note | web searches |
+|---|---|---|---|
+| best-air-fryers-for-arthritis | done | 5 products: Chefman 4 Qt, Emeril French Door, DUMOS 3 Qt, Instant Pot Vortex Plus Mini, DUMOS 6.3 Qt; Ninja AF141, OLIXIS and Cosori left out (already in best-air-fryers-for-seniors), glass-bowl fryers held for the low vision guide, cookbook off topic | 2 |
+| best-air-fryers-for-easy-use | skip | duplicate of best-air-fryers-for-seniors (same easy-controls intent) | 0 |
+| best-air-fryers-for-low-vision | done | 5 products: nutribullet CrispLite Vision, Gourmia 7 Qt Glass, Chefman 2 Qt Mini, Fullwill 7.5 Qt, OLIXIS 4 Qt; DUMOS 3 Qt (two listings of one model), DUMOS 6.3 Qt and Chefman 4 Qt left to the arthritis guide; Ninja, Cosori, bella left out (already in best-air-fryers-for-seniors) | 2 |
+| best-non-slip-slippers-for-seniors | done | 6 products: HomeTop, EverFoams, Scurtain, BARERUN, RockDove, ATHMILE; backless MERRIMAC scuff and VeraCosy slip-ons left out, grip sock packs (Bulinlulu, floconssy, Revosoxs) left out as not slippers, second BARERUN and RockDove women's listings are colour/size variants | 2 |
+| best-adjustable-beds-for-seniors | done | 6 products: AbyssZen, Tami Tami T500, Runboll lift frame, Sven & Son Bliss, Mixcous, Marsail Twin XL; hospital beds (HaiyoHBED, ESHINE, ARMONYO) left to best-hospital-beds-for-seniors, base-plus-mattress luxury bundles (Dyonery, Celestial, Sven & Son Classic, ESHINE split king, Marsail queen) and duplicate Runboll Twin listing left out | 2 |
+| best-cordless-vacuums | skip | duplicate of best-cordless-vacuums-for-seniors | 0 |
+| best-cordless-vacuums-for-arthritis | done | 5 products: Electrolux Ergorapido (from the limited-mobility input), PERSAVE P70 (from the hardwood floors input, no-hold toggle), Levoit, Envyenjoy, HOLOGO; Shark IX141, HFFLH, KARDV, Zulyxio, Bissell 2033M left out (already in other vacuum guides), JELLYPIG, Bitybird, InBoon, KQAHA left out (near-identical generic sticks), BLACK+DECKER handheld kept for the stairs guide | 2 |
+| best-cordless-vacuums-for-limited-mobility | skip | duplicate of best-cordless-vacuums-for-seniors (light, self-standing, no-bend intent); pool is the same generic sticks | 0 |
+| best-cordless-vacuums-for-pet-hair | done | 6 products: Shark IY143H, Bissell FurGuard, Levoit VortexIQ, Dyson V10 Origin, Bissell FurFinder, Fieety; Shark IX141, Levoit B0CB6B2JWG, KARDV, Meskos and Shark Rocket HV322 (corded) left out (already in other vacuum guides or off topic), JELLYPIG, KQAHA, InBoon, Tikom generic sticks left out | 2 |
+| best-cordless-vacuums-for-hardwood-floors | skip | duplicate of best-lightweight-vacuums-for-hardwood-floors (which already covers cordless sticks KARDV, Meskos, Shark VACMOP); pool is mostly the same generic sticks | 0 |
+| best-cordless-vacuums-for-stairs | done | 6 products: furbuster, Shark IZ388H (from hardwood input), dustbuster AdvancedClean, Tikom V500, Gxzsk, MONOZEL (from limited-mobility input); Dirt Devil Scorpion Plus left out (corded), Bissell 2033M (corded), KARDV, HFFLH, Meskos, Bissell FurGuard left out (already in other vacuum guides), generic sticks left out | 2 |
+| best-wheelchairs-under-100 | skip | input has no wheelchairs (floor mats, pads, parts, cushions); fewer than 4 on-topic | 0 |
+| best-wheelchairs-under-150 | skip | input has no wheelchair under the cap (transport chairs over the cap, cushions, slings, chargers) | 0 |
+| best-transport-wheelchairs-under-100 | skip | only 2 candidates under the cap; fewer than 4 | 0 |
+| best-transport-wheelchairs-under-150 | done | 5 products, all listed under the cap: Medline 19 lb (B003HAGPIG), Drive Expedition, Invacare, VERPAL, EconoHome; Medline B013LT7IVA is a colour listing of the Medline ultra lightweight chair and B001MBCS6K is already in two transport chair guides; Medline 26 lb, VORTEXTOVE, AgelessJoy and Vive bariatric over the cap | 2 |
+| best-lift-recliners-under-300 | skip | duplicate of best-lift-chairs-under-300 | 0 |
+| best-lift-recliners-under-500 | skip | duplicate of best-lift-chairs-under-500 | 0 |
+| best-transfer-benches-for-seniors-under-100 | done | 6 benches under $100 | 2 |
+| best-bath-mats-for-seniors-under-25 | done | 4 tub mats + 2 low-pile rugs under $25 | 2 |
+| best-wheelchair-cushions-for-seniors-under-50 | done | 6 cushions under $50; price tier distinct from best-seat-cushions-for-wheelchairs | 2 |
+| best-stair-lifts-for-elderly | skip | only 3 real stair lifts in the input (AmeriGlide Rave 2, Universal, Harmar 350-OD); rest are stair canes, stair-climbing wheelchairs, slings, a therapy staircase; search.mjs unavailable (no .env.local) | 0 |
+| best-walk-in-tubs-for-elderly | skip | duplicate of best-walk-in-tubs-for-seniors | 0 |
+| best-bath-mats-for-elderly | skip | duplicate of best-non-slip-bath-mats | 0 |
+| best-wheelchair-cushions-for-elderly | skip | duplicate of best-seat-cushions-for-wheelchairs | 0 |
+| best-can-openers-for-seniors-under-25 | done | 5 openers under $25; jar openers dropped | 2 |
+| best-robot-vacuums-for-seniors-under-100 | skip | only 3 robot vacuums under the cap (MAMNV, ILIFE V5s, Yigars); fewer than 4 | 0 |
+| best-can-openers-for-elderly | skip | duplicate of best-can-openers-for-seniors | 0 |
+| best-robot-vacuums-for-elderly | skip | duplicate of best-robot-vacuums-for-seniors | 0 |
+| best-power-wheelchairs-for-seniors-under-750 | done | 6 folding chairs under $750; stair-climbers and rollator combo dropped | 2 |
+| best-bedside-commodes-under-50 | skip | only 2 commodes under $50 (rest are mats and liners) | 0 |
+| best-bedside-commodes-under-75 | skip | only 3 commodes under $75 | 0 |
+| best-large-button-phones-under-25 | skip | only 1 phone under the cap; fewer than 4 | 0 |
+| best-large-button-phones-under-35 | done | 4 home phones under $35; cell phones above cap | 2 |
+| best-magnifying-glasses-under-15 | skip | only 3 magnifiers under the cap (two pocket folders and a loupe); fewer than 4 | 0 |
+| best-magnifying-glasses-under-20 | done | 6 magnifiers under $20; kids 20-pack dropped | 2 |
+| best-reading-glasses-under-15 | done | 5 readers under $15; magnifier dropped | 2 |
+| best-reading-glasses-under-20 | done | 4 readers under $20, lineup distinct from under-15 guide | 2 |
+| best-tens-units-under-25 | skip | only 2 TENS units under the cap (one already in best-tens-units) plus replacement pads; fewer than 4 | 0 |
+| best-tens-units-under-35 | done | 5 TENS units under $35; pads dropped | 2 |
+| best-knee-braces-under-25 | done | 5 sleeves, wraps and straps under $25; undersleeve liners dropped | 2 |
+| best-knee-braces-under-35 | done | 5 stabilized or hinged braces under $35, distinct from under-25 guide | 2 |
+| best-neck-massagers-under-25 | skip | only 2 candidates under the cap; fewer than 4 | 0 |
+| best-neck-massagers-under-35 | done | 5 massagers under $35 | 2 |
+| best-adaptive-utensils-under-15 | skip | only 3 items under the cap (two foam grip sets, one weighted fork); fewer than 4 | 0 |
+| best-adaptive-utensils-under-20 | skip | same 3 items under the cap as under-15; fewer than 4 | 0 |
+| best-walking-shoes-under-25 | done | 5 budget walking shoes under $25 | 2 |
+| best-walking-shoes-under-35 | done | 5 walking shoes under $35, distinct from under-25 lineup | 2 |
+| best-electric-bikes-for-seniors-under-750 | done | 5 e-bikes under $750 | 2 |
+| best-heavy-duty-bedside-commodes | skip | duplicate of best-bedside-commodes-for-bariatric | 0 |
+| best-bedside-commodes-for-nighttime-use | done | 5 commodes with night features | 2 |
+| best-night-lights-for-seniors | done | 6 plug-in night lights | 2 |
+| best-motion-sensor-lights-for-seniors | done | 5 motion lights, distinct from night-lights lineup | 2 |
+| best-large-button-phones | skip | duplicate of best-large-button-phones-for-seniors | 0 |
+| best-large-button-phones-for-low-vision | done | 5 phones, none used in other phone guides | 2 |
+| best-large-button-phones-for-landlines | skip | duplicate of best-large-button-phones-for-seniors (that guide is all landline big-button phones) | 0 |
+| best-large-button-phones-for-home | skip | duplicate of best-large-button-phones-for-seniors (same home landline intent) | 0 |
+| best-flip-phones-for-seniors | done | 5 flip phones (artfone G6 also in senior-cell-phones) | 2 |
+| best-magnifying-glasses | skip | duplicate of best-magnifying-glasses-for-seniors | 0 |
+| best-magnifying-glasses-for-low-vision | done | 5 magnifiers by type | 2 |
+| best-magnifying-glasses-for-reading | skip | duplicate of best-magnifying-glasses-for-seniors (reading-focused); pool mostly reading glasses | 0 |
+| best-reading-glasses | skip | duplicate of best-reading-glasses-for-seniors | 0 |
+| best-reading-glasses-for-women | done | 5 womens readers | 2 |
+| best-reading-glasses-for-men | done | 5 mens readers | 2 |
+| best-reading-glasses-for-blue-light | done | 5 blue light readers, honest evidence note | 2 |
+| best-tens-units-for-arthritis | done | 5 TENS units, evidence caveat | 2 |
+| best-tens-units-for-neck-pain | done | 5 TENS for neck, placement safety | 2 |
+| best-knee-braces | skip | duplicate of best-knee-braces-for-seniors | 0 |
+| best-knee-braces-for-meniscus-tears | done | 5 braces by support level | 2 |
+| best-knee-braces-for-walking | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-neck-massagers-for-arthritis | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-humidifiers-for-seniors | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-adaptive-utensils | skip | duplicate of best-adaptive-utensils-for-seniors | 0 |
+| best-adaptive-utensils-for-arthritis | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-adaptive-utensils-for-parkinsons | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-adaptive-utensils-for-tremors | skip | duplicate of best-adaptive-utensils-for-parkinsons (same weighted and stabilizing utensil intent) | 0 |
+| best-slip-on-shoes-for-seniors | skip | duplicate of best-slip-on-walking-shoes-for-seniors | 0 |
+| best-walking-shoes | skip | duplicate of best-walking-shoes-for-seniors | 0 |
+| best-walking-shoes-for-women | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-mattress-toppers-for-seniors | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-electric-bikes | skip | duplicate of best-electric-bikes-for-seniors | 0 |
+| best-electric-bikes-for-women | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-electric-bikes-for-men | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-handheld-shower-heads-for-seniors-under-50 | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-thermometers-for-seniors-under-25 | skip | input has only 5 candidates and 2 under the cap; fewer than 4 | 0 |
+| best-senior-cell-phones-for-seniors-under-100 | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-dementia-clocks-for-seniors-under-25 | skip | no candidate priced under the cap | 0 |
+| best-electric-blankets-for-seniors-under-50 | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-back-braces-for-seniors-under-50 | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-air-purifiers-for-seniors-under-100 | pending | not written: web search budget exhausted before this slug (rule needs 2-3 searches per slug) | 0 |
+| best-recumbent-bikes-for-elderly | skip | duplicate of best-recumbent-bikes-for-seniors | 0 |
