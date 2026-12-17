@@ -160,3 +160,8 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-get-well-gifts-for-seniors | done | 6 products; candle left out (fire risk with oxygen), GiftPeak candle flagged |
 | best-sympathy-gifts-for-seniors | done | 6 products; mom-only memorial ornaments and butterfly left out (suit adult children, not a grieving senior) |
 | best-housewarming-gifts-for-seniors | done | 6 products; candles with flame, crystal tree and crochet toast left out; grinder pooled from own input |
+| best-easter-gifts-for-seniors | done | 6 products; back scratcher bulk packs, fidget board and graduation sign left out |
+| best-anniversary-gifts-for-seniors | done | 6 products; 5th/15th anniversary items, stocking stuffers and scented candles left out |
+| best-grandparents-day-gifts-for-seniors | done | 6 products; old folks joke book and wine-themed retirement day clock left out |
+| best-hanukkah-gifts-for-seniors | done | 6 products; Christmas-style ornaments, bulk tumbler sets and candles left out |
+| best-new-years-gifts-for-seniors | done | 6 products; own input mostly graduation and college items (left out); birthday board and calendar clock pooled |
