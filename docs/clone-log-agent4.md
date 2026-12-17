@@ -248,3 +248,5 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-cooling-pillows-for-menopause | skip | duplicate of best-cooling-pillows-for-night-sweats (line 326, same intent) |
 | best-heated-seat-cushions-for-seniors | done, 6 products | 2 searches; Snailax skipped (already in 2 guides) |
 | best-lightweight-irons-for-seniors | done, 6 products | 2 searches; golf iron sets in input excluded; weights not published by makers |
+| best-garden-kneelers | done, 6 products | 2 searches; products not used in existing best-garden-kneelers-for-seniors; TITIUNCLE listing has conflicting capacity, lower used |
+| best-garden-kneelers-for-gardening | skipped | duplicate of best-garden-kneelers (0 searches) |
