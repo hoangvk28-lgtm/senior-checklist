@@ -120,3 +120,9 @@ Scope: docs/rounds/round-03-agent3.txt (124 slugs), branch claude/round03-agent3
 | best-heating-pads-for-arthritis | done | 6 products (joint wraps, hand warmers, one flat pad; RENPHO already in two heating pad guides left out) |
 | best-heating-pads-for-shoulder-pain | done | 5 products (Comfytemp, iDOO and MISSVIVI already in best-heating-pads-for-neck-pain left out) |
 | best-compression-socks-for-diabetics | done | 5 products (athletic copper and nurse compression packs dropped; BraceAbility kept with note on its inconsistent pressure claim) |
+| best-jar-openers-for-arthritis | done | 6 products (ReneeChef from weak-hands input, Regent pads from parkinsons input; OXO and Otstar listings already in best-jar-openers-for-seniors left out) |
+| best-jar-openers-for-one-handed-use | done | 6 products (electric, two under-cabinet, countertop wedge, two sticky mat sets; Kinsman SoloGrip dropped: no listing data) |
+| best-air-fryers-for-seniors | done | 6 products (dial, window, slim and 6 qt picks; Chefman duplicates of the same design left out) |
+| best-mattresses-for-back-pain | done | 6 hybrids (EGOHOME queen left out: same design as the king already in two mattress guides) |
+| best-mattresses-for-hip-pain | done | 6 products: 4 hybrids (REGOSS and Brezora from side-sleepers input) plus 2 toppers as a budget alternative |
+| best-mattresses-for-side-sleepers | done | 6 mattresses (REGOSS and Brezora used in hip-pain guide left out to avoid repeats) |
