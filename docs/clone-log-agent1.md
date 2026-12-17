@@ -124,3 +124,8 @@
 | best-coccyx-cushions | done | 6 cushions; all unused ASINs (sciatica/office guides use other items from same brands) |
 | best-slip-resistant-walking-shoes-for-seniors | done | 6 shoes; HI-TEC, Skechers, Taquco are work shoes with slip-resistant outsoles (on topic) |
 | best-slip-on-walking-shoes-for-seniors | done | 6 shoes; B0CB1XKPZD (in walking-shoes guide) avoided |
+| best-step-through-electric-bikes-for-seniors | skip | only 3 distinct unused 2-wheel models (URLIFE, Funhang cruiser, ZoulaGlide); overlaps best-electric-bikes-for-seniors (bikes and trikes) |
+| best-transfer-boards-for-seniors | done | 6 boards; therapist training note |
+| best-senior-cell-phones | done | 6 phones; Galaxy A16 (Tracfone) is a mainstream smartphone included for comparison |
+| best-dementia-clocks | done | 6 clocks; SSYA 11.5 used (7 in variant B07Y3F84PP already in gifts guide) |
+| best-shiatsu-neck-massagers | done | 5 massagers; Zyllion and Nekteck skipped (in back-massagers guide) |
