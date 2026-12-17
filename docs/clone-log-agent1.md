@@ -151,3 +151,6 @@
 | best-incontinence-pads-for-beds | done | 6 products; 4 disposable, 2 washable |
 | best-massage-cushions | done | 6 products; avoided ASINs in back-massagers and massage-chairs-for-arthritis |
 | best-dressing-aids-for-limited-mobility | done | 6 products; avoided sock aids used in sock-aids guide |
+| best-heated-seat-cushions-for-cars | skip | pool has 6 non-heated cushions and heated pads whose data never states a 12V car plug; only 1 (USB, car charger) confirmed for car use |
+| best-orthopedic-diabetic-shoes | done | 6 shoes; 3 of 6 are thin zero drop barefoot style, guide flags podiatrist check |
+| best-full-spectrum-reading-lamps-for-seniors | done | 6 lamps; light therapy lamps excluded; two Lavish Home lamps share a frame (LED vs PL-27W bulb) |
