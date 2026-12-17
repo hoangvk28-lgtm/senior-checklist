@@ -321,23 +321,28 @@
  "specDecoder": [
   {
    "spec": "K9 crystal",
-   "meaning": "A clear optical glass often used for engraved keepsakes. Heavy for its size and can chip. Handle it with both hands and keep it on a stable shelf."
+   "meaning": "A clear optical glass often used for engraved keepsakes. Heavy for its size and can chip. Handle it with both hands and keep it on a stable shelf.",
+   "watchFor": "K9 is a glass grade name used in marketing, not a guarantee of quality on its own, and crystal keepsakes are heavier than they look. Check that the YWHL heart sits securely on its LED base before placing it on a high shelf."
   },
   {
    "spec": "Laser engraving",
-   "meaning": "Text etched inside crystal or glass with a laser, so it cannot rub off. The words stay sharp for years with only occasional dusting."
+   "meaning": "Text etched inside crystal or glass with a laser, so it cannot rub off. The words stay sharp for years with only occasional dusting.",
+   "watchFor": "Some listings call surface printing engraving, so check whether the words are inside the crystal or on top. The YWHL heart lists laser-engraved words."
   },
   {
    "spec": "USB powered",
-   "meaning": "Runs from a USB plug or port instead of batteries or a standard cord. A USB wall plug turns any outlet into a power source for it."
+   "meaning": "Runs from a USB plug or port instead of batteries or a standard cord. A USB wall plug turns any outlet into a power source for it.",
+   "watchFor": "A USB powered lamp may ship with a cable but no wall plug, so check the box contents. The SUEHHYY lamp is USB powered, so add a wall plug if she does not have one."
   },
   {
    "spec": "Acrylic",
-   "meaning": "A clear, light plastic that is much less likely to shatter than glass. It can still scratch, so use a soft cloth to clean it."
+   "meaning": "A clear, light plastic that is much less likely to shatter than glass. It can still scratch, so use a soft cloth to clean it.",
+   "watchFor": "Acrylic plaques can look like glass in photos but feel light in the hand. The Qallicon plaque is acrylic and lists fade resistance; clean it with a soft cloth to avoid scratches."
   },
   {
    "spec": "Soy wax candle",
-   "meaning": "A candle made from soy wax. It still has an open flame when lit. A candle warmer gives the scent without lighting the wick."
+   "meaning": "A candle made from soy wax. It still has an open flame when lit. A candle warmer gives the scent without lighting the wick.",
+   "watchFor": "Soy wax is sometimes marketed as a gentler candle, but any lit candle is an open flame. The Eletorot set includes a soy candle, so consider adding a candle warmer if she might forget to blow it out."
   }
  ],
  "howWeEvaluated": [

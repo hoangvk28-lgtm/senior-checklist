@@ -353,23 +353,28 @@
  "specDecoder": [
   {
    "spec": "Air compression",
-   "meaning": "Wraps with air chambers that inflate and deflate to squeeze and release the leg."
+   "meaning": "Wraps with air chambers that inflate and deflate to squeeze and release the leg.",
+   "watchFor": "Air compression strength is rarely comparable between brands, so start on the lowest of the listed levels. Anyone with circulation problems, blood clots, diabetes or swelling should talk to their doctor before using a compression massager."
   },
   {
    "spec": "Sequential",
-   "meaning": "Chambers fill in order, usually from the foot upward, rather than all at once."
+   "meaning": "Chambers fill in order, usually from the foot upward, rather than all at once.",
+   "watchFor": "Sequential is sometimes used for any multi-mode wrap, so check that chambers actually fill in order, as the FIT KING listing describes. The listing should say which way the squeeze moves."
   },
   {
    "spec": "mmHg",
-   "meaning": "Millimeters of mercury, a unit of pressure. Lower numbers are gentler."
+   "meaning": "Millimeters of mercury, a unit of pressure. Lower numbers are gentler.",
+   "watchFor": "Few listings give a pressure range at all; the HLTHZONE lists 60 to 140 mmHg, while others list only levels. A higher maximum is not a reason to choose a model, and most users should stay near the lowest setting."
   },
   {
    "spec": "Heat zones",
-   "meaning": "The parts of the wrap that warm up. More zones spread warmth further but add more to check."
+   "meaning": "The parts of the wrap that warm up. More zones spread warmth further but add more to check.",
+   "watchFor": "Heat figures like 45, 50 or 55 C on the HLTHZONE are maker settings, not skin temperature. Use the lowest heat on thin skin or reduced feeling in the legs, and do not fall asleep with heat on."
   },
   {
    "spec": "Auto shutoff",
-   "meaning": "A timer that turns the massager off after a set time to avoid overuse."
+   "meaning": "A timer that turns the massager off after a set time to avoid overuse.",
+   "watchFor": "Not every model lists a timer, so check before you buy; the CINCOM lists 20 minutes and the LINGTENG 15. A massager without auto shutoff needs someone to remember to turn it off."
   }
  ],
  "howWeEvaluated": [

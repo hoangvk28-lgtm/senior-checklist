@@ -337,23 +337,28 @@
  "specDecoder": [
   {
    "spec": "Magnetic closure",
-   "meaning": "Small magnets hidden in the placket that pull the front edges together, replacing buttons."
+   "meaning": "Small magnets hidden in the placket that pull the front edges together, replacing buttons.",
+   "watchFor": "Listings rarely say how strong the magnets are, so check that the front closes on its own and stays shut when the wearer leans or reaches. Ask a doctor before choosing magnetic closures for anyone with a pacemaker or other implanted device."
   },
   {
    "spec": "Open back",
-   "meaning": "A garment whose back opens fully, closing with snaps at the shoulders, so it goes on from the front."
+   "meaning": "A garment whose back opens fully, closing with snaps at the shoulders, so it goes on from the front.",
+   "watchFor": "Some tops called open back only have a short slit, so look for a full open back with shoulder snaps like the Silverts top and Deyeek nightgown. Check that the snaps sit where a helper can reach them easily."
   },
   {
    "spec": "Overlapping panels",
-   "meaning": "Two back panels that overlap so the wearer stays covered when the back is closed."
+   "meaning": "Two back panels that overlap so the wearer stays covered when the back is closed.",
+   "watchFor": "Not every open back garment overlaps enough to stay closed when the wearer sits or moves, so check the listing photos for a generous overlap. The Silverts top and Deyeek nightgown both name overlapping back panels."
   },
   {
    "spec": "Side snaps",
-   "meaning": "Snaps down the sides of pants so they open fully, often called tear away pants."
+   "meaning": "Snaps down the sides of pants so they open fully, often called tear away pants.",
+   "watchFor": "Some pants advertise side snaps that only run partway down the leg. The Deyeek pants list full-length side snaps, so compare that wording and make sure the snaps are not so stiff that arthritic fingers struggle with them."
   },
   {
    "spec": "Adjustable hem",
-   "meaning": "A hem that can be shortened, often with an inner button, to match shoes and cut tripping."
+   "meaning": "A hem that can be shortened, often with an inner button, to match shoes and cut tripping.",
+   "watchFor": "An adjustable hem only helps if it adjusts the way you need, so check how much it shortens; the Silverts pants list 2 inches with an inner button. Pants without one may need tailoring to stop a trip hazard."
   }
  ],
  "howWeEvaluated": [

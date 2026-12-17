@@ -316,23 +316,28 @@
  "specDecoder": [
   {
    "spec": "Percent of body weight",
-   "meaning": "A common maker guideline for choosing weight. For a 150 lb person, 10 percent is 15 lb. Seniors may want less."
+   "meaning": "A common maker guideline for choosing weight. For a 150 lb person, 10 percent is 15 lb. Seniors may want less.",
+   "watchFor": "The percent rule is a maker guideline, and most blankets here are 15 lb, so the 7 lb Yescool is the lighter pick for many older adults. The person must be able to push the blanket off on their own; if they have breathing, circulation or mobility concerns, talk to a doctor first."
   },
   {
    "spec": "Pocket size",
-   "meaning": "The size of the sewn squares that hold the beads. Smaller pockets keep the weight more even."
+   "meaning": "The size of the sewn squares that hold the beads. Smaller pockets keep the weight more even.",
+   "watchFor": "Some makers list pocket size and others do not, which makes comparison hard. Several here list 5 x 5 in pockets; larger or unlisted pockets can let beads drift to the edges."
   },
   {
    "spec": "Glass beads",
-   "meaning": "Small, smooth beads that give the weight. They are quieter and denser than plastic pellets."
+   "meaning": "Small, smooth beads that give the weight. They are quieter and denser than plastic pellets.",
+   "watchFor": "Listings do not always say whether beads are glass or plastic, and bead size varies. The L'AGRATY lists 0.8 to 1 mm beads, so check the other listings if quiet, fine beads matter."
   },
   {
    "spec": "Duvet loops",
-   "meaning": "Ties on the blanket that attach to a removable cover so the cover can be washed instead of the blanket."
+   "meaning": "Ties on the blanket that attach to a removable cover so the cover can be washed instead of the blanket.",
+   "watchFor": "Loops only help if you have a matching cover, which is often sold separately. The RJOP has 8 cover loops; washing a 15 lb blanket without a cover is heavy work for a caregiver and a home washer."
   },
   {
    "spec": "Layers",
-   "meaning": "The number of fabric and batting layers. More layers can help keep beads from poking through."
+   "meaning": "The number of fabric and batting layers. More layers can help keep beads from poking through.",
+   "watchFor": "Layer counts are not standardized, so they do not prove durability. The RJOP lists a 7-layer build; also check the washing instructions, since the L'AGRATY is hand wash only."
   }
  ],
  "howWeEvaluated": [

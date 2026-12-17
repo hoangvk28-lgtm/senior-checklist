@@ -368,23 +368,28 @@
  "specDecoder": [
   {
    "spec": "Magnification (X)",
-   "meaning": "How many times larger text looks. 2X to 5X suits most reading; above 6X the view narrows and you hold the lens close. Maker figures are not standardized, so compare them loosely."
+   "meaning": "How many times larger text looks. 2X to 5X suits most reading; above 6X the view narrows and you hold the lens close. Maker figures are not standardized, so compare them loosely.",
+   "watchFor": "Makers sometimes put the power of a small spot lens in the product title, while the main lens is much weaker. The Nazano lists 25X and 45X, but those are spot lenses; its main 10X lens is what you read through, and the SeeZoom's main lens is 3X."
   },
   {
    "spec": "Lens diameter or size",
-   "meaning": "The size of the window you look through. Bigger means more words in view. Page magnifiers list width by height; round lenses list diameter in inches or millimeters."
+   "meaning": "The size of the window you look through. Bigger means more words in view. Page magnifiers list width by height; round lenses list diameter in inches or millimeters.",
+   "watchFor": "Some listings give the frame or overall size rather than the clear viewing window, so check the photos. The AKKYCVS lists a 5 x 7 in viewing area and the GYANDULY a 4 in (100 mm) lens, which are easier to compare than unlabeled measurements."
   },
   {
    "spec": "Fresnel lens",
-   "meaning": "A thin, flat acrylic lens made of fine rings. Very light and good for page magnifiers, but you may see faint circles and slightly softer edges than glass."
+   "meaning": "A thin, flat acrylic lens made of fine rings. Very light and good for page magnifiers, but you may see faint circles and slightly softer edges than glass.",
+   "watchFor": "Listings do not always say whether a lens is acrylic Fresnel or glass. The AKKYCVS says Fresnel, while the GYANDULY says real glass, which is heavier but avoids the faint rings."
   },
   {
    "spec": "LED modes",
-   "meaning": "Cool, warm or mixed light. Warm is gentler for long reading, cool gives crisp contrast, and dimming cuts glare on glossy paper."
+   "meaning": "Cool, warm or mixed light. Warm is gentler for long reading, cool gives crisp contrast, and dimming cuts glare on glossy paper.",
+   "watchFor": "A high LED count does not mean better light, so compare dimming and warm or cool modes rather than the 48 LEDs on the Arsir versus 18 on the JMH. Also check the power source: the Arsir is rechargeable, while the JMH and SeeZoom use 3 AAA batteries."
   },
   {
    "spec": "Spot lens",
-   "meaning": "A small, higher power lens built into the frame for tiny details like pill labels or coin dates. It covers only a word or two at a time."
+   "meaning": "A small, higher power lens built into the frame for tiny details like pill labels or coin dates. It covers only a word or two at a time.",
+   "watchFor": "Spot lens power often headlines a listing even though it shows only a word or two at a time. On the SeeZoom the 12X spot sits beside a 3X main lens, so most reading happens at 3X."
   }
  ],
  "howWeEvaluated": [

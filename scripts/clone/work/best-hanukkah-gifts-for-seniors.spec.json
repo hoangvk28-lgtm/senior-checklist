@@ -322,23 +322,28 @@
  "specDecoder": [
   {
    "spec": "OU-D",
-   "meaning": "A kosher certification mark from the Orthodox Union indicating the product is dairy or made on dairy equipment."
+   "meaning": "A kosher certification mark from the Orthodox Union indicating the product is dairy or made on dairy equipment.",
+   "watchFor": "Check the actual package for the OU-D symbol, since listings can change or show older packaging. OU-D means dairy, so it will not suit someone who keeps strict meat and dairy separation at a meat meal."
   },
   {
    "spec": "Non-skid grip soles",
-   "meaning": "Rubber dots or patterns on the sole of a sock that reduce slipping on hard floors."
+   "meaning": "Rubber dots or patterns on the sole of a sock that reduce slipping on hard floors.",
+   "watchFor": "Grip soles reduce slipping but do not prevent falls, and the dots can wear off with washing. Check the size range; the Rite Lite socks list unisex adult 10 to 13, which may be loose on smaller feet."
   },
   {
    "spec": "Large print",
-   "meaning": "Bigger type for easier reading. Exact sizes vary by publisher, so a sample page helps."
+   "meaning": "Bigger type for easier reading. Exact sizes vary by publisher, so a sample page helps.",
+   "watchFor": "Large print and easy-to-read labels have no standard size, so the Majosta book's easy-to-read print may differ from another book's large print. Look for sample pages if vision is a concern."
   },
   {
    "spec": "Cryptogram",
-   "meaning": "A puzzle where letters are swapped and you work out the hidden message. Harder than a word search."
+   "meaning": "A puzzle where letters are swapped and you work out the hidden message. Harder than a word search.",
+   "watchFor": "Mixed puzzle books often include cryptograms or sudoku that can frustrate someone who prefers word searches. Check the puzzle mix, like the Hanukkah brain games book's list, before you buy."
   },
   {
    "spec": "QR code",
-   "meaning": "A square barcode you scan with a phone camera to open a web page, here used to check trivia answers."
+   "meaning": "A square barcode you scan with a phone camera to open a web page, here used to check trivia answers.",
+   "watchFor": "QR code answers need a phone and an internet connection, and the link can stop working over time. If the recipient does not use a smartphone, plan to help check answers, as with the Yule Never Guess trivia cards."
   }
  ],
  "howWeEvaluated": [

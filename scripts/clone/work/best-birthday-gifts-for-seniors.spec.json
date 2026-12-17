@@ -333,23 +333,28 @@
  "specDecoder": [
   {
    "spec": "Double-layer sherpa",
-   "meaning": "Two fabrics, a fluffy sherpa inside and smoother fleece outside, for warmth without bulk."
+   "meaning": "Two fabrics, a fluffy sherpa inside and smoother fleece outside, for warmth without bulk.",
+   "watchFor": "Double layer and sherpa describe the build, not how warm or heavy it feels, so check the listed weight; the EzrAllora poncho lists 1.36 pounds. A wrap that drapes from behind keeps the arms free, which matters more than extra fluff."
   },
   {
    "spec": "Candle warmer lamp",
-   "meaning": "A lamp that melts a candle with heat from above, so no flame is needed."
+   "meaning": "A lamp that melts a candle with heat from above, so no flame is needed.",
+   "watchFor": "Candle warmer lamps still get hot at the shade and bulb, so place them away from curtains and out of easy reach. Check whether the lamp fits the candle the recipient already uses; the seenlast lamp lists jar candles up to 6 inches tall."
   },
   {
    "spec": "Auto-off timer",
-   "meaning": "Switches the device off after a set time, an important safety feature for heated gifts."
+   "meaning": "Switches the device off after a set time, an important safety feature for heated gifts.",
+   "watchFor": "Some heated gifts call a manual switch a timer, so look for a true auto-off with set times, like the 2, 4 or 8 hour options on the seenlast lamp. A timer the recipient can set without small buttons is the safer pick."
   },
   {
    "spec": "Preserved flowers",
-   "meaning": "Real flowers treated to keep their shape and color for months without water."
+   "meaning": "Real flowers treated to keep their shape and color for months without water.",
+   "watchFor": "Lifespan claims like over a year per maker assume a dry room out of direct sun. Treat preserved flowers as decor, not a substitute for a living plant, and keep them away from damp bathrooms."
   },
   {
    "spec": "Ceramic blades",
-   "meaning": "Hard, rust-free grinding parts used in many electric grinders."
+   "meaning": "Hard, rust-free grinding parts used in many electric grinders.",
+   "watchFor": "Ceramic blades resist rust but do not make a grinder easy to use on their own; the press-to-grind button and battery access matter more for weak hands. Check that the battery compartment on the ioion set opens without fiddly tools."
   }
  ],
  "howWeEvaluated": [

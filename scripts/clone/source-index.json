@@ -1356,7 +1356,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-hospital-beds-for-bariatric",
@@ -1365,7 +1365,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-hospital-beds-for-home-care",
@@ -1374,7 +1374,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-zero-gravity-chairs",
@@ -1383,7 +1383,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-heavy-duty-zero-gravity-chairs",
@@ -1392,7 +1392,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-zero-gravity-chairs-for-outdoor-use",
@@ -1401,7 +1401,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lightweight-vacuums",
@@ -1410,7 +1410,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lightweight-vacuums-for-hardwood-floors",
@@ -1419,7 +1419,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-with-fall-detection-medical-alert-systems-for-seniors",
@@ -1428,7 +1428,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-sock-aids-for-seniors",
@@ -1437,7 +1437,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-long-handled-shoe-horns-for-seniors",
@@ -1446,7 +1446,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-cooling-pillows-for-side-sleepers",
@@ -1455,7 +1455,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-garden-kneelers-for-seniors",
@@ -1464,7 +1464,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pill-organizers",
@@ -1473,7 +1473,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-massage-chairs-under-300",
@@ -1482,7 +1482,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-massage-chairs-under-500",
@@ -1491,7 +1491,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-massage-chairs-under-1000",
@@ -1500,7 +1500,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lightweight-wheelchairs-for-seniors",
@@ -1509,7 +1509,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-power-lift-recliners-for-seniors",
@@ -1518,7 +1518,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-assist-bed-rails-for-seniors",
@@ -1527,7 +1527,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-portable-wheelchair-ramps",
@@ -1536,7 +1536,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-transfer-benches-for-elderly",
@@ -1545,7 +1545,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-non-slip-bath-mats",
@@ -1554,7 +1554,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-power-wheelchairs",
@@ -1563,7 +1563,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-power-wheelchairs-for-outdoor-use",
@@ -1572,7 +1572,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-heavy-duty-power-wheelchairs",
@@ -1581,7 +1581,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-power-wheelchairs-for-indoor-use",
@@ -1590,7 +1590,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bedside-commodes-for-bariatric",
@@ -1599,7 +1599,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tens-units",
@@ -1608,7 +1608,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tens-units-for-back-pain",
@@ -1617,7 +1617,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-knee-braces-for-arthritis",
@@ -1626,7 +1626,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-neck-massagers",
@@ -1635,7 +1635,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-electric-can-openers-for-seniors",
@@ -1644,7 +1644,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-coffee-makers-for-seniors",
@@ -1653,7 +1653,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-raised-garden-beds-for-seniors",
@@ -1662,7 +1662,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pickleball-paddles-for-seniors",
@@ -1671,7 +1671,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-white-noise-machines-for-seniors",
@@ -1680,7 +1680,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bariatric-wheelchairs",
@@ -1689,7 +1689,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lightweight-transport-wheelchairs",
@@ -1698,7 +1698,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bariatric-transport-wheelchairs",
@@ -1707,7 +1707,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-power-lift-recliners",
@@ -1716,7 +1716,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-assist-bed-rails",
@@ -1725,7 +1725,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-padded-shower-benches",
@@ -1734,7 +1734,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-oversized-zero-gravity-chairs",
@@ -1743,7 +1743,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-indoor-zero-gravity-chairs",
@@ -1752,7 +1752,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-stick-lightweight-vacuums",
@@ -1761,7 +1761,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-upright-lightweight-vacuums",
@@ -1770,7 +1770,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-wheelchair-ramps",
@@ -1779,7 +1779,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-stair-lifts",
@@ -1788,7 +1788,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-patient-lifts-for-bariatric",
@@ -1797,7 +1797,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-treadmills-for-seniors",
@@ -1806,7 +1806,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-transfer-benches",
@@ -1815,7 +1815,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-heavy-duty-transfer-benches",
@@ -1824,7 +1824,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-walk-in-tubs",
@@ -1833,7 +1833,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-wheelchair-cushions-for-pressure-sores",
@@ -1842,7 +1842,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-coccyx-cushions",
@@ -1851,7 +1851,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-slip-resistant-walking-shoes-for-seniors",
@@ -1860,7 +1860,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-slip-on-walking-shoes-for-seniors",
@@ -1869,7 +1869,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-step-through-electric-bikes-for-seniors",
@@ -1878,7 +1878,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-transfer-boards-for-seniors",
@@ -1887,7 +1887,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-senior-cell-phones",
@@ -1896,7 +1896,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-dementia-clocks",
@@ -1905,7 +1905,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-shiatsu-neck-massagers",
@@ -1914,7 +1914,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-heated-neck-massagers",
@@ -1923,7 +1923,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bed-alarms-for-seniors",
@@ -1932,7 +1932,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-electric-jar-openers",
@@ -1941,7 +1941,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-sock-aids-for-arthritis",
@@ -1950,7 +1950,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-cooling-pillows-for-neck-pain",
@@ -1959,7 +1959,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-video-calling-devices-for-seniors",
@@ -1968,7 +1968,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-binoculars-for-seniors",
@@ -1977,7 +1977,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-knee-scooters",
@@ -1986,7 +1986,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-folding-wheelchair-ramps",
@@ -1995,7 +1995,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-electric-patient-lifts",
@@ -2004,7 +2004,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gel-wheelchair-cushions",
@@ -2013,7 +2013,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-sewing-machines-for-elderly",
@@ -2022,7 +2022,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-paraffin-wax-baths-for-arthritis",
@@ -2031,7 +2031,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mattress-toppers-for-arthritis",
@@ -2040,7 +2040,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-with-alarm-automatic-pill-dispensers",
@@ -2049,7 +2049,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-coccyx-cushions-for-tailbone-pain",
@@ -2058,7 +2058,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-with-handles-garden-kneelers",
@@ -2067,7 +2067,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-steerable-knee-scooters",
@@ -2076,7 +2076,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-all-terrain-knee-scooters",
@@ -2085,7 +2085,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-transfer-boards-for-wheelchair-users",
@@ -2094,7 +2094,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-walker-trays-for-seniors",
@@ -2103,7 +2103,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-balance-boards-for-seniors",
@@ -2112,7 +2112,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-button-hooks-for-seniors",
@@ -2121,7 +2121,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-outdoor-rocking-chairs-for-seniors",
@@ -2130,7 +2130,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-memory-foam-mattress-toppers",
@@ -2139,7 +2139,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bed-alarms-for-fall-prevention",
@@ -2148,7 +2148,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bidet-attachments",
@@ -2157,7 +2157,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-incontinence-pads-for-beds",
@@ -2166,7 +2166,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-massage-cushions",
@@ -2175,7 +2175,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-dressing-aids-for-limited-mobility",
@@ -2184,7 +2184,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-heated-seat-cushions-for-cars",
@@ -2193,7 +2193,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-orthopedic-diabetic-shoes",
@@ -2202,7 +2202,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-full-spectrum-reading-lamps-for-seniors",
@@ -2211,7 +2211,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-sit-to-stand-aids-for-elderly",
@@ -2220,7 +2220,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-with-handles-gait-belts",
@@ -2229,7 +2229,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-heated-massage-cushions",
@@ -2238,7 +2238,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lightweight-stand-mixers",
@@ -2247,7 +2247,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-wedge-leg-elevation-pillows",
@@ -2256,7 +2256,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-weighted-eye-masks",
@@ -2265,7 +2265,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-button-hooks-for-arthritis",
@@ -2274,7 +2274,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-ottomans-for-recliners",
@@ -2283,7 +2283,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bath-long-handled-sponges-for-seniors",
@@ -2292,7 +2292,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-hand-grip-strengtheners-for-seniors",
@@ -2301,7 +2301,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bidet-toilet-seats-for-seniors",
@@ -2310,7 +2310,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-blood-pressure-monitors-for-seniors",
@@ -2319,7 +2319,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-heating-pads-for-seniors",
@@ -2328,7 +2328,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pillows-for-seniors",
@@ -2337,7 +2337,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-seat-cushions-for-seniors",
@@ -2346,7 +2346,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-grandma",
@@ -2355,7 +2355,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-grandpa",
@@ -2364,7 +2364,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-mom",
@@ -2373,7 +2373,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-dad",
@@ -2382,7 +2382,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-elderly-mom",
@@ -2391,7 +2391,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-elderly-dad",
@@ -2400,7 +2400,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-elderly-men",
@@ -2409,7 +2409,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-80-year-old-woman",
@@ -2418,7 +2418,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-80-year-old-man",
@@ -2427,7 +2427,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-90-year-old-woman",
@@ -2436,7 +2436,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-90-year-old-man",
@@ -2445,7 +2445,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-70-year-old-woman",
@@ -2454,7 +2454,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-70-year-old-man",
@@ -2463,7 +2463,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-60-year-old-woman",
@@ -2472,7 +2472,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-great-grandma",
@@ -2481,7 +2481,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-great-grandpa",
@@ -2490,7 +2490,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-seniors-with-dementia",
@@ -2499,7 +2499,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-with-alzheimers",
@@ -2508,7 +2508,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-seniors-who-have-everything",
@@ -2517,7 +2517,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-in-assisted-living",
@@ -2526,7 +2526,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-in-wheelchairs",
@@ -2535,7 +2535,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-bedridden-seniors",
@@ -2544,7 +2544,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-with-arthritis",
@@ -2553,7 +2553,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-with-low-vision",
@@ -2562,7 +2562,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-with-hearing-loss",
@@ -2571,7 +2571,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-live-alone",
@@ -2580,7 +2580,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-retired-couples",
@@ -2589,7 +2589,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-retirees",
@@ -2598,7 +2598,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-widows",
@@ -2607,7 +2607,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-widowers",
@@ -2616,7 +2616,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-new-retirees",
@@ -2625,7 +2625,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-aunts",
@@ -2634,7 +2634,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-uncles",
@@ -2643,7 +2643,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-mother-in-law",
@@ -2652,7 +2652,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-father-in-law",
@@ -2661,7 +2661,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-hospice-patients",
@@ -2670,7 +2670,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-after-surgery",
@@ -2679,7 +2679,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-with-parkinsons",
@@ -2688,7 +2688,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-love-gardening",
@@ -2697,7 +2697,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-love-reading",
@@ -2706,7 +2706,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-love-puzzles",
@@ -2715,7 +2715,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-love-cooking",
@@ -2724,7 +2724,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-love-crafts",
@@ -2733,7 +2733,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-love-birds",
@@ -2742,7 +2742,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-love-music",
@@ -2751,7 +2751,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-love-tv",
@@ -2760,7 +2760,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-love-the-outdoors",
@@ -2769,7 +2769,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-long-distance-grandparents",
@@ -2778,7 +2778,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-grandparents-living-far-away",
@@ -2787,7 +2787,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-seniors-who-cant-leave-the-house",
@@ -2796,7 +2796,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-seniors-in-memory-care",
@@ -2805,7 +2805,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-seniors-with-diabetes",
@@ -2814,7 +2814,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-with-cold-hands",
@@ -2823,7 +2823,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-gifts-for-seniors-who-are-hard-to-shop-for",
@@ -2832,7 +2832,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-seniors-who-are-tech-averse",
@@ -2841,7 +2841,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-gifts-for-seniors-on-a-budget",
@@ -2850,7 +2850,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-canes-for-seniors",
@@ -2859,7 +2859,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-medical-alert-systems-for-seniors",
@@ -2868,7 +2868,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-walkers-for-seniors-under-100",
@@ -2877,7 +2877,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-rollators-for-seniors-under-100",
@@ -2886,7 +2886,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-shower-chairs-for-seniors-under-50",
@@ -2895,7 +2895,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-grab-bars-for-seniors-under-50",
@@ -2904,7 +2904,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-raised-toilet-seats-for-seniors-under-50",
@@ -2913,7 +2913,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bidet-toilet-seats-for-seniors-under-100",
@@ -2922,7 +2922,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-blood-pressure-monitors-for-seniors-under-50",
@@ -2931,7 +2931,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tablets-for-seniors-under-100",
@@ -2940,7 +2940,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-heating-pads-for-seniors-under-25",
@@ -2949,7 +2949,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-compression-socks-for-seniors-under-25",
@@ -2958,7 +2958,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-foot-massagers-for-seniors-under-50",
@@ -2967,7 +2967,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-jar-openers-for-seniors-under-25",
@@ -2976,7 +2976,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pillows-for-seniors-under-25",
@@ -2985,7 +2985,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-seat-cushions-for-seniors-under-50",
@@ -2994,7 +2994,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-grab-bars-for-elderly",
@@ -3003,7 +3003,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bidet-toilet-seats-for-elderly",
@@ -3012,7 +3012,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-blood-pressure-monitors-for-elderly",
@@ -3021,7 +3021,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-otc-hearing-aids-for-elderly",
@@ -3030,7 +3030,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-tablets-for-elderly",
@@ -3039,7 +3039,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-heating-pads-for-elderly",
@@ -3048,7 +3048,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-jar-openers-for-elderly",
@@ -3057,7 +3057,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-mattresses-for-elderly",
@@ -3066,7 +3066,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pillows-for-elderly",
@@ -3075,7 +3075,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-seat-cushions-for-elderly",
@@ -3084,7 +3084,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-wheelchairs-for-seniors",
@@ -3093,7 +3093,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lift-recliners-for-seniors",
@@ -3102,7 +3102,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-toilet-safety-rails-for-seniors",
@@ -3111,7 +3111,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pulse-oximeters-for-seniors",
@@ -3120,7 +3120,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-weighted-blankets-for-seniors",
@@ -3129,7 +3129,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-back-massagers-for-seniors",
@@ -3138,7 +3138,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-adaptive-clothing-for-seniors",
@@ -3147,7 +3147,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lumbar-supports-for-seniors",
@@ -3156,7 +3156,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lightweight-vacuums-for-seniors",
@@ -3165,7 +3165,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-walkers-under-50",
@@ -3174,7 +3174,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-walkers-under-75",
@@ -3183,7 +3183,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-rollators-under-50",
@@ -3192,7 +3192,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-rollators-under-75",
@@ -3201,7 +3201,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-mobility-scooters-for-seniors-under-750",
@@ -3210,7 +3210,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lift-chairs-for-seniors-under-750",
@@ -3219,7 +3219,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-shower-chairs-under-25",
@@ -3228,7 +3228,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-shower-chairs-under-35",
@@ -3237,7 +3237,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-grab-bars-under-25",
@@ -3246,7 +3246,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-grab-bars-under-35",
@@ -3255,7 +3255,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-raised-toilet-seats-under-25",
@@ -3264,7 +3264,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-raised-toilet-seats-under-35",
@@ -3273,7 +3273,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bidet-toilet-seats-under-50",
@@ -3282,7 +3282,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bidet-toilet-seats-under-75",
@@ -3291,7 +3291,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-blood-pressure-monitors-under-25",
@@ -3300,7 +3300,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-blood-pressure-monitors-under-35",
@@ -3309,7 +3309,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-otc-hearing-aids-for-seniors-under-200",
@@ -3318,7 +3318,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tablets-under-50",
@@ -3327,7 +3327,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tablets-under-75",
@@ -3336,7 +3336,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-heating-pads-under-15",
@@ -3345,7 +3345,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-heating-pads-under-20",
@@ -3354,7 +3354,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-compression-socks-under-15",
@@ -3363,7 +3363,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-compression-socks-under-20",
@@ -3372,7 +3372,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-foot-massagers-under-25",
@@ -3381,7 +3381,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-foot-massagers-under-35",
@@ -3390,7 +3390,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-jar-openers-under-15",
@@ -3399,7 +3399,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-jar-openers-under-20",
@@ -3408,7 +3408,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mattresses-for-seniors-under-200",
@@ -3417,7 +3417,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pillows-under-15",
@@ -3426,7 +3426,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pillows-under-20",
@@ -3435,7 +3435,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-seat-cushions-under-25",
@@ -3444,7 +3444,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-seat-cushions-under-35",
@@ -3453,7 +3453,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-recliners-for-seniors-under-200",
@@ -3462,7 +3462,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-walkers",
@@ -3471,7 +3471,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-walkers-for-arthritis",
@@ -3480,7 +3480,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-shower-chairs-for-small-showers",
@@ -3489,7 +3489,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-grab-bars-for-toilets",
@@ -3498,7 +3498,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-heavy-duty-raised-toilet-seats",
@@ -3507,7 +3507,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-raised-toilet-seats-for-bariatric",
@@ -3516,7 +3516,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-raised-toilet-seats-for-after-hip-replacement",
@@ -3525,7 +3525,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-raised-toilet-seats-for-after-knee-surgery",
@@ -3534,7 +3534,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bidet-toilet-seats-for-arthritis",
@@ -3543,7 +3543,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-blood-pressure-monitors-for-large-arms",
@@ -3552,7 +3552,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pill-organizers-for-seniors",
@@ -3561,7 +3561,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-otc-hearing-aids-for-mild-hearing-loss",
@@ -3570,7 +3570,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-otc-hearing-aids-for-moderate-hearing-loss",
@@ -3579,7 +3579,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-otc-hearing-aids-for-small-ears",
@@ -3588,7 +3588,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-otc-hearing-aids-for-tv-watching",
@@ -3597,7 +3597,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-otc-hearing-aids-for-restaurants",
@@ -3606,7 +3606,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tablets",
@@ -3615,7 +3615,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-tablets-for-low-vision",
@@ -3624,7 +3624,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-tablets-for-video-calls",
@@ -3633,7 +3633,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tablets-for-dementia",
@@ -3642,7 +3642,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-tablets-for-simple-use",
@@ -3651,7 +3651,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-tablets-for-first-time-users",
@@ -3660,7 +3660,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-heating-pads-for-arthritis",
@@ -3669,7 +3669,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-heating-pads-for-shoulder-pain",
@@ -3678,7 +3678,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-compression-socks-for-diabetics",
@@ -3687,7 +3687,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-jar-openers-for-arthritis",
@@ -3696,7 +3696,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-jar-openers-for-weak-hands",
@@ -3705,7 +3705,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-jar-openers-for-one-handed-use",
@@ -3714,7 +3714,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-jar-openers-for-stuck-lids",
@@ -3723,7 +3723,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-jar-openers-for-parkinsons",
@@ -3732,7 +3732,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-air-fryers-for-seniors",
@@ -3741,7 +3741,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mattresses",
@@ -3750,7 +3750,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-mattresses-for-back-pain",
@@ -3759,7 +3759,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mattresses-for-hip-pain",
@@ -3768,7 +3768,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mattresses-for-side-sleepers",
@@ -3777,7 +3777,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pillows",
@@ -3786,7 +3786,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pillows-for-side-sleepers",
@@ -3795,7 +3795,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pillows-for-neck-pain",
@@ -3804,7 +3804,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-seat-cushions",
@@ -3813,7 +3813,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-seat-cushions-for-long-sitting",
@@ -3822,7 +3822,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-seat-cushions-for-tailbone-pain",
@@ -3831,7 +3831,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-cordless-vacuums-for-seniors",
@@ -3840,7 +3840,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-canes-for-seniors-under-50",
@@ -3849,7 +3849,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-medical-alert-systems-for-seniors-under-100",
@@ -3858,7 +3858,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-reacher-grabbers-for-seniors-under-25",
@@ -3867,7 +3867,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-canes-for-elderly",
@@ -3876,7 +3876,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-medical-alert-systems-for-elderly",
@@ -3885,7 +3885,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-reacher-grabbers-for-elderly",
@@ -3894,7 +3894,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bedside-commodes-for-seniors",
@@ -3903,7 +3903,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-magnifying-glasses-for-seniors",
@@ -3912,7 +3912,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-reading-glasses-for-seniors",
@@ -3921,7 +3921,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tens-units-for-seniors",
@@ -3930,7 +3930,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-knee-braces-for-seniors",
@@ -3939,7 +3939,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-neck-massagers-for-seniors",
@@ -3948,7 +3948,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-adaptive-utensils-for-seniors",
@@ -3957,7 +3957,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mobility-scooters-under-300",
@@ -3966,7 +3966,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-mobility-scooters-under-500",
@@ -3975,7 +3975,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lift-chairs-under-300",
@@ -3984,7 +3984,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lift-chairs-under-500",
@@ -3993,7 +3993,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-otc-hearing-aids-under-100",
@@ -4002,7 +4002,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-otc-hearing-aids-under-150",
@@ -4011,7 +4011,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mattresses-under-100",
@@ -4020,7 +4020,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mattresses-under-150",
@@ -4029,7 +4029,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-recliners-under-100",
@@ -4038,7 +4038,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-christmas-gifts-for-seniors",
@@ -4047,7 +4047,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-birthday-gifts-for-seniors",
@@ -4056,7 +4056,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-mothers-day-gifts-for-seniors",
@@ -4065,7 +4065,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-fathers-day-gifts-for-seniors",
@@ -4074,7 +4074,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-valentines-day-gifts-for-seniors",
@@ -4083,7 +4083,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-thanksgiving-gifts-for-seniors",
@@ -4092,7 +4092,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-get-well-gifts-for-seniors",
@@ -4101,7 +4101,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-sympathy-gifts-for-seniors",
@@ -4110,7 +4110,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-housewarming-gifts-for-seniors",
@@ -4119,7 +4119,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-easter-gifts-for-seniors",
@@ -4128,7 +4128,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-retirement-gifts-for-seniors",
@@ -4137,7 +4137,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-anniversary-gifts-for-seniors",
@@ -4146,7 +4146,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-grandparents-day-gifts-for-seniors",
@@ -4155,7 +4155,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-hanukkah-gifts-for-seniors",
@@ -4164,7 +4164,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-new-years-gifts-for-seniors",
@@ -4173,7 +4173,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-christmas-gifts-for-elderly",
@@ -4182,7 +4182,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-birthday-gifts-for-elderly",
@@ -4191,7 +4191,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-mothers-day-gifts-for-elderly",
@@ -4200,7 +4200,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-fathers-day-gifts-for-elderly",
@@ -4209,7 +4209,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-valentines-day-gifts-for-elderly",
@@ -4218,7 +4218,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-thanksgiving-gifts-for-elderly",
@@ -4227,7 +4227,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-get-well-gifts-for-elderly",
@@ -4236,7 +4236,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-sympathy-gifts-for-elderly",
@@ -4245,7 +4245,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-housewarming-gifts-for-elderly",
@@ -4254,7 +4254,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-easter-gifts-for-elderly",
@@ -4263,7 +4263,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-retirement-gifts-for-elderly",
@@ -4272,7 +4272,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-anniversary-gifts-for-elderly",
@@ -4281,7 +4281,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-grandparents-day-gifts-for-elderly",
@@ -4290,7 +4290,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-hanukkah-gifts-for-elderly",
@@ -4299,7 +4299,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-new-years-gifts-for-elderly",
@@ -4308,7 +4308,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-christmas-gifts-for-grandma",
@@ -4317,7 +4317,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-birthday-gifts-for-grandma",
@@ -4326,7 +4326,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-mothers-day-gifts-for-grandma",
@@ -4335,7 +4335,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-fathers-day-gifts-for-grandma",
@@ -4344,7 +4344,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-valentines-day-gifts-for-grandma",
@@ -4353,7 +4353,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-thanksgiving-gifts-for-grandma",
@@ -4362,7 +4362,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-get-well-gifts-for-grandma",
@@ -4371,7 +4371,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-sympathy-gifts-for-grandma",
@@ -4380,7 +4380,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-housewarming-gifts-for-grandma",
@@ -4389,7 +4389,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-easter-gifts-for-grandma",
@@ -4398,7 +4398,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-retirement-gifts-for-grandma",
@@ -4407,7 +4407,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-anniversary-gifts-for-grandma",
@@ -4416,7 +4416,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-grandparents-day-gifts-for-grandma",
@@ -4425,7 +4425,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bed-rails-for-seniors-under-100",
@@ -4434,7 +4434,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-shower-benches-for-seniors-under-50",
@@ -4443,7 +4443,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-toilet-safety-rails-for-seniors-under-50",
@@ -4452,7 +4452,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pulse-oximeters-for-seniors-under-25",
@@ -4461,7 +4461,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-weighted-blankets-for-seniors-under-50",
@@ -4470,7 +4470,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-leg-massagers-for-seniors-under-100",
@@ -4479,7 +4479,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-back-massagers-for-seniors-under-50",
@@ -4488,7 +4488,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-adaptive-clothing-for-seniors-under-50",
@@ -4497,7 +4497,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lumbar-supports-for-seniors-under-25",
@@ -4506,7 +4506,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-zero-gravity-chairs-for-seniors-under-100",
@@ -4515,7 +4515,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lightweight-vacuums-for-seniors-under-100",
@@ -4524,7 +4524,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-wheelchairs-for-elderly",
@@ -4533,7 +4533,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-transport-wheelchairs-for-elderly",
@@ -4542,7 +4542,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bed-rails-for-elderly",
@@ -4551,7 +4551,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-shower-benches-for-elderly",
@@ -4560,7 +4560,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-toilet-safety-rails-for-elderly",
@@ -4569,7 +4569,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pulse-oximeters-for-elderly",
@@ -4578,7 +4578,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-weighted-blankets-for-elderly",
@@ -4587,7 +4587,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-leg-massagers-for-elderly",
@@ -4596,7 +4596,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-back-massagers-for-elderly",
@@ -4605,7 +4605,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-adaptive-clothing-for-elderly",
@@ -4614,7 +4614,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-hospital-beds-for-elderly",
@@ -4623,7 +4623,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lumbar-supports-for-elderly",
@@ -4632,7 +4632,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lightweight-vacuums-for-elderly",
@@ -4641,7 +4641,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-patient-lifts-for-seniors",
@@ -4650,7 +4650,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-transfer-benches-for-seniors",
@@ -4659,7 +4659,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bath-mats-for-seniors",
@@ -4668,7 +4668,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-wheelchair-cushions-for-seniors",
@@ -4677,7 +4677,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-canes-under-25",
@@ -4686,7 +4686,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-canes-under-35",
@@ -4695,7 +4695,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-medical-alert-systems-under-50",
@@ -4704,7 +4704,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-medical-alert-systems-under-75",
@@ -4713,7 +4713,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-reacher-grabbers-under-15",
@@ -4722,7 +4722,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-reacher-grabbers-under-20",
@@ -4731,7 +4731,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-canes",
@@ -4740,7 +4740,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-canes-for-arthritis",
@@ -4749,7 +4749,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-canes-for-balance-problems",
@@ -4758,7 +4758,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-canes-for-tall-seniors",
@@ -4767,7 +4767,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-canes-for-petite-seniors",
@@ -4776,7 +4776,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-heavy-duty-canes",
@@ -4785,7 +4785,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-medical-alert-systems",
@@ -4794,7 +4794,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-medical-alert-systems-for-living-alone",
@@ -4803,7 +4803,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-medical-alert-systems-without-landline",
@@ -4812,7 +4812,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-medical-alert-systems-for-home",
@@ -4821,7 +4821,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-can-openers-for-seniors",
@@ -4830,7 +4830,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-reacher-grabbers",
@@ -4839,7 +4839,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-reacher-grabbers-for-arthritis",
@@ -4848,7 +4848,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-reacher-grabbers-for-wheelchair-users",
@@ -4857,7 +4857,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-reacher-grabbers-for-high-shelves",
@@ -4866,7 +4866,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-reacher-grabbers-for-picking-up-trash",
@@ -4875,7 +4875,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-reacher-grabbers-for-kitchens",
@@ -4884,7 +4884,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-robot-vacuums-for-seniors",
@@ -4893,7 +4893,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pill-organizers-for-seniors-under-25",
@@ -4902,7 +4902,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-air-fryers-for-seniors-under-50",
@@ -4911,7 +4911,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-cordless-vacuums-for-seniors-under-100",
@@ -4920,7 +4920,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pill-organizers-for-elderly",
@@ -4929,7 +4929,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-air-fryers-for-elderly",
@@ -4938,7 +4938,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-cordless-vacuums-for-elderly",
@@ -4947,7 +4947,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-wheelchairs-for-seniors-under-200",
@@ -4956,7 +4956,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-transport-wheelchairs-for-seniors-under-200",
@@ -4965,7 +4965,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lift-recliners-for-seniors-under-750",
@@ -4974,7 +4974,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bed-rails-under-50",
@@ -4983,7 +4983,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bed-rails-under-75",
@@ -4992,7 +4992,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-shower-benches-under-25",
@@ -5001,7 +5001,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-shower-benches-under-35",
@@ -5010,7 +5010,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-toilet-safety-rails-under-25",
@@ -5019,7 +5019,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-toilet-safety-rails-under-35",
@@ -5028,7 +5028,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pulse-oximeters-under-15",
@@ -5037,7 +5037,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pulse-oximeters-under-20",
@@ -5046,7 +5046,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-weighted-blankets-under-25",
@@ -5055,7 +5055,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-weighted-blankets-under-35",
@@ -5064,7 +5064,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-leg-massagers-under-50",
@@ -5073,7 +5073,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-leg-massagers-under-75",
@@ -5082,7 +5082,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-back-massagers-under-25",
@@ -5091,7 +5091,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-back-massagers-under-35",
@@ -5100,7 +5100,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-adaptive-clothing-under-25",
@@ -5109,7 +5109,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-adaptive-clothing-under-35",
@@ -5118,7 +5118,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lumbar-supports-under-15",
@@ -5127,7 +5127,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lumbar-supports-under-20",
@@ -5136,7 +5136,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-zero-gravity-chairs-under-50",
@@ -5145,7 +5145,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-zero-gravity-chairs-under-75",
@@ -5154,7 +5154,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lightweight-vacuums-under-50",
@@ -5163,7 +5163,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lightweight-vacuums-under-75",
@@ -5172,7 +5172,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-wheelchairs",
@@ -5181,7 +5181,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-transport-wheelchairs-for-travel",
@@ -5190,7 +5190,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bed-rails",
@@ -5199,7 +5199,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-bed-rails-for-adults",
@@ -5208,7 +5208,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-shower-benches",
@@ -5217,7 +5217,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-heavy-duty-shower-benches",
@@ -5226,7 +5226,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-shower-benches-for-bariatric",
@@ -5235,7 +5235,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-heavy-duty-toilet-safety-rails",
@@ -5244,7 +5244,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-toilet-safety-rails-for-small-bathrooms",
@@ -5253,7 +5253,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-toilet-safety-rails-for-bariatric",
@@ -5262,7 +5262,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pulse-oximeters",
@@ -5271,7 +5271,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pulse-oximeters-for-low-vision",
@@ -5280,7 +5280,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pulse-oximeters-for-travel",
@@ -5289,7 +5289,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-thermometers-for-seniors",
@@ -5298,7 +5298,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-automatic-pill-dispensers-for-seniors",
@@ -5307,7 +5307,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-senior-cell-phones-for-seniors",
@@ -5316,7 +5316,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-dementia-clocks-for-seniors",
@@ -5325,7 +5325,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-back-braces-for-seniors",
@@ -5334,7 +5334,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-leg-massagers",
@@ -5343,7 +5343,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-leg-massagers-for-swollen-legs",
@@ -5352,7 +5352,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-leg-massagers-for-neuropathy",
@@ -5361,7 +5361,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-back-massagers-for-chairs",
@@ -5370,7 +5370,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-adaptive-clothing",
@@ -5379,7 +5379,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-adaptive-clothing-for-women",
@@ -5388,7 +5388,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-adaptive-clothing-for-men",
@@ -5397,7 +5397,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-hospital-beds",
@@ -5406,7 +5406,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-hospital-beds-for-home",
@@ -5415,7 +5415,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-heavy-duty-hospital-beds",
@@ -5424,7 +5424,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-hospital-beds-for-caregivers",
@@ -5433,7 +5433,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-hospital-beds-for-small-rooms",
@@ -5442,7 +5442,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lumbar-supports",
@@ -5451,7 +5451,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lumbar-supports-for-back-pain",
@@ -5460,7 +5460,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-lumbar-supports-for-office-chairs",
@@ -5469,7 +5469,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-lumbar-supports-for-car-seats",
@@ -5478,7 +5478,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bedside-commodes-for-seniors-under-100",
@@ -5487,7 +5487,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-large-button-phones-for-seniors-under-50",
@@ -5496,7 +5496,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-magnifying-glasses-for-seniors-under-25",
@@ -5505,7 +5505,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-reading-glasses-for-seniors-under-25",
@@ -5514,7 +5514,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-tens-units-for-seniors-under-50",
@@ -5523,7 +5523,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-knee-braces-for-seniors-under-50",
@@ -5532,7 +5532,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-neck-massagers-for-seniors-under-50",
@@ -5541,7 +5541,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-adaptive-utensils-for-seniors-under-25",
@@ -5550,7 +5550,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-walking-shoes-for-seniors-under-50",
@@ -5559,7 +5559,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-bedside-commodes-for-elderly",
@@ -5568,7 +5568,7 @@
   "category": "bathroom-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-large-button-phones-for-elderly",
@@ -5577,7 +5577,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-magnifying-glasses-for-elderly",
@@ -5586,7 +5586,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-reading-glasses-for-elderly",
@@ -5595,7 +5595,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-tens-units-for-elderly",
@@ -5604,7 +5604,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-knee-braces-for-elderly",
@@ -5613,7 +5613,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-neck-massagers-for-elderly",
@@ -5622,7 +5622,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-adaptive-utensils-for-elderly",
@@ -5631,7 +5631,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-walking-shoes-for-elderly",
@@ -5640,7 +5640,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-electric-bikes-for-elderly",
@@ -5649,7 +5649,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-hand-massagers-for-seniors",
@@ -5658,7 +5658,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-electric-jar-openers-for-seniors",
@@ -5667,7 +5667,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-cooling-pillows-for-seniors",
@@ -5676,7 +5676,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-knee-scooters-for-seniors",
@@ -5685,7 +5685,7 @@
   "category": "mobility-safety",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pill-organizers-under-15",
@@ -5694,7 +5694,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pill-organizers-under-20",
@@ -5703,7 +5703,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-air-fryers-under-25",
@@ -5712,7 +5712,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-air-fryers-under-35",
@@ -5721,7 +5721,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-cordless-vacuums-under-50",
@@ -5730,7 +5730,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-cordless-vacuums-under-75",
@@ -5739,7 +5739,7 @@
   "category": "comfort-daily-living",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-smart-watches-for-seniors",
@@ -5748,7 +5748,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pill-organizers-for-arthritis",
@@ -5757,7 +5757,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pill-organizers-for-low-vision",
@@ -5766,7 +5766,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-pill-organizers-for-large-print",
@@ -5775,7 +5775,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pill-organizers-for-weekly-use",
@@ -5784,7 +5784,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-pill-organizers-for-monthly-use",
@@ -5793,7 +5793,7 @@
   "category": "health-monitoring",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-electric-kettles-for-seniors",
@@ -5802,7 +5802,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-microwaves-for-seniors",
@@ -5811,7 +5811,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-toaster-ovens-for-seniors",
@@ -5820,7 +5820,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-air-fryers",
@@ -5829,7 +5829,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-air-fryers-for-small-kitchens",
@@ -5838,7 +5838,7 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-air-fryers-for-one-person",
@@ -5847,6 +5847,6 @@
   "category": "easy-kitchen",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  }
 ]

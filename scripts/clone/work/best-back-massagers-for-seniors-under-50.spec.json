@@ -357,23 +357,28 @@
  "specDecoder": [
   {
    "spec": "Shiatsu",
-   "meaning": "A kneading massage style. In devices, rotating nodes press and circle to imitate fingers."
+   "meaning": "A kneading massage style. In devices, rotating nodes press and circle to imitate fingers.",
+   "watchFor": "Shiatsu on a device label only means rotating nodes, not a set pressure or technique, so intensity varies a lot between models. Start on the lowest of the 3 speeds these models list and use a cushion or towel between you and the nodes at first."
   },
   {
    "spec": "Nodes",
-   "meaning": "The rotating balls inside a massager that do the kneading. More nodes cover more area."
+   "meaning": "The rotating balls inside a massager that do the kneading. More nodes cover more area.",
+   "watchFor": "More nodes do not mean gentler or better, since node size and spacing matter as much as count. The InvoSpa mixes 4 large and 4 small nodes, while the Blue Elf and AERLANG list 8, so check where they sit against your back."
   },
   {
    "spec": "Auto-reverse",
-   "meaning": "Nodes change direction on their own, usually every minute, to vary the feel."
+   "meaning": "Nodes change direction on their own, usually every minute, to vary the feel.",
+   "watchFor": "Auto-reverse timing is set by the maker, so you usually cannot change it; the InvoSpa switches each minute. Some models, like the AERLANG, use a button instead, which is harder to reach while lying back."
   },
   {
    "spec": "Percussion",
-   "meaning": "Rapid tapping by a massage gun. It is stronger than shiatsu kneading and needs a gentle hand for older users."
+   "meaning": "Rapid tapping by a massage gun. It is stronger than shiatsu kneading and needs a gentle hand for older users.",
+   "watchFor": "Percussion guns are often marketed for athletes and can be too strong on thin skin or bony areas. Use the gentlest setting and softest head on the TOLOCO, keep it off the spine and joints, and talk to your doctor if you take blood thinners or have fragile skin."
   },
   {
    "spec": "dB",
-   "meaning": "Decibels, a measure of loudness. Lower numbers are quieter."
+   "meaning": "Decibels, a measure of loudness. Lower numbers are quieter.",
+   "watchFor": "Noise figures like below 45 dB or 40 to 50 dB come from the maker and are rarely measured the same way. Expect the motor to sound louder against the body or on higher speeds than the listed number suggests."
   }
  ],
  "howWeEvaluated": [

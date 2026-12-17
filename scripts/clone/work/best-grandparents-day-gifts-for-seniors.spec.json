@@ -329,23 +329,28 @@
  "specDecoder": [
   {
    "spec": "Silk-screen printing",
-   "meaning": "A printing method that leaves a slightly raised design you can feel, often more durable than stickers. Hand washing helps it last even longer."
+   "meaning": "A printing method that leaves a slightly raised design you can feel, often more durable than stickers. Hand washing helps it last even longer.",
+   "watchFor": "Dishwasher safe per maker does not always mean the print lasts years in a dishwasher, even on the Cabtnca mugs. Hand washing is gentler on silk-screen designs."
   },
   {
    "spec": "Perpetual calendar",
-   "meaning": "A calendar organized by date, not year, so it can be reused every year. Set it to the right date before giving so it is ready on day one."
+   "meaning": "A calendar organized by date, not year, so it can be reused every year. Set it to the right date before giving so it is ready on day one.",
+   "watchFor": "Perpetual calendars need to be turned by hand each day, which can become a chore if the pages are small. Check that the flip mechanism and stand, like the Eterna Goods built-in stand, are easy to use."
   },
   {
    "spec": "Guided journal",
-   "meaning": "A journal with prompts or questions on each page to help the writer. Prompts make it easier to start writing when memories feel hard to organize."
+   "meaning": "A journal with prompts or questions on each page to help the writer. Prompts make it easier to start writing when memories feel hard to organize.",
+   "watchFor": "Guided journals vary in how much writing space they leave, and listings rarely show inside pages. A hardcover like the Coco and Lan journal lies less flat, so check that it is comfortable to write in."
   },
   {
    "spec": "PU leather",
-   "meaning": "A synthetic leather-look material that is soft and easy to clean. Wipe it with a damp cloth to keep it looking fresh."
+   "meaning": "A synthetic leather-look material that is soft and easy to clean. Wipe it with a damp cloth to keep it looking fresh.",
+   "watchFor": "PU leather can peel or crack over time, especially with frequent handling. Look at the cover finish in close-up photos, and keep it out of hot cars."
   },
   {
    "spec": "Large print",
-   "meaning": "Bigger type for easier reading. Exact sizes vary by publisher. A magnifier or good lamp still helps for longer reading sessions."
+   "meaning": "Bigger type for easier reading. Exact sizes vary by publisher. A magnifier or good lamp still helps for longer reading sessions.",
+   "watchFor": "Large print is not a fixed size, so check sample pages before buying for low vision. Activity books like the nostalgic brain games book may mix print sizes across pages."
   }
  ],
  "howWeEvaluated": [

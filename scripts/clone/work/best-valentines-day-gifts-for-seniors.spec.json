@@ -330,23 +330,28 @@
  "specDecoder": [
   {
    "spec": "Preserved rose",
-   "meaning": "A real rose treated so it keeps its shape and color for a long time without water."
+   "meaning": "A real rose treated so it keeps its shape and color for a long time without water.",
+   "watchFor": "Lifespan claims assume the rose stays out of sun and humidity. The FIACO lists 3 to 5 years, so place the dome away from sunny windows and bathrooms."
   },
   {
    "spec": "Auto shut-off",
-   "meaning": "The device turns itself off after a set time, an important safety feature for heated gifts."
+   "meaning": "The device turns itself off after a set time, an important safety feature for heated gifts.",
+   "watchFor": "Check the actual off timer rather than trusting the feature name, since long settings can run for hours. The Supsonic offers 2 to 12 h auto-off, so set the shortest one that suits the person."
   },
   {
    "spec": "Large print",
-   "meaning": "Bigger type for easier reading. Exact sizes vary between books."
+   "meaning": "Bigger type for easier reading. Exact sizes vary between books.",
+   "watchFor": "Large print type size varies between books, so look at sample pages. The Majosta word search lists 85 puzzles in large print."
   },
   {
    "spec": "Soy wax candle",
-   "meaning": "A candle made from soy wax. It still has an open flame when lit."
+   "meaning": "A candle made from soy wax. It still has an open flame when lit.",
+   "watchFor": "Soy wax is sometimes marketed as a gentler candle, but it still burns with an open flame. The Eletorot set includes a soy candle, so think about where it will be lit and who will watch it."
   },
   {
    "spec": "Diamond painting",
-   "meaning": "A craft where small resin gems are pressed onto a sticky printed canvas."
+   "meaning": "A craft where small resin gems are pressed onto a sticky printed canvas.",
+   "watchFor": "Beginner friendly kits still use small gems that need good light, a steady hand and patience. The hill froeistung kit uses special shape drills, so a magnifier and a bright lamp can help."
   }
  ],
  "howWeEvaluated": [

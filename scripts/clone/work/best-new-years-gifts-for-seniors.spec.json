@@ -321,23 +321,28 @@
  "specDecoder": [
   {
    "spec": "Calendar clock",
-   "meaning": "A digital clock that also shows the day of the week and the full date, often in large words."
+   "meaning": "A digital clock that also shows the day of the week and the full date, often in large words.",
+   "watchFor": "Screen size is measured diagonally, so check how tall the letters actually are in the product photos. The SSYA lists a 7 in HD display with the day, date and time written out."
   },
   {
    "spec": "Auto dimming",
-   "meaning": "The screen lowers its brightness at night automatically so it does not disturb sleep."
+   "meaning": "The screen lowers its brightness at night automatically so it does not disturb sleep.",
+   "watchFor": "Some clocks dim on a set schedule rather than by room light, and the lowest setting can still light a dark bedroom. Check whether the SSYA's dimming can be adjusted for the room it will sit in."
   },
   {
    "spec": "Non-abbreviated display",
-   "meaning": "Days and months are written in full, such as WEDNESDAY instead of WED, which is easier to read."
+   "meaning": "Days and months are written in full, such as WEDNESDAY instead of WED, which is easier to read.",
+   "watchFor": "Some clocks show the full day but shorten the month, so look at a product photo before buying. Set the clock up yourself so the person does not have to work through the 12 alarm modes on the SSYA."
   },
   {
    "spec": "Daily reflections",
-   "meaning": "A book with one short reading for each day of the year."
+   "meaning": "A book with one short reading for each day of the year.",
+   "watchFor": "A page-a-day book works best when the print is easy to read, and listings do not always give the type size. Look at the sample pages for the Callisto book before giving it to someone with weaker eyesight."
   },
   {
    "spec": "Perpetual birthday board",
-   "meaning": "A calendar of family birthdays organized by month, reused every year."
+   "meaning": "A calendar of family birthdays organized by month, reused every year.",
+   "watchFor": "The tag count limits how many names fit, and small tags can be hard to write on with unsteady hands. The Joy-Leo board comes with 100 wooden tags, so consider filling in the family names before you give it."
   }
  ],
  "howWeEvaluated": [

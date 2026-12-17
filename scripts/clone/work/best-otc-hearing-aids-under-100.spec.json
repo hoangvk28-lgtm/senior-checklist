@@ -304,23 +304,28 @@
  "specDecoder": [
   {
    "spec": "OTC hearing aid",
-   "meaning": "A hearing aid sold without a prescription for adults with perceived mild to moderate hearing loss."
+   "meaning": "A hearing aid sold without a prescription for adults with perceived mild to moderate hearing loss.",
+   "watchFor": "Some products sold near hearing aids are personal sound amplifiers, not OTC hearing aids, so check that the listing says OTC hearing aid. If hearing loss came on suddenly, is in one ear only, or comes with pain or dizziness, talk to a doctor before buying any of these."
   },
   {
    "spec": "In-canal, CIC, BTE",
-   "meaning": "In-canal sits in the ear opening; completely-in-canal (CIC) sits deeper and is less visible; behind-the-ear (BTE) has a body behind the ear and is easier to handle."
+   "meaning": "In-canal sits in the ear opening; completely-in-canal (CIC) sits deeper and is less visible; behind-the-ear (BTE) has a body behind the ear and is easier to handle.",
+   "watchFor": "Small completely-in-canal models like the Oricle can be hard to insert, remove and find for someone with stiff fingers. The behind-the-ear yeghhbm with its turn volume knob is easier to handle, though it is more visible."
   },
   {
    "spec": "Channels",
-   "meaning": "How many frequency bands the chip adjusts separately. More channels can help, but counts are not standardized."
+   "meaning": "How many frequency bands the chip adjusts separately. More channels can help, but counts are not standardized.",
+   "watchFor": "Channel counts are not standardized, and a higher number does not prove better sound. The URORU lists 16-channel processing, while several others here give no count, so judge by fit, controls and battery life instead."
   },
   {
    "spec": "Noise reduction",
-   "meaning": "Processing that tries to lower steady background noise. It helps in some settings but cannot remove crowd chatter."
+   "meaning": "Processing that tries to lower steady background noise. It helps in some settings but cannot remove crowd chatter.",
+   "watchFor": "Words like smart or AI noise reduction are marketing, and no device at this level removes background voices. The CaraSuL offers 3 listening modes, which only help if switching between them is easy for the wearer."
   },
   {
    "spec": "Feedback or whistling",
-   "meaning": "A squeal caused by sound leaking from the ear and being picked up again. A better ear tip seal usually fixes it."
+   "meaning": "A squeal caused by sound leaking from the ear and being picked up again. A better ear tip seal usually fixes it.",
+   "watchFor": "Listings may promise no whistling, but it still happens with a poor seal or high volume. Try each ear tip size, such as the 3 sizes included with the K&Fcoptee, before deciding a pair does not work."
   }
  ],
  "howWeEvaluated": [

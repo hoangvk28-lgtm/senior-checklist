@@ -345,23 +345,28 @@
  "specDecoder": [
   {
    "spec": "Candle warmer lamp",
-   "meaning": "A lamp that melts a candle from above with light and heat, so there is no flame."
+   "meaning": "A lamp that melts a candle from above with light and heat, so there is no flame.",
+   "watchFor": "Candle warmer lamps still get hot at the shade and bulb, so keep them away from curtains and out of easy reach. Check that the timer, like the Innqoo built-in auto-off, is simple to set."
   },
   {
    "spec": "Motion sensor",
-   "meaning": "Turns a light on when it detects movement nearby and off after a set time."
+   "meaning": "Turns a light on when it detects movement nearby and off after a set time.",
+   "watchFor": "Motion sensors have a set range and delay, like the Chunace's 5 feet and 2 minutes, and may not trigger if mounted at the wrong angle. Test the light after setup so it turns on before the person reaches the toilet."
   },
   {
    "spec": "ETL-certified switch",
-   "meaning": "The maker says the switch carries an ETL listing, a third-party electrical safety mark."
+   "meaning": "The maker says the switch carries an ETL listing, a third-party electrical safety mark.",
+   "watchFor": "An ETL claim per maker usually covers a part, like the Innqoo's switch, not the whole lamp. Treat it as the maker's statement and still use the lamp with normal care."
   },
   {
    "spec": "Waffle weave",
-   "meaning": "A textured fabric that absorbs well and dries quickly."
+   "meaning": "A textured fabric that absorbs well and dries quickly.",
+   "watchFor": "Microfiber waffle towels can feel different from cotton waffle weave and may not absorb the same way. Check the material line; the Shescrzionu towel is microfiber."
   },
   {
    "spec": "Tuned chimes",
-   "meaning": "Tubes cut to produce pleasant, harmonious notes."
+   "meaning": "Tubes cut to produce pleasant, harmonious notes.",
+   "watchFor": "Hand-tuned per maker is a claim you cannot easily check, and tone varies between chimes. Hang chimes like the vifoew set where the sound will not disturb sleep or neighbors."
   }
  ],
  "howWeEvaluated": [

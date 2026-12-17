@@ -333,23 +333,28 @@
  "specDecoder": [
   {
    "spec": "Slip-resistant backing",
-   "meaning": "A rubbery underside that helps a mat stay in place on the floor."
+   "meaning": "A rubbery underside that helps a mat stay in place on the floor.",
+   "watchFor": "Slip-resistant backing is not the same as non-slip, and it can lose grip on wet or dusty floors. Check that a doormat like the OSLYSOF mat lies flat with no curled edges that could catch a foot."
   },
   {
    "spec": "Stoneware",
-   "meaning": "A dense, sturdy ceramic often used for everyday mugs."
+   "meaning": "A dense, sturdy ceramic often used for everyday mugs.",
+   "watchFor": "Stoneware is sturdy but heavier than thin ceramic, which matters for weak wrists. A 15 oz mug like the Pavilion mug can feel heavy when full, so check the handle size."
   },
   {
    "spec": "Laser engraving",
-   "meaning": "Words burned into the surface, which last longer than printed designs."
+   "meaning": "Words burned into the surface, which last longer than printed designs.",
+   "watchFor": "Engraved boards may also be called heirloom quality, but bamboo can still crack if soaked or put in the dishwasher. Keep an engraved board like the AceThrills board for light use or display."
   },
   {
    "spec": "Solar charging",
-   "meaning": "A small panel charges a battery in daylight to power lights at night."
+   "meaning": "A small panel charges a battery in daylight to power lights at night.",
+   "watchFor": "Run times like 6 to 8 hours per maker assume a full charge in direct sun. In shade or short winter days the light may barely glow, so hang solar chimes where the panel gets sun."
   },
   {
    "spec": "Cotton canvas",
-   "meaning": "A thick, durable woven cotton used for bags."
+   "meaning": "A thick, durable woven cotton used for bags.",
+   "watchFor": "Heavy duty canvas is the maker's description, not a measured weight, so check the stated size and handle length. A full tote can be heavy, so the recipient should not overload it."
   }
  ],
  "howWeEvaluated": [

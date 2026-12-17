@@ -373,23 +373,28 @@
  "specDecoder": [
   {
    "spec": "Power lift",
-   "meaning": "A motor tilts the seat up and forward so you can stand with less effort. It is the feature that separates a lift chair from a regular recliner."
+   "meaning": "A motor tilts the seat up and forward so you can stand with less effort. It is the feature that separates a lift chair from a regular recliner.",
+   "watchFor": "Every power lift chair in this lineup lifts, but listings rarely say how steep or smooth the lift is. Check the lowest and highest lift positions and that the remote buttons are large and easy to read."
   },
   {
    "spec": "Single vs dual motor",
-   "meaning": "Single motor moves back and footrest together. Dual motor moves them separately for more positions."
+   "meaning": "Single motor moves back and footrest together. Dual motor moves them separately for more positions.",
+   "watchFor": "Listings do not always state the motor count clearly, so check the motor line before you buy; the Oriental Charm lists dual motors. A dual motor remote has more buttons, which can confuse some users."
   },
   {
    "spec": "Recline angle",
-   "meaning": "How far the back leans, in degrees. Around 150 degrees is close to lying back for a nap."
+   "meaning": "How far the back leans, in degrees. Around 150 degrees is close to lying back for a nap.",
+   "watchFor": "Recline figures like 110 to 150 degrees on the GASEE or up to 145 degrees on the PoteSoar are maker claims, and the room behind the chair limits how far it can actually go. Measure the wall clearance the chair needs."
   },
   {
    "spec": "Weight capacity",
-   "meaning": "The heaviest user the maker says the chair and lift can safely support. Always leave a margin."
+   "meaning": "The heaviest user the maker says the chair and lift can safely support. Always leave a margin.",
+   "watchFor": "Only some listings give a capacity, like the GASEE's 350 pounds per maker, so check before buying for a larger user. Treat the number as a limit and leave a margin."
   },
   {
    "spec": "Zero gravity",
-   "meaning": "A position that raises the legs to about heart level and spreads body weight, often found on dual motor chairs."
+   "meaning": "A position that raises the legs to about heart level and spreads body weight, often found on dual motor chairs.",
+   "watchFor": "Zero gravity is a marketing name, not a standard position, and angles vary by chair. Check that the chair, like the Oriental Charm, can return to upright easily from that position."
   }
  ],
  "howWeEvaluated": [

@@ -341,23 +341,28 @@
  "specDecoder": [
   {
    "spec": "Built-up handle",
-   "meaning": "A thicker handle, often about an inch across, that is easier for stiff or weak fingers to hold."
+   "meaning": "A thicker handle, often about an inch across, that is easier for stiff or weak fingers to hold.",
+   "watchFor": "Wide-grip is a loose label, so check the handle shape and texture in photos rather than trusting the word alone. If a handle is still too slim, foam tubing like the Fampery pack can build it up further."
   },
   {
    "spec": "Weighted (oz per piece)",
-   "meaning": "Extra weight in the handle. A few ounces can help steady some tremors but can tire weaker arms."
+   "meaning": "Extra weight in the handle. A few ounces can help steady some tremors but can tire weaker arms.",
+   "watchFor": "Weight is usually given per maker and varies by piece, from about 2.5 ounces on the KintKita set to about 3.5 ounces on the Holotap set. Heavier is not automatically better, so ask an occupational therapist what suits the user's hand and arm."
   },
   {
    "spec": "Angled (degrees)",
-   "meaning": "The head is bent so food reaches the mouth with less wrist turning. Fixed angles usually suit one hand."
+   "meaning": "The head is bent so food reaches the mouth with less wrist turning. Fixed angles usually suit one hand.",
+   "watchFor": "Fixed angles like 45 degrees on KintKita or 42 degrees on AKIMRABY are usually set for one hand, so check whether the set works for the user's dominant side. A bendable neck is safer when you are not sure which angle fits."
   },
   {
    "spec": "Bendable neck",
-   "meaning": "A metal neck you can bend to a custom angle for the user's hand and arm position."
+   "meaning": "A metal neck you can bend to a custom angle for the user's hand and arm position.",
+   "watchFor": "A bendable neck can loosen or weaken if it is bent back and forth often, so set the angle once and leave it. The Holotap set lists a neck that bends up to 270 degrees, but the user rarely needs more than a modest bend."
   },
   {
    "spec": "Rocker knife",
-   "meaning": "A curved blade you rock through food instead of sawing, which makes one-handed cutting easier."
+   "meaning": "A curved blade you rock through food instead of sawing, which makes one-handed cutting easier.",
+   "watchFor": "A rocker knife still needs some downward pressure, so it may not suit very weak hands or tough cuts of meat. Check that the blade is a true curved rocker, like the one in the BUNMO set, and not just a short serrated knife."
   }
  ],
  "howWeEvaluated": [

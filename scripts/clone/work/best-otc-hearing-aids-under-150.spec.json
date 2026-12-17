@@ -365,23 +365,28 @@
  "specDecoder": [
   {
    "spec": "Receiver in canal (RIC)",
-   "meaning": "A small body behind the ear with a thin wire to a speaker in the ear canal. Discreet and easy to handle."
+   "meaning": "A small body behind the ear with a thin wire to a speaker in the ear canal. Discreet and easy to handle.",
+   "watchFor": "Some budget products use receiver-in-canal loosely, so check the photos for a thin wire running to a speaker in the ear. The NELPO is listed as receiver in canal with buttons and no app, which suits users who do not want a phone setup."
   },
   {
    "spec": "Open-ear",
-   "meaning": "A design that leaves the ear canal open. Comfortable and natural sounding, but gives less boost."
+   "meaning": "A design that leaves the ear canal open. Comfortable and natural sounding, but gives less boost.",
+   "watchFor": "Open designs feel comfortable but give less boost, so they suit milder loss. The LIULANZ clip-on and HAPPYAUDIO C-shaped open fit are the open options here; check how securely they stay on with glasses."
   },
   {
    "spec": "dB boost or gain",
-   "meaning": "How much louder the device makes sound. Higher settings suit more loss but can be uncomfortable if set too high."
+   "meaning": "How much louder the device makes sound. Higher settings suit more loss but can be uncomfortable if set too high.",
+   "watchFor": "Some listings quote a single headline gain without saying how it was measured, and turning gain up can bring whistling and discomfort. The NELPO states its gain by mode, which is more useful; start at a low setting and raise it slowly."
   },
   {
    "spec": "IPX4",
-   "meaning": "Splash resistance. It protects against sweat and rain, not showers or swimming."
+   "meaning": "Splash resistance. It protects against sweat and rain, not showers or swimming.",
+   "watchFor": "IPX4 is sometimes described as waterproof in listings, but it means splash resistant only. The Villear lists IPX4, so take it off before showering and dry it if it gets wet."
   },
   {
    "spec": "App fitting",
-   "meaning": "A phone app that plays tones to suggest settings. Helpful, but not the same as a professional hearing test."
+   "meaning": "A phone app that plays tones to suggest settings. Helpful, but not the same as a professional hearing test.",
+   "watchFor": "App fittings vary in quality and need a smartphone and some patience, so a family member may need to help with setup. The Saliryj is the only app-fitted pair here, while the NELPO is listed with buttons and no app."
   }
  ],
  "howWeEvaluated": [

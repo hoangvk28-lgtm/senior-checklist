@@ -317,23 +317,28 @@
  "specDecoder": [
   {
    "spec": "Large print",
-   "meaning": "Bigger type for easier reading. Exact sizes vary by publisher. Look for a sample page if you can, since publishers use the label differently."
+   "meaning": "Bigger type for easier reading. Exact sizes vary by publisher. Look for a sample page if you can, since publishers use the label differently.",
+   "watchFor": "Large print has no single standard, so a book labeled large print may still be too small for low vision. Look for sample pages, and remember spacing and contrast matter as much as type size."
   },
   {
    "spec": "Spiral bound",
-   "meaning": "A coil binding that lets the book lie flat on a table."
+   "meaning": "A coil binding that lets the book lie flat on a table.",
+   "watchFor": "Spiral binding lies flat, which helps unsteady hands, but the coil can snag or bend in a bag. Check that the coloring book, like the New Seasons book, uses a sturdy coil rather than a thin plastic one."
   },
   {
    "spec": "Perforated pages",
-   "meaning": "Pages that tear out cleanly along a dotted line."
+   "meaning": "Pages that tear out cleanly along a dotted line.",
+   "watchFor": "Perforated pages make framing easy but can tear out by accident while coloring. Color with the book flat on a table, and tear pages out slowly along the line."
   },
   {
    "spec": "Cryptogram",
-   "meaning": "A puzzle where letters are swapped and you work out the hidden message. They are harder than word searches and suit people who enjoy a challenge."
+   "meaning": "A puzzle where letters are swapped and you work out the hidden message. They are harder than word searches and suit people who enjoy a challenge.",
+   "watchFor": "Puzzle books mix activities, and cryptograms can frustrate someone who wanted easy word searches. Check the mix of puzzle types, like the Brain Games Easter book's list, against what the recipient actually enjoys."
   },
   {
    "spec": "Laminated cards",
-   "meaning": "Cards with a protective plastic film against moisture and wear."
+   "meaning": "Cards with a protective plastic film against moisture and wear.",
+   "watchFor": "Laminated cards resist moisture but can be slippery for stiff fingers to pick out of a jar. Check that the jar opening is wide enough to reach in comfortably, as with the Sensrola glass jar."
   }
  ],
  "howWeEvaluated": [

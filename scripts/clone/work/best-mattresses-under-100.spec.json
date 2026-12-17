@@ -308,23 +308,28 @@
  "specDecoder": [
   {
    "spec": "Hybrid",
-   "meaning": "Springs under foam layers. More responsive and supportive than thin all-foam mattresses."
+   "meaning": "Springs under foam layers. More responsive and supportive than thin all-foam mattresses.",
+   "watchFor": "Hybrid only means springs plus foam, and coil count and spring gauge are often missing at this price. Check the AnoYishev listing for those details, and read the return terms if they are not given."
   },
   {
    "spec": "Memory foam",
-   "meaning": "Foam that molds to the body. Good pressure relief, but slower to move on and can feel warm."
+   "meaning": "Foam that molds to the body. Good pressure relief, but slower to move on and can feel warm.",
+   "watchFor": "Thin all-foam mattresses, such as the 5 in models here, have less material between the sleeper and the base, so heavier sleepers should check the maker's guidance. Memory foam can also make turning over and getting up slower for someone with weak legs."
   },
   {
    "spec": "Gel-infused",
-   "meaning": "Foam with gel added to help with heat. It may help some sleepers feel cooler."
+   "meaning": "Foam with gel added to help with heat. It may help some sleepers feel cooler.",
+   "watchFor": "Gel infusion has no standard amount, so treat cooling claims as modest. The GAESTE and Best Price Mattress both list gel memory foam; a breathable cover and a cool room also matter."
   },
   {
    "spec": "Medium-firm",
-   "meaning": "A balance of support and softness that most adults find comfortable and easier to move on than soft foam."
+   "meaning": "A balance of support and softness that most adults find comfortable and easier to move on than soft foam.",
+   "watchFor": "Firmness labels are not standardized, so one brand's medium-firm can feel softer than another's. The Best Price Mattress and MATERESSES both say medium-firm, but expect them to feel different."
   },
   {
    "spec": "Bed in a box",
-   "meaning": "Compressed and rolled for shipping. It needs time to expand and air out after unboxing."
+   "meaning": "Compressed and rolled for shipping. It needs time to expand and air out after unboxing.",
+   "watchFor": "Makers give expansion times, but full shape and any new-foam smell can take longer in a cool room. The Best Price Mattress lists 72 h to expand, so plan for somewhere else to sleep during that window."
   }
  ],
  "howWeEvaluated": [

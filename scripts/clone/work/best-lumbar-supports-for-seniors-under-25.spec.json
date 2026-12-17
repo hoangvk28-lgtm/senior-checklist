@@ -337,23 +337,28 @@
  "specDecoder": [
   {
    "spec": "Lumbar",
-   "meaning": "The lower back, the inward curve just above the hips."
+   "meaning": "The lower back, the inward curve just above the hips.",
+   "watchFor": "Many listings call any back cushion a lumbar pillow, but it only helps if it stays at the inward curve of the lower back. Straps like those on the Veitail and SavvyAbode help keep it at that height instead of sliding down."
   },
   {
    "spec": "Lumbar roll",
-   "meaning": "A small cylinder cushion placed behind the lower back to support its curve."
+   "meaning": "A small cylinder cushion placed behind the lower back to support its curve.",
+   "watchFor": "Rolls vary in size and firmness, and a roll that is too thick can push the body forward in a soft chair. The MIDLADE is a 15 in roll listed as firm, so try it in the chair it will actually be used in."
   },
   {
    "spec": "Memory foam",
-   "meaning": "Foam that softens with body heat and molds to shape, then slowly returns."
+   "meaning": "Foam that softens with body heat and molds to shape, then slowly returns.",
+   "watchFor": "Memory foam firmness varies a lot between makers and can feel firmer in a cold room or car. Listings rarely give foam density, so check the return policy in case the feel is wrong."
   },
   {
    "spec": "High-density",
-   "meaning": "Foam with more material per volume, usually firmer and longer lasting."
+   "meaning": "Foam with more material per volume, usually firmer and longer lasting.",
+   "watchFor": "High-density is often used without any number, so on its own it tells you little. Listings in this range rarely give a density figure, so judge by the listed size and stated firmness instead."
   },
   {
    "spec": "4D or 3D mesh",
-   "meaning": "An open-weave cover fabric designed to let air through and stay cooler."
+   "meaning": "An open-weave cover fabric designed to let air through and stay cooler.",
+   "watchFor": "4D and 3D are marketing labels, not standard grades, and a mesh cover still sits on foam that holds some heat. The Panduo and Samsonite list mesh covers; the Panduo's zip-off cover is the more practical feature for washing."
   }
  ],
  "howWeEvaluated": [

@@ -329,23 +329,28 @@
  "specDecoder": [
   {
    "spec": "Sherpa fleece",
-   "meaning": "A soft, thick, wool-like fleece that is warm and machine washable."
+   "meaning": "A soft, thick, wool-like fleece that is warm and machine washable.",
+   "watchFor": "Sherpa fleece labels do not tell you weight or warmth, so check the stated size; the Mowkim blanket lists 58 x 64 inches. A wrap with pockets is handy, but make sure it does not drag on the floor when walking."
   },
   {
    "spec": "Cordless, mAh battery",
-   "meaning": "Runs on a rechargeable battery; the mAh figure is battery capacity, not run time."
+   "meaning": "Runs on a rechargeable battery; the mAh figure is battery capacity, not run time.",
+   "watchFor": "A large mAh number like the Comfytemp's 5000mAh does not tell you how long the heat lasts, since heat and vibration settings drain it at different rates. Check the auto-off and keep heat settings low on thin or sensitive skin."
   },
   {
    "spec": "Air compression",
-   "meaning": "Air chambers inflate and deflate to squeeze gently, as in hand or leg massagers."
+   "meaning": "Air chambers inflate and deflate to squeeze gently, as in hand or leg massagers.",
+   "watchFor": "Air compression strength is rarely stated in a way you can compare, so start on the lowest setting. Anyone with circulation problems, diabetes or swelling should talk to their doctor before using a compression massager."
   },
   {
    "spec": "Grip or non-skid socks",
-   "meaning": "Socks with rubber dots or patterns on the sole for traction on smooth indoor floors."
+   "meaning": "Socks with rubber dots or patterns on the sole for traction on smooth indoor floors.",
+   "watchFor": "Grip socks are not a fall prevention device, and fuzzy socks can still slip if the dots are sparse or wear off. Check the size range carefully; the Bulinlulu socks list up to men's shoe size 11 and women's 9."
   },
   {
    "spec": "Large print",
-   "meaning": "Bigger text than standard books. There is no single size standard, so check sample pages."
+   "meaning": "Bigger text than standard books. There is no single size standard, so check sample pages.",
+   "watchFor": "Large print is not a fixed size, so one book's large print can be much smaller than another's. Look for sample pages from books like the Majosta word search before buying for someone with low vision."
   }
  ],
  "howWeEvaluated": [

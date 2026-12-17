@@ -325,23 +325,28 @@
  "specDecoder": [
   {
    "spec": "Flannel",
-   "meaning": "A soft, brushed fabric that feels warm without being heavy. Most flannel throws can be machine washed on a gentle cycle."
+   "meaning": "A soft, brushed fabric that feels warm without being heavy. Most flannel throws can be machine washed on a gentle cycle.",
+   "watchFor": "Flannel quality varies a lot and listings rarely give fabric weight, so judge by the stated size and care notes. The PVDSAVE blanket lists 50 x 60 inches, which suits a lap or recliner rather than a full bed."
   },
   {
    "spec": "Candle warmer lamp",
-   "meaning": "A lamp that melts a candle from above, releasing scent without a flame. Choose one with an auto-off timer for extra peace of mind."
+   "meaning": "A lamp that melts a candle from above, releasing scent without a flame. Choose one with an auto-off timer for extra peace of mind.",
+   "watchFor": "Candle warmer lamps can still get hot near the shade, so place them away from curtains and out of reach of pets. Check whether replacement bulbs are easy to find, since the GODONLIF lamp ships with 2."
   },
   {
    "spec": "Cycle timer",
-   "meaning": "A timer that turns a device on and off on a repeating daily schedule. Set it once and it runs on the same schedule each day."
+   "meaning": "A timer that turns a device on and off on a repeating daily schedule. Set it once and it runs on the same schedule each day.",
+   "watchFor": "A 24-hour cycle timer repeats its schedule every day, which can surprise someone who forgets it is set. Show the recipient how to turn it off fully, and set it once with them so it runs only when they want."
   },
   {
    "spec": "Preserved rose",
-   "meaning": "A real rose treated so it keeps its shape and color without water. Keep them away from direct sunlight to slow fading."
+   "meaning": "A real rose treated so it keeps its shape and color without water. Keep them away from direct sunlight to slow fading.",
+   "watchFor": "Preserved roses in glass, like the FIACO figurine, are often called everlasting, but color can fade in sun or humidity. Check whether the lights use batteries and whether those are included."
   },
   {
    "spec": "Guided journal",
-   "meaning": "A journal with prompts or questions on each page to help the writer get started. Family members can help by asking the questions aloud."
+   "meaning": "A journal with prompts or questions on each page to help the writer get started. Family members can help by asking the questions aloud.",
+   "watchFor": "Guided journals vary in print size and space to write, and listings rarely show inside pages. Look for sample pages if handwriting is shaky, since small lines can frustrate rather than help."
   }
  ],
  "howWeEvaluated": [

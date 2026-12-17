@@ -284,23 +284,28 @@
  "specDecoder": [
   {
    "spec": "Preserved rose",
-   "meaning": "A real rose treated to keep its color and shape for years without water. It is fragile and should not be touched or placed in damp rooms. Keep it in a dry room away from direct sun so the color holds."
+   "meaning": "A real rose treated to keep its color and shape for years without water. It is fragile and should not be touched or placed in damp rooms. Keep it in a dry room away from direct sun so the color holds.",
+   "watchFor": "Lifespan claims like the Casaido maker's 3 to 5 years assume dry air and no direct sun, so a humid room or sunny window can shorten it. Treat the figure as a best case, not a promise."
   },
   {
    "spec": "CR2032",
-   "meaning": "A small coin battery. It is dangerous if swallowed, so keep devices that use it away from small children. Buy a spare pair when you buy the gift so the light never goes dark for long."
+   "meaning": "A small coin battery. It is dangerous if swallowed, so keep devices that use it away from small children. Buy a spare pair when you buy the gift so the light never goes dark for long.",
+   "watchFor": "Gifts that run on coin batteries often ship without them; the Casaido dome needs 2 CR2032 batteries that are not included. Check that the battery cover closes securely, especially in a home with visiting grandchildren."
   },
   {
    "spec": "Copper foil stained glass",
-   "meaning": "Pieces of colored glass wrapped in copper foil and soldered together, also called Tiffany-style. Each piece is joined by hand, so small variations are normal."
+   "meaning": "Pieces of colored glass wrapped in copper foil and soldered together, also called Tiffany-style. Each piece is joined by hand, so small variations are normal.",
+   "watchFor": "Handmade or Tiffany-style is a common label on pressed or painted pieces, so look for wording about copper foil and soldering, as the Calmpathz listing gives. Check the hanging chain or loop too, since a weak hook is the usual failure point."
   },
   {
    "spec": "Acrylic",
-   "meaning": "A clear, light plastic that does not shatter like glass but can scratch with rough cloths. Dust it with a soft cloth rather than a paper towel."
+   "meaning": "A clear, light plastic that does not shatter like glass but can scratch with rough cloths. Dust it with a soft cloth rather than a paper towel.",
+   "watchFor": "Some acrylic pieces look heavier in photos than they are, so check stated size and whether it stands on its own. The VELENTI keepsake includes a cleaning cloth, which helps avoid scratches from rough wiping."
   },
   {
    "spec": "Warm white",
-   "meaning": "A soft, yellowish light that feels cozy and is gentler at night than cool white. Most bedside lamps sold as night lights use warm white for this reason."
+   "meaning": "A soft, yellowish light that feels cozy and is gentler at night than cool white. Most bedside lamps sold as night lights use warm white for this reason.",
+   "watchFor": "Warm white is not a fixed color temperature, so one lamp's warm white can look noticeably yellower than another's. If the lamp will be used for reading, like the WSYEAR lamp, check that it is bright enough and not only a soft glow."
   }
  ],
  "howWeEvaluated": [

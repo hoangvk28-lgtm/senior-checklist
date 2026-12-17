@@ -337,23 +337,28 @@
  "specDecoder": [
   {
    "spec": "Resin",
-   "meaning": "A molded material used for figurines. Detailed but can chip if dropped. Keep resin pieces away from heat sources, which can soften or discolor them."
+   "meaning": "A molded material used for figurines. Detailed but can chip if dropped. Keep resin pieces away from heat sources, which can soften or discolor them.",
+   "watchFor": "Resin is often called hand-carved or sculpted in listings even when it is molded, so judge by the material line, not the adjectives. Check that the base is flat and stable, since a top-heavy figurine like an 8.07 inch piece can tip on a narrow shelf."
   },
   {
    "spec": "Acrylic",
-   "meaning": "A clear, light plastic that is less fragile than glass. It can scratch, so dust it with a soft cloth rather than paper towels."
+   "meaning": "A clear, light plastic that is less fragile than glass. It can scratch, so dust it with a soft cloth rather than paper towels.",
+   "watchFor": "Printed acrylic plaques may say fade-resistant per maker, as the JAXXERO plaque does, but strong sun can still dull the print over time. Keep acrylic pieces away from windows and check that the base holds the plaque firmly."
   },
   {
    "spec": "Antique bronze finish",
-   "meaning": "A darkened metal color that gives a vintage look. The finish may darken further outdoors over time, which many people like."
+   "meaning": "A darkened metal color that gives a vintage look. The finish may darken further outdoors over time, which many people like.",
+   "watchFor": "Antique bronze usually describes a painted or plated finish, not solid bronze, so do not expect it to behave like real bronze outdoors. Check that wind chimes like the Soopau set hang from a sturdy spot the recipient can reach without a ladder."
   },
   {
    "spec": "Featureless faces",
-   "meaning": "Plain faces on a figurine so the owner can picture their own loved ones. This lets the couple see themselves in the design without a likeness that looks wrong."
+   "meaning": "Plain faces on a figurine so the owner can picture their own loved ones. This lets the couple see themselves in the design without a likeness that looks wrong.",
+   "watchFor": "Featureless faces are a design choice, not a quality mark, so check the paint finish and details in close-up photos. Some buyers expect faces and are surprised, so look at the photos before ordering."
   },
   {
    "spec": "Tree nut free",
-   "meaning": "Made without almonds, walnuts, pecans and similar nuts, per maker. Always check the label yourself if allergies are severe, since recipes can change."
+   "meaning": "Made without almonds, walnuts, pecans and similar nuts, per maker. Always check the label yourself if allergies are severe, since recipes can change.",
+   "watchFor": "Nut free claims come from the maker, like the OMCookie listing, and recipes or facilities can change between batches. Always read the label on the box that arrives if anyone has a serious allergy."
   }
  ],
  "howWeEvaluated": [

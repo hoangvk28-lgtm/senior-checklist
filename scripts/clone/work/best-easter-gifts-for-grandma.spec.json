@@ -333,23 +333,28 @@
  "specDecoder": [
   {
    "spec": "IP44",
-   "meaning": "A water rating meaning the item is protected against splashing water from any direction, like rain, but is not meant to sit in standing water."
+   "meaning": "A water rating meaning the item is protected against splashing water from any direction, like rain, but is not meant to sit in standing water.",
+   "watchFor": "IP44 covers splashes, not puddles, so do not set a solar statue like the YODY bunny where water pools after rain. Check that the switch and battery cover are sealed after any battery change."
   },
   {
    "spec": "UV-resistant coating",
-   "meaning": "A finish that helps outdoor paint and resin resist fading in sunlight over time."
+   "meaning": "A finish that helps outdoor paint and resin resist fading in sunlight over time.",
+   "watchFor": "UV-resistant coatings slow fading but do not stop it, and makers rarely say for how long. Expect outdoor paint to dull over seasons in full sun."
   },
   {
    "spec": "Solar charging",
-   "meaning": "A small panel charges a battery in daylight to power the light at night. Less sun means a shorter glow."
+   "meaning": "A small panel charges a battery in daylight to power the light at night. Less sun means a shorter glow.",
+   "watchFor": "Run times like the YODY maker's 8 to 10 hours at night assume 6 to 8 hours of direct sun. In shade or winter the glow can be much shorter, so place the panel where it gets real sunlight."
   },
   {
    "spec": "Acrylic",
-   "meaning": "A clear, light plastic that does not shatter like glass but can scratch with rough cloths."
+   "meaning": "A clear, light plastic that does not shatter like glass but can scratch with rough cloths.",
+   "watchFor": "Printed acrylic may be called fade-resistant per maker, as with the Qallicon plaque, but strong window sun can still dull it. Dust it with a soft cloth to avoid fine scratches."
   },
   {
    "spec": "Suncatcher",
-   "meaning": "A colored window piece that glows and casts color when sunlight passes through it."
+   "meaning": "A colored window piece that glows and casts color when sunlight passes through it.",
+   "watchFor": "Stained-glass look often means printed or painted acrylic rather than real glass pieces, as the AVIGOR wording suggests. Check the hanging cord or suction cup, since that is what fails first."
   }
  ],
  "howWeEvaluated": [

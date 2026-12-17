@@ -318,23 +318,28 @@
  "specDecoder": [
   {
    "spec": "300-piece puzzle",
-   "meaning": "A smaller puzzle that can usually be finished over a visit. Piece size varies by brand."
+   "meaning": "A smaller puzzle that can usually be finished over a visit. Piece size varies by brand.",
+   "watchFor": "Piece count alone does not say how big the pieces are, and small pieces are still hard for stiff fingers. Check the finished size in the XAPAEG listing; its anti-glare coating helps under bright lights."
   },
   {
    "spec": "Large print",
-   "meaning": "Bigger type for easier reading. Exact sizes vary."
+   "meaning": "Bigger type for easier reading. Exact sizes vary.",
+   "watchFor": "Large print has no fixed type size, so look at sample pages. The Thanksgiving puzzle book and the Majosta stories both say large print, but the actual size may differ."
   },
   {
    "spec": "Anti-glare coating",
-   "meaning": "A matte finish that reduces reflections from overhead lights."
+   "meaning": "A matte finish that reduces reflections from overhead lights.",
+   "watchFor": "A matte finish cuts glare but not all of it under strong overhead lights. The XAPAEG puzzle lists an anti-glare coating, and a lamp from the side helps too."
   },
   {
    "spec": "In-shell pistachios",
-   "meaning": "Nuts still in their shells, which need fingers to open."
+   "meaning": "Nuts still in their shells, which need fingers to open.",
+   "watchFor": "Nuts in the shell need finger strength to open, which can be hard for stiff or sore hands. Check the Bonnie and Pop crate's contents and any nut allergies before giving it."
   },
   {
    "spec": "Individually wrapped",
-   "meaning": "Each bar has its own wrapper, handy for sharing and keeping fresh."
+   "meaning": "Each bar has its own wrapper, handy for sharing and keeping fresh.",
+   "watchFor": "Small wrappers can be fiddly for weak hands, so offer to open a few. Check the ASTOR box ingredients if the person follows a diet set by their doctor."
   }
  ],
  "howWeEvaluated": [

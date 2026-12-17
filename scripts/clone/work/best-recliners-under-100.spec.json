@@ -255,23 +255,28 @@
  "specDecoder": [
   {
    "spec": "Power recliner",
-   "meaning": "A motor moves the back and footrest with buttons. Easier for weak hands and legs."
+   "meaning": "A motor moves the back and footrest with buttons. Easier for weak hands and legs.",
+   "watchFor": "Power recliners need an outlet nearby, and a power cut can leave the chair reclined unless it has a battery backup. The HRVEOCEI power model lists a remote and a 300 lb rating, so check the cord reaches where the chair will sit."
   },
   {
    "spec": "Manual recliner",
-   "meaning": "A handle or push-back motion releases the footrest. Needs grip and leg strength to close."
+   "meaning": "A handle or push-back motion releases the footrest. Needs grip and leg strength to close.",
+   "watchFor": "Listings rarely say how much force the handle needs, so ask or test before buying for someone with weak hands. The HRVEOCEI manual chair reclines further, up to 165 degrees, but closing the footrest takes leg strength."
   },
   {
    "spec": "Swivel rocker",
-   "meaning": "A base that turns and rocks. Comfortable, but less stable for getting in and out."
+   "meaning": "A base that turns and rocks. Comfortable, but less stable for getting in and out.",
+   "watchFor": "Swivel and rocking are sold as comfort features, but a seat that moves is harder to steady when sitting down or standing up. The HomJoones and Thctvous both swivel and rock, so consider whether the person can keep the chair still while getting in and out."
   },
   {
    "spec": "Recline angle",
-   "meaning": "How far back the chair leans. Around 140 degrees suits TV; 155 degrees or more suits napping."
+   "meaning": "How far back the chair leans. Around 140 degrees suits TV; 155 degrees or more suits napping.",
+   "watchFor": "Makers measure recline angle in different ways, so treat the figures as rough comparisons. The HRVEOCEI power chair lists 90 to 140 degrees, while the two swivel rockers list up to 155 degrees."
   },
   {
    "spec": "Lift chair",
-   "meaning": "A different type of chair that tilts forward to help you stand. None in this price range."
+   "meaning": "A different type of chair that tilts forward to help you stand. None in this price range.",
+   "watchFor": "Some listings use lift or stand assist loosely for chairs that only recline. None of the four chairs here lift, so for help standing look at a dedicated power lift chair."
   }
  ],
  "howWeEvaluated": [

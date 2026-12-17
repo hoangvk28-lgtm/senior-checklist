@@ -373,23 +373,28 @@
  "specDecoder": [
   {
    "spec": "Recommended user height",
-   "meaning": "The height range the maker designed the chair for. Within it, feet reach the floor and the headrest lines up."
+   "meaning": "The height range the maker designed the chair for. Within it, feet reach the floor and the headrest lines up.",
+   "watchFor": "Some listings give no height range at all, so ask the maker before buying for a very short or very tall user. The MCombo 7287 is the clearest here, listed for users 5 ft 1 to 5 ft 9."
   },
   {
    "spec": "Weight capacity",
-   "meaning": "The maximum user weight the lift and frame are rated for. Leave a margin."
+   "meaning": "The maximum user weight the lift and frame are rated for. Leave a margin.",
+   "watchFor": "The rating covers the lift and frame, not how roomy the seat feels, so a larger user may still want a wider chair. Ratings here run from 350 lb on the MCombo and FLEXISPOT to 450 lb on the 46 in wide CANMOV, so check the listing for any model that does not state one."
   },
   {
    "spec": "Wall clearance",
-   "meaning": "How far from the wall the chair must sit to recline fully. Wall-hugger designs need less."
+   "meaning": "How far from the wall the chair must sit to recline fully. Wall-hugger designs need less.",
+   "watchFor": "Listings often give the upright footprint and leave out the space needed behind the chair at full recline. A chair that goes back to 180 degrees, like the Trustyue, needs more room behind it than the 3-position MCombo, so measure the spot before ordering."
   },
   {
    "spec": "Counter-balanced lift",
-   "meaning": "A lift mechanism designed to raise the whole chair evenly, giving a steadier rise."
+   "meaning": "A lift mechanism designed to raise the whole chair evenly, giving a steadier rise.",
+   "watchFor": "The phrase is not standardized and listings rarely explain the mechanism, so judge steadiness by the weight rating and safety features instead. The CANMOV Large lists an anti-tipping device, which is a more concrete detail than lift wording."
   },
   {
    "spec": "Recline to 180 degrees",
-   "meaning": "The back can go nearly flat, typically on dual motor chairs, for sleeping."
+   "meaning": "The back can go nearly flat, typically on dual motor chairs, for sleeping.",
+   "watchFor": "Nearly flat is a selling point, but getting up from flat takes longer, so check that the remote brings the chair back up smoothly. Only the dual motor Trustyue in this lineup lists 180 degrees; the single motor MCombo stops at 140 degrees."
   }
  ],
  "howWeEvaluated": [

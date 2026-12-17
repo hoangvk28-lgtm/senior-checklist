@@ -361,23 +361,28 @@
  "specDecoder": [
   {
    "spec": "Zero gravity",
-   "meaning": "A reclined position with the legs raised to about heart level. It is a marketing term for this position."
+   "meaning": "A reclined position with the legs raised to about heart level. It is a marketing term for this position.",
+   "watchFor": "The term is used for almost any reclining lounger, and how high the legs rise varies. Check the recline range, such as 90 to 170 deg on the NEWBULIG, and whether getting up from full recline is manageable."
   },
   {
    "spec": "Bungee or elastic suspension",
-   "meaning": "Elastic cords that hold the fabric to the frame and give the seat its flex."
+   "meaning": "Elastic cords that hold the fabric to the frame and give the seat its flex.",
+   "watchFor": "Elastic cords can stretch and wear with use and sun, so check whether they can be replaced. Listings rarely say, so look for spare cords in the box or from the maker."
   },
   {
    "spec": "Textilene",
-   "meaning": "A coated polyester mesh fabric that resists weather and dries quickly."
+   "meaning": "A coated polyester mesh fabric that resists weather and dries quickly.",
+   "watchFor": "Textilene dries fast but can feel firm and warm in the sun without padding. The Amazon Basics chair uses Textilene with a padded headrest, while the Sweetcrispy is fully padded."
   },
   {
    "spec": "600D Oxford fabric",
-   "meaning": "A thick woven polyester. The D number measures thread thickness; higher is heavier."
+   "meaning": "A thick woven polyester. The D number measures thread thickness; higher is heavier.",
+   "watchFor": "The D number describes the fabric only, not the frame. For overall sturdiness, compare frame details such as the Suteck's 1.6 in steel tubes and 500 lb rating."
   },
   {
    "spec": "Lock",
-   "meaning": "The knob or lever that holds the recline angle. A firm lock keeps the chair from tipping back."
+   "meaning": "The knob or lever that holds the recline angle. A firm lock keeps the chair from tipping back.",
+   "watchFor": "Some locks need a firm twist that weak hands find hard, and a loose lock can let the chair slip back. The Suteck lists an aluminum lock and the VINGLI says it locks at any angle; tighten it fully before leaning back."
   }
  ],
  "howWeEvaluated": [

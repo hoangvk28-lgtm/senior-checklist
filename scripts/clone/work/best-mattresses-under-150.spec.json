@@ -308,23 +308,28 @@
  "specDecoder": [
   {
    "spec": "Pocket springs or coils",
-   "meaning": "Individually wrapped springs that respond to each part of the body and limit motion transfer."
+   "meaning": "Individually wrapped springs that respond to each part of the body and limit motion transfer.",
+   "watchFor": "Listings often say pocket coils without giving coil count or gauge, which makes support hard to compare. The Simoluxo and AVAGA are the coil options here, so check each listing for those details."
   },
   {
    "spec": "Memory foam",
-   "meaning": "Foam that molds to the body. Good pressure relief, quieter, but slower to move on."
+   "meaning": "Foam that molds to the body. Good pressure relief, quieter, but slower to move on.",
+   "watchFor": "All-foam beds like the Zinus 6 in can feel harder to roll over on and get out of than a hybrid. Thicker is not automatically firmer, so check the stated firmness as well as the height."
   },
   {
    "spec": "Medium vs medium-firm",
-   "meaning": "Medium is slightly softer; medium-firm gives more support and easier movement. Labels are not standardized."
+   "meaning": "Medium is slightly softer; medium-firm gives more support and easier movement. Labels are not standardized.",
+   "watchFor": "Because labels are not standardized, compare the AVAGA's medium with the medium-firm Simoluxo, Zinus and EGOHOME only loosely. For someone who has trouble getting up, lean toward the firmer label and keep the return window in mind."
   },
   {
    "spec": "Zoned support",
-   "meaning": "Different firmness in different areas of the mattress to support shoulders, hips and back."
+   "meaning": "Different firmness in different areas of the mattress to support shoulders, hips and back.",
+   "watchFor": "Zoned can mean anything from a cut pattern in the foam to separate firmness sections, and listings rarely explain which. The Zinus lists zoned pressure relief, so read its product description to see what the zones actually are."
   },
   {
    "spec": "Sleep trial",
-   "meaning": "A period during which you can return the mattress. Terms vary, so read them before buying."
+   "meaning": "A period during which you can return the mattress. Terms vary, so read them before buying.",
+   "watchFor": "A long trial can come with conditions such as a minimum break-in period or return rules, so read the fine print. The Simoluxo lists a 365-night trial and the Best Price Mattress a 10-year warranty, which are different promises."
   }
  ],
  "howWeEvaluated": [

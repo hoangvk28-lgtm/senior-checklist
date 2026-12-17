@@ -361,23 +361,28 @@
  "specDecoder": [
   {
    "spec": "Watts",
-   "meaning": "Motor power. Higher usually means stronger suction, but design matters too."
+   "meaning": "Motor power. Higher usually means stronger suction, but design matters too.",
+   "watchFor": "Watts measure the power a motor draws, not suction at the floor, so a higher number does not guarantee better pickup. The Eureka PowerSpeed lists 960W and the Eureka Blaze 350W, but they are different designs, so compare weight and handling too."
   },
   {
    "spec": "Cleaning path",
-   "meaning": "The width of floor cleaned in one pass. Wider means fewer passes."
+   "meaning": "The width of floor cleaned in one pass. Wider means fewer passes.",
+   "watchFor": "A wider head means fewer passes but a heavier machine that is harder to steer. The Eureka Airspeed lists a 10.5 in path; many listings leave the width out, so check the photos or manual."
   },
   {
    "spec": "Bagless dust cup",
-   "meaning": "A clear bin that holds dirt instead of a bag. Measured in liters."
+   "meaning": "A clear bin that holds dirt instead of a bag. Measured in liters.",
+   "watchFor": "Listed capacity is the whole bin, and the fill line is usually lower. The 0.67 L cup on the Bissell Featherweight needs emptying more often than the 2.6 L cup on the Eureka PowerSpeed, so check how easy each release latch is for weaker hands."
   },
   {
    "spec": "Brush roll",
-   "meaning": "A spinning brush that lifts dirt from carpet. Adjustable heights suit different carpets."
+   "meaning": "A spinning brush that lifts dirt from carpet. Adjustable heights suit different carpets.",
+   "watchFor": "Some listings call any spinning head a brush roll, so check whether it can be switched off for hard floors and rugs with fringe. The Eureka PowerSpeed lists 5 brush heights; the others give less detail, so look for a height setting if the home has thick carpet."
   },
   {
    "spec": "Voltage (cordless)",
-   "meaning": "Battery voltage, such as 10.8V. Higher voltage often means more power."
+   "meaning": "Battery voltage, such as 10.8V. Higher voltage often means more power.",
+   "watchFor": "Voltage alone does not tell you run time or suction, and run times are often quoted on the lowest power setting. The Vacmaster lists 10.8V and about 24 min, so expect less if it is used on a stronger setting."
   }
  ],
  "howWeEvaluated": [

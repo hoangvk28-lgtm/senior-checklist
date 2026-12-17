@@ -325,23 +325,28 @@
  "specDecoder": [
   {
    "spec": "Flannel",
-   "meaning": "A soft, brushed fabric that feels warm and light."
+   "meaning": "A soft, brushed fabric that feels warm and light.",
+   "watchFor": "Flannel thickness is rarely stated in comparable terms, so moderately thick is the maker's description, not a measurement. Check the size, like the Pubrave's 60 x 50 inches, and whether it machine washes easily."
   },
   {
    "spec": "Hug in a box",
-   "meaning": "A care package of comfort items sent when you cannot visit."
+   "meaning": "A care package of comfort items sent when you cannot visit.",
+   "watchFor": "Care packages can include items the recipient cannot use, like an eye mask or socks that do not fit. Check each item in the list, such as the MICEYLIVE PRO's ten pieces, against the recipient's needs and any hospital rules."
   },
   {
    "spec": "Pop-up card",
-   "meaning": "A card with a 3D paper design that stands up when opened."
+   "meaning": "A card with a 3D paper design that stands up when opened.",
+   "watchFor": "Pop-up cards can be fiddly to fold back into the envelope, and the paper can tear. Check that the card, like the Caffox sunflower card, stands steady when open on a tray table."
   },
   {
    "spec": "Grip socks",
-   "meaning": "Socks with rubber dots on the sole to reduce slipping. Fuzzy socks without them are for resting."
+   "meaning": "Socks with rubber dots on the sole to reduce slipping. Fuzzy socks without them are for resting.",
+   "watchFor": "Fuzzy socks in gift sets often have no grip dots, so they are for resting, not walking. Check the listing before the recipient wears them on a hard hospital or bathroom floor."
   },
   {
    "spec": "Insulated tumbler",
-   "meaning": "A double-walled cup that keeps drinks hot or cold longer, usually with a lid."
+   "meaning": "A double-walled cup that keeps drinks hot or cold longer, usually with a lid.",
+   "watchFor": "Insulated tumblers keep drinks hot, which can be a burn risk for shaky hands. Check that the lid seals well and is easy to open, and fill hot drinks only partway."
   }
  ],
  "howWeEvaluated": [

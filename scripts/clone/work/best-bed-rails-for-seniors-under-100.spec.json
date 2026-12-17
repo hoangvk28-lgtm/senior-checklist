@@ -381,23 +381,28 @@
  "specDecoder": [
   {
    "spec": "Weight rating",
-   "meaning": "The load the maker says the rail can handle. Treat it as a limit, not a target, and leave a margin above the user's weight."
+   "meaning": "The load the maker says the rail can handle. Treat it as a limit, not a target, and leave a margin above the user's weight.",
+   "watchFor": "Ratings in this lineup run from 300 lb to 400 lb, all per maker, and they assume the rail is fitted exactly as the manual says. A loose strap or the wrong mattress thickness can matter more than the printed number."
   },
   {
    "spec": "ASTM F3186",
-   "meaning": "A U.S. voluntary specification for adult portable bed rails that makers may cite. It covers design and testing, including entrapment. We report the maker's claim and do not verify it."
+   "meaning": "A U.S. voluntary specification for adult portable bed rails that makers may cite. It covers design and testing, including entrapment. We report the maker's claim and do not verify it.",
+   "watchFor": "Makers sometimes say tested to ASTM standards without naming the exact specification, as the BigDolphin and KingPavonini listings do. A named reference, like the FAYITING listing's ASTM F3186-24, is more specific, but it is still the maker's claim."
   },
   {
    "spec": "16 CFR Part 1270",
-   "meaning": "The U.S. federal safety rule for adult portable bed rails, which some makers say their rails meet. We report the maker's claim and do not verify it."
+   "meaning": "The U.S. federal safety rule for adult portable bed rails, which some makers say their rails meet. We report the maker's claim and do not verify it.",
+   "watchFor": "A claim of meeting 16 CFR Part 1270 is the maker's word, as with the Cupluw and FAYITING listings, and it does not replace correct setup. Check the box and manual for the required warning labels and fit instructions."
   },
   {
    "spec": "Entrapment",
-   "meaning": "When part of the body gets caught in a gap between the rail, the mattress and the bed frame. It is the main danger with bed rails, and good fit is the main defense."
+   "meaning": "When part of the body gets caught in a gap between the rail, the mattress and the bed frame. It is the main danger with bed rails, and good fit is the main defense.",
+   "watchFor": "Listings rarely show entrapment gaps, so check the mattress thickness range for each rail, such as 7 to 13 inches on the Lunderg or 3 to 12 inches on the KingPavonini, against your own mattress. Never use a rail on a bed it is not made for, such as an adjustable bed."
   },
   {
    "spec": "Safety strap",
-   "meaning": "A strap that ties the rail to the bed frame so the rail cannot slide out from under the mattress when pulled."
+   "meaning": "A strap that ties the rail to the bed frame so the rail cannot slide out from under the mattress when pulled.",
+   "watchFor": "A strap only works if it is tight and fixed to the bed frame, not the mattress or a slat. Recheck it regularly, since straps can loosen as the user pulls on the rail day after day."
   }
  ],
  "howWeEvaluated": [

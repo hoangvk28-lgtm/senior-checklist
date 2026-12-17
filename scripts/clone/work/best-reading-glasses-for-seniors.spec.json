@@ -347,23 +347,28 @@
  "specDecoder": [
   {
    "spec": "Diopter (+1.00, +2.50)",
-   "meaning": "The lens strength. Each step of +0.25 is a little stronger, and higher numbers mean you hold print closer to your eyes."
+   "meaning": "The lens strength. Each step of +0.25 is a little stronger, and higher numbers mean you hold print closer to your eyes.",
+   "watchFor": "A multipack such as the Boost 6 pack is usually one strength in every pair, so pick the strength carefully before buying. An eye exam is the reliable way to choose a strength and to check for problems readers cannot fix; the EYEGUARD goes up to +6.00 for those who need a lot."
   },
   {
    "spec": "Spring hinge",
-   "meaning": "A hinge with a small spring that lets the arms flex outward without breaking, which helps with one-handed removal."
+   "meaning": "A hinge with a small spring that lets the arms flex outward without breaking, which helps with one-handed removal.",
+   "watchFor": "Almost every pair in this lineup lists spring hinges, so it is not a deciding feature on its own. Look at frame material and nose pads too, such as the metal frames and flexible nose pads on the Foster Grant set."
   },
   {
    "spec": "Progressive or multifocus",
-   "meaning": "A lens that changes power from bottom to top, so one pair covers reading, screen and room distances, at the cost of narrower zones."
+   "meaning": "A lens that changes power from bottom to top, so one pair covers reading, screen and room distances, at the cost of narrower zones.",
+   "watchFor": "Ready-made progressives use the same power in both lenses and fixed zones, so they may not suit someone used to prescription glasses. The SKYFUEN 3-zone pair takes practice to find the reading zone, so take care on stairs while wearing them."
   },
   {
    "spec": "Blue light filter",
-   "meaning": "A coating marketed for screen use. It may tint lenses slightly, and evidence that it protects eye health is limited."
+   "meaning": "A coating marketed for screen use. It may tint lenses slightly, and evidence that it protects eye health is limited.",
+   "watchFor": "Blue light claims often suggest eye protection, but evidence for that is limited. Choose the Gaoye pack for its strengths and spring hinges, not for the filter alone."
   },
   {
    "spec": "Lens width and temple length",
-   "meaning": "Frame size in millimeters. Compare these numbers with a pair you already own to judge fit without trying them on."
+   "meaning": "Frame size in millimeters. Compare these numbers with a pair you already own to judge fit without trying them on.",
+   "watchFor": "Many listings skip these measurements, which turns online fit into a guess. The EYEGUARD lists a 51 mm lens width, so compare it with a pair that already fits."
   }
  ],
  "howWeEvaluated": [

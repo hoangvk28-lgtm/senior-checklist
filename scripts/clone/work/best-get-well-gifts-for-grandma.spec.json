@@ -329,23 +329,28 @@
  "specDecoder": [
   {
    "spec": "Hug blanket",
-   "meaning": "A throw printed with comforting words, given as a symbolic hug. It is a comfort item, not a medical product."
+   "meaning": "A throw printed with comforting words, given as a symbolic hug. It is a comfort item, not a medical product.",
+   "watchFor": "Hug blankets are often marketed with healing language, but they are comfort items only. Check the stated size, like the Henazin's 60 x 50 inches, and the care notes, since hospital laundry is not an option."
   },
   {
    "spec": "Guided journal",
-   "meaning": "A journal with prompts that make it easier to start writing. Family members can read the prompts aloud and write the answers."
+   "meaning": "A journal with prompts that make it easier to start writing. Family members can read the prompts aloud and write the answers.",
+   "watchFor": "Guided journals rarely show inside pages, so check for sample prompts and line spacing. Someone recovering may tire quickly, so a journal family can fill in for her is often the better fit."
   },
   {
    "spec": "Crochet",
-   "meaning": "Yarn worked by hand into shapes; soft, light and unbreakable. It is safe on a hospital tray table where it may be knocked."
+   "meaning": "Yarn worked by hand into shapes; soft, light and unbreakable. It is safe on a hospital tray table where it may be knocked.",
+   "watchFor": "Hand-knitted crochet pieces vary in size from photos; the Frabaca flower is about 4 inches tall. Check that no small parts or wire could come loose on a bedside table."
   },
   {
    "spec": "Resin figurine",
-   "meaning": "A molded, painted figure. Detailed but can chip if dropped. Keep it on a stable shelf away from table edges."
+   "meaning": "A molded, painted figure. Detailed but can chip if dropped. Keep it on a stable shelf away from table edges.",
+   "watchFor": "Resin figurines are often described as stable, but even a lightweight 5 to 5.5 inch figure can tip if knocked. Place it on a shelf rather than a busy tray table."
   },
   {
    "spec": "Fairy lights",
-   "meaning": "A thin string of tiny LED bulbs that gives a soft, decorative glow. Check whether they use batteries, USB or a plug before giving."
+   "meaning": "A thin string of tiny LED bulbs that gives a soft, decorative glow. Check whether they use batteries, USB or a plug before giving.",
+   "watchFor": "Fairy light listings often leave out the power source or battery type, so check it before you give it. Keep any warm lights away from bedding, and make sure the switch is easy for her to reach."
   }
  ],
  "howWeEvaluated": [

@@ -308,23 +308,28 @@
  "specDecoder": [
   {
    "spec": "Bolt spacing",
-   "meaning": "The distance between the two toilet seat bolts. Bolt-on rails are made for a set spacing, often around 5.5 inches."
+   "meaning": "The distance between the two toilet seat bolts. Bolt-on rails are made for a set spacing, often around 5.5 inches.",
+   "watchFor": "Listings may say universal fit, but bolt-on rails still depend on bolt spacing and seat shape. Measure before buying the Vive or the HOMLAND aluminum seat-bolt rails."
   },
   {
    "spec": "Flat-back tank",
-   "meaning": "A tank whose lower front is flat. Many bolt-on rails need this so the bracket sits flat between the bolts and the tank."
+   "meaning": "A tank whose lower front is flat. Many bolt-on rails need this so the bracket sits flat between the bolts and the tank.",
+   "watchFor": "Many listings bury this requirement in the small print. If the tank curves at the bottom, a freestanding frame like the HOMLAND foldable or the Lianjindun avoids the problem."
   },
   {
    "spec": "Quick-release seat",
-   "meaning": "A seat that clips off for cleaning. Many bolt-on rails cannot attach to these hinges."
+   "meaning": "A seat that clips off for cleaning. Many bolt-on rails cannot attach to these hinges.",
+   "watchFor": "Quick-release hinges are common on newer seats and may not be mentioned in a rail's listing. If the toilet has one, choose a freestanding frame or swap to a standard bolted seat."
   },
   {
    "spec": "Freestanding frame",
-   "meaning": "A rail that stands on four legs around the toilet rather than mounting to it."
+   "meaning": "A rail that stands on four legs around the toilet rather than mounting to it.",
+   "watchFor": "Freestanding frames can shift if the legs are uneven or the frame is not snug around the toilet. Adjust the HOMLAND foldable (24 to 29.5 in wide, 25 to 31 in high) so all four feet sit flat, and ask a therapist about the right arm height."
   },
   {
    "spec": "Weight rating",
-   "meaning": "The load the maker says the rail can handle. Treat it as a limit, not a target."
+   "meaning": "The load the maker says the rail can handle. Treat it as a limit, not a target.",
+   "watchFor": "A rating does not say how a rail handles sideways pushing or pulling, which is how many people use it. The Moen is rated at 250 lb, lower than the 350 lb HOMLAND and Lianjindun frames, so leave a margin above the user's weight."
   }
  ],
  "howWeEvaluated": [

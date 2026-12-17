@@ -355,23 +355,28 @@
  "specDecoder": [
   {
    "spec": "Wraparound",
-   "meaning": "Opens flat and closes with straps, so you fit it from the side instead of pulling it over the foot. Easiest for stiff hips and backs."
+   "meaning": "Opens flat and closes with straps, so you fit it from the side instead of pulling it over the foot. Easiest for stiff hips and backs.",
+   "watchFor": "Some braces called wraparound still need to be pulled partway over the foot, so check photos for a brace that opens fully flat. Practice putting it on while seated."
   },
   {
    "spec": "Side stabilizers or stays",
-   "meaning": "Flexible metal or plastic strips along the sides that limit side-to-side wobble. Useful when a knee feels unstable."
+   "meaning": "Flexible metal or plastic strips along the sides that limit side-to-side wobble. Useful when a knee feels unstable.",
+   "watchFor": "Stays vary from spiral metal, as on the DOUFURT, to dual springs on the NEENCA, and makers rarely say how much support each gives. If a knee feels unstable, talk to your doctor or physical therapist about which level of support is right."
   },
   {
    "spec": "Open patella or gel pad",
-   "meaning": "An opening or cushioned ring around the kneecap that helps it track and reduces pressure on the front of the knee."
+   "meaning": "An opening or cushioned ring around the kneecap that helps it track and reduces pressure on the front of the knee.",
+   "watchFor": "A gel pad or open patella only helps if it sits centered on the kneecap, so check the fit after a few steps. A brace that slides down moves the pad out of place."
   },
   {
    "spec": "Compression",
-   "meaning": "Even pressure from stretchy fabric. Light compression feels supportive and warm; strong compression is not suitable for everyone, especially with circulation problems."
+   "meaning": "Even pressure from stretchy fabric. Light compression feels supportive and warm; strong compression is not suitable for everyone, especially with circulation problems.",
+   "watchFor": "Compression levels are rarely stated as a number, so judge by fit and feel. Anyone with circulation problems, diabetes or swelling should talk to their doctor before wearing compression, and remove any brace that causes numbness or tingling."
   },
   {
    "spec": "Knee circumference",
-   "meaning": "The measurement around your knee used for sizing. Some charts also ask for thigh and calf measurements above and below the joint."
+   "meaning": "The measurement around your knee used for sizing. Some charts also ask for thigh and calf measurements above and below the joint.",
+   "watchFor": "Size charts differ between brands and sometimes ask for thigh or calf measurements too. Measure with a soft tape and compare with each maker's chart, like the Bracoo's 12.5 to 18 inch range."
   }
  ],
  "howWeEvaluated": [
