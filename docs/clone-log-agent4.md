@@ -235,3 +235,4 @@ Scope: docs/rounds/round-03-agent4.txt (126 slugs), branch claude/round03-agent4
 | best-sock-aids-for-after-knee-surgery | done, 5 products | Easy Sock Ox also in best-sock-aids-for-seniors (reused for remover angle); AHIER from back-pain input |
 | best-sock-aids-for-back-pain | done, 5 products | no overlap with best-sock-aids-for-seniors |
 | best-dressing-aids-for-seniors | done, 5 products | one aid per task; no overlap with best-dressing-aids-for-limited-mobility; DMI button hook and CAidRE kit from sibling inputs |
+| best-long-handled-shoe-horns | done, 6 products | length and material angle; no overlap with best-long-handled-shoe-horns-for-seniors |
