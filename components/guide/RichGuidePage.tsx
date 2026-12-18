@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FurtherReading } from "@/components/guide/FurtherReading";
 import { Container } from "@/components/layout/Container";
 import { AtAGlance } from "@/components/product/AtAGlance";
 import { SpecComparisonTable, specComparisonColumns } from "@/components/guide/SpecComparisonTable";
@@ -519,6 +520,8 @@ export function RichGuidePage({ slug, guide }: { slug: string; guide: RichGuideM
                 <Link prefetch={false} href={`/author/${author.slug}`} className="inline-block mt-3 text-sm font-semibold text-cta hover:text-cta-dark">More from {author.name.split(" ")[0]} →</Link>
               </div>
             </section>
+
+            <FurtherReading slug={slug} />
 
             {relatedGuides.length > 0 && (
               <section>
